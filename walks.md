@@ -57,24 +57,20 @@ The same four questions about consciousness and the same moves, walked by the fi
 
 Three more walks (D, E, F) made the same moves from one question, "What is 2?".
 
-## Found by all three of them, and by nobody starting from consciousness (7)
+## Found by all three of them, and by nobody starting from consciousness (4)
 
 - Is there really such a thing as 2?
 - What does it take for something to exist?
 - How can we know about something we can never see or touch?
 - What makes something the same thing it was yesterday?
-- What makes something true?
-- How can we talk about what doesn't exist?
-- Is it all right to believe what I can't check?
 
-## Found by two of them, and by nobody starting from consciousness (17)
+## Found by two of them, and by nobody starting from consciousness (15)
 
 - Would 2 and 2 make 4 if nobody had ever counted?
 - If we made numbers up, why can't 2 and 2 make 5?
 - Why do numbers work on bridges?
 - Is a hole a thing?
 - Can something that is missing make anything happen?
-- Can agreeing make something so?
 - Would cruelty be wrong if nobody thought so?
 - If two things are exactly alike, what makes them two?
 - If you take a thing apart bit by bit, when is it gone?
@@ -83,33 +79,39 @@ Three more walks (D, E, F) made the same moves from one question, "What is 2?".
 - When part of me wants something and part doesn't, which part is me?
 - Am I one thing or many working together?
 - Is it already settled what will happen tomorrow?
-- Where is it fair to draw a line when nothing changes there?
 - What is it for one thing to make another happen?
 - Does seeing something tell me what it is really like?
 
-## Where the two sides meet (19)
+## Where the two sides meet (26)
 
 | Problem | from consciousness | from 2 |
 |---|---|---|
-| Are blurry edges in the world, or in how we sort it? | first, B, C | D, E, F |
-| When is a whole more than its parts? | A, B, C | D, E, F |
-| How do I know anyone but me has an inside? | first, A, B, C | D, F |
+| Are blurry edges in the world, or in how we sort it? | first, B, C, G, H | D, E, F |
+| When is a whole more than its parts? | A, B, C, G, H | D, E, F |
+| If nothing could ever show the answer, is there one? | first, A, G | D, E, F |
+| How do I know anyone but me has an inside? | first, A, B, C, G, H | D, F |
 | Is there someone who has my experiences, apart from the experiences? | first, A, B, C | D, E |
 | Can something be bad for me if I never find out? | first, A, C | E, F |
-| If nothing could ever show the answer, is there one? | first, A | D, E, F |
-| How much could I change and still be me? | first, C | D, E |
-| Can a group have a mind of its own? | A, C | D, E |
-| Can one brain hold more than one mind? | first, A, C | F |
-| Is a red thing still red when nobody is looking? | first, A, B | E |
+| How much could I change and still be me? | first, C, G | D, E |
+| Can a group have a mind of its own? | A, C, H | D, E |
+| Is it all right to believe what I can't check? | G, H | D, E, F |
+| Can one brain hold more than one mind? | first, A, C, H | F |
+| Is a red thing still red when nobody is looking? | first, A, B, H | E |
+| Can a group be to blame when none of its members is? | A, C, H | D |
+| Can you wrong someone who is dead? | A, B, G | E |
+| What makes a thought about one thing and not another? | first, G, H | D |
+| Is the mind anything more than the body? | C, G, H | F |
+| What makes something true? | G | D, E, F |
+| How can we talk about what doesn't exist? | G | D, E, F |
 | How could feeling come from things that feel nothing? | first, A | D |
-| Can a group be to blame when none of its members is? | A, C | D |
-| Can you wrong someone who is dead? | A, B | E |
 | How do I know my memories are of things that happened? | first | D, E |
 | Why expect the future to be like the past? | first | D, E |
 | Is a thing anything over and above its features? | first | E, F |
-| What makes a thought about one thing and not another? | first | D |
+| Can agreeing make something so? | G | D, F |
+| Where is it fair to draw a line when nothing changes there? | G | D, E |
+| Must every question have a true answer? | C, G | E |
 | Are my choices up to me? | first | D |
-| Is the mind anything more than the body? | C | F |
+| Do we find mathematics or make it up? | G | F |
 
 ## Found by three or four of the walks from consciousness, and never from 2
 
@@ -137,10 +139,27 @@ None of the walks from 2 asks about pain, hurting or suffering. When they come t
 
 | Started from | felt | unfelt | could be either |
 |---|---|---|---|
-| consciousness (four walks) | 24 | 8 | 13 |
-| 2 (three walks) | 0 | 7 | 3 |
+| four questions, pain among them (four walks) | 24 | 8 | 13 |
+| "What is consciousness?" (two walks) | 4 | 1 | 10 |
+| "What is 2?" (three walks) | 0 | 7 | 3 |
 
-How the walks from 2 get there:
+# What hangs on it?
+
+Every walk opened its first question with the same four moves. The last, *what hangs on the answer?*, is where consciousness and 2 part for the first time. In G and H nobody has mentioned pain yet.
+
+| Walk | Started from | What hangs on it |
+|---|---|---|
+| first | Is x conscious? | Does something need an inside for it to matter how it is treated? |
+| A | Is x conscious? | Does something have to be conscious for it to matter how we treat it? |
+| B | Is x conscious? | Does something have to be conscious for it to matter how we treat it? |
+| C | Is x conscious? | Do we owe something to a being just because it is conscious? |
+| G | What is consciousness? | Does something have to be conscious for it to matter how we treat it? |
+| H | What is consciousness? | Which beings do we have to care about? |
+| D | What is 2? | Why do sums done on paper tell us what will happen to a bridge? |
+| E | What is 2? | Would two and two still make four if nobody had ever existed to count? |
+| F | What is 2? | Would 2 and 2 still make 4 if nobody had ever counted? |
+
+# How the walks from 2 get to harm
 
 - D: What is 2? *under* → Do numbers exist, or are they only something we say? *under* → What does it mean for something to exist? *stake* → Can you do wrong to someone who does not exist yet?
 - D: What is 2? *under* → Do numbers exist, or are they only something we say? *nudge* → Is money real, if it only works because we all believe in it? *nudge* → Would cruelty still be wrong if everyone thought it was fine?
@@ -158,10 +177,8 @@ How the walks from 2 get there:
 ## The first walk
 
 - Could there be something physically just like me with nothing inside?
-- Can the same feeling occur in creatures made of different stuff?
 - If noticing makes a state conscious, what makes the noticing conscious?
 - Can I know what an experience will be like before I have it?
-- Does being able to imagine something show that it is possible?
 - Would a perfect copy of me be me?
 - Is a state a pain because of how it feels or because of what it does?
 - What makes a physical process count as running one pattern and not another?
@@ -176,10 +193,8 @@ How the walks from 2 get there:
 - Can there be a pain without someone who has it?
 - What is it like to be you?
 - Can we know what is good for a creature whose experience we cannot imagine?
-- Is there always a yes-or-no answer to whether something is alive?
 - When is it all right to use something only for what you can get out of it?
 - What makes a feeling yours and not someone else's?
-- What makes two separate things count as being the same?
 - Can you tell whether something feels the same to you now as it used to?
 
 ## B
@@ -204,13 +219,9 @@ How the walks from 2 get there:
 
 ## C
 
-- Why does anything feel like something, instead of just happening in the dark?
 - Does a pain still matter if it is completely forgotten afterwards?
-- Does every question about the world have a true answer?
 - Could one tiny change make the difference between feeling something and feeling nothing?
-- Could you be part of a larger mind without knowing it?
 - What does it take to really explain something?
-- Could we build a machine that feels?
 - Why do we owe anything to anyone?
 - Do we owe anything to living things that feel nothing?
 - Can many small harms add up to be worse than one terrible harm?
@@ -252,7 +263,6 @@ How the walks from 2 get there:
 - Do people come in different kinds, or do we sort them into kinds?
 - Is yesterday still real, or is there only now?
 - If one thing splits into two just like it, which of them is the one you started with?
-- Does every yes-or-no question have a right answer?
 - When exactly does a new person begin?
 - How can many tiny changes that each make no difference add up to a big one?
 
@@ -266,7 +276,6 @@ How the walks from 2 get there:
 - Is death bad for the person who dies?
 - Can anything be true if there is nobody to think it?
 - Do some things have to be true, however the world had turned out?
-- Did people discover maths or make it up?
 - Do all the things that exist exist in the same way?
 - What is the difference between being real and only seeming real?
 - Do people who have not been born yet matter now?
@@ -282,3 +291,38 @@ How the walks from 2 get there:
 - Is letting someone die as bad as killing them?
 - Why do we mind being gone after we die but not before we were born?
 - Why is it wrong to kill someone?
+
+## G
+
+- Which things are conscious?
+- Is there one single thing that the word "me" names?
+- When we find that one word was covering several different things, have we discovered something or just decided to talk differently?
+- Can a question that makes perfect sense to us have no answer at all?
+- When, in the growth of a human being, does consciousness begin?
+- Would it be bad to destroy something beautiful that nobody would ever see?
+- Could everybody be wrong about what a word means?
+- Can there be a thought without anyone thinking it?
+- How can you tell whether two people really disagree or are only using words differently?
+- Can something seem to make sense to us and yet mean nothing?
+- Is there any point in asking a question that can never be answered?
+- If someone's body is kept alive but they will never wake again, are they still there?
+- Can you measure how strong a feeling is?
+- Am I something more than my body?
+
+## H
+
+- Which things are conscious?
+- Is there really one thing that makes something alive?
+- Why do the mind's different abilities usually show up together?
+- When should we give up a word and use better ones instead?
+- Why does red look the way it does and not some other way?
+- How could people agree on what words mean before they had words?
+- Must there always be a sharp line between what counts as something and what does not?
+- What makes someone a person?
+- Can the mind be split into separate parts?
+- What makes one way of describing the world better than another?
+- When should we give up a belief?
+- How can we tell whether a new idea is about the same thing as the old one?
+- Can changing the words people use change how they think?
+- Would it matter if the people who love me felt nothing, as long as they acted the same?
+- Is a statue the same thing as the lump of clay it is made of?

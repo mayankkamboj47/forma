@@ -7,3 +7,4 @@ Fresh agents judged pairs of problems without being told which ones the first re
 - `full_key.json`: those pairs in the order the judges saw them.
 
 B and C could see some of the conversation this project came from, including a remark about 2 and pain. B warned that many of its "part" sentences turn on a feeling being plain to whoever has it, and that the remark may have primed it.
+- `added.jsonl`: every pair involving one of the 15 added problems (840), judged by B and C. Only accepted pairs are listed: B passed 73, and C 20 of the same ones. `added_key.json` has the order.

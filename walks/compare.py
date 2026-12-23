@@ -7,20 +7,22 @@ def load(path):
     return {json.loads(l)["id"]: json.loads(l) for l in open(path) if l.strip()}
 
 
-files = {"M": "problems.jsonl", **{w: f"walks/{w}_problems.jsonl" for w in "ABCDEF" if os.path.exists(f"walks/{w}_problems.jsonl")}}
+files = {"M": "problems.jsonl", **{w: f"walks/{w}_problems.jsonl" for w in "ABCDEFGH" if os.path.exists(f"walks/{w}_problems.jsonl")}}
 walks = {w: load(p) for w, p in files.items()}
 groups = []
 for line in open("walks/matches.txt"):
     if line.startswith("#") or not line.strip():
         continue
     text, ids = line.split("|")
-    ids = re.findall(r"([A-FM])(\d+)", ids)
+    ids = re.findall(r"([A-HM])(\d+)", ids)
     groups.append((text.strip(), {(w, int(n)) for w, n in ids}))
     assert all(int(n) in walks[w] for w, n in ids), line
 seen = Counter(x for _, g in groups for x in g)
 assert max(seen.values()) == 1, [x for x, c in seen.items() if c > 1]
 SAME = "MABC"
 FROM2 = "DEF"
+ALONE = "GH"
+MIND = SAME + ALONE
 SEEDS = 4
 by = Counter()
 for text, g in groups:
@@ -32,8 +34,8 @@ for w in SAME:
     print(w, f"{len(shared)}/{len(own)} found by another walk; alone:", sorted(own - shared))
 
 came = {}
-for w in FROM2:
-    for line in open(f"walks/{w}_walk.jsonl"):
+for w in walks:
+    for line in open("walk.jsonl" if w == "M" else f"walks/{w}_walk.jsonl"):
         step = json.loads(line)
         came.setdefault((w, step["to"]), (step["from"], step["move"]))
 
@@ -46,9 +48,9 @@ def route(w, n):
     return " ".join([walks[w][1]["q"]] + back[::-1])
 
 
-side = lambda g, names: sorted({w for w, _ in g if w in names}, key=(SAME + FROM2).index)
-meet = sorted(((t, g) for t, g in groups if side(g, SAME) and side(g, FROM2)), key=lambda x: (-min(len(side(x[1], SAME)), len(side(x[1], FROM2))), -len({w for w, _ in x[1]})))
-only2 = {k: [t for t, g in groups if len(side(g, FROM2)) == k and not side(g, SAME)] for k in (3, 2)}
+side = lambda g, names: sorted({w for w, _ in g if w in names}, key=(MIND + FROM2).index)
+meet = sorted(((t, g) for t, g in groups if side(g, MIND) and side(g, FROM2)), key=lambda x: (-min(len(side(x[1], MIND)), len(side(x[1], FROM2))), -len({w for w, _ in x[1]})))
+only2 = {k: [t for t, g in groups if len(side(g, FROM2)) == k and not side(g, MIND)] for k in (3, 2)}
 core = [(t, g) for t, g in groups if len(side(g, SAME)) >= 3]
 unreached = [t for t, g in core if not side(g, FROM2)]
 for w in FROM2:
@@ -61,7 +63,7 @@ for line in open("walks/harm.txt"):
     if not line.startswith("#") and line.strip():
         w, kind, *ns = line.split()
         harm[w, kind] = [int(n) for n in ns]
-total = {s: {k: sum(len(harm[w, k]) for w in s) for k in ("felt", "unfelt", "open")} for s in (SAME, FROM2)}
+total = {s: {k: sum(len(harm[w, k]) for w in s) for k in ("felt", "unfelt", "open")} for s in (SAME, ALONE, FROM2)}
 print("harm:", total)
 
 with open("walks.md", "w") as f:
@@ -78,14 +80,19 @@ with open("walks.md", "w") as f:
         f.write(f"\n## Found by {['', '', 'two', 'all three'][k]} of them, and by nobody starting from consciousness ({len(only2[k])})\n\n" + "".join(f"- {t}\n" for t in only2[k]))
     f.write(f"\n## Where the two sides meet ({len(meet)})\n\n| Problem | from consciousness | from 2 |\n|---|---|---|\n")
     for t, g in meet:
-        f.write(f"| {t} | {', '.join(map(name, side(g, SAME)))} | {', '.join(side(g, FROM2))} |\n")
+        f.write(f"| {t} | {', '.join(map(name, side(g, MIND)))} | {', '.join(side(g, FROM2))} |\n")
     f.write("\n## Found by three or four of the walks from consciousness, and never from 2\n\n" + "".join(f"- {t}\n" for t in unreached))
     f.write("\n# Harm that is felt, and harm that isn't\n\nNone of the walks from 2 asks about pain, hurting or suffering. When they come to harm, it is harm that the one harmed doesn't feel. "
             "For the third walk (E) that was predicted in advance; see [walks/predictions.md](walks/predictions.md). The sorting is in `walks/harm.txt`.\n\n"
             "| Started from | felt | unfelt | could be either |\n|---|---|---|---|\n")
-    for s, label in ((SAME, "consciousness (four walks)"), (FROM2, "2 (three walks)")):
+    for s, label in ((SAME, "four questions, pain among them (four walks)"), (ALONE, "\"What is consciousness?\" (two walks)"), (FROM2, "\"What is 2?\" (three walks)")):
         f.write(f"| {label} | {total[s]['felt']} | {total[s]['unfelt']} | {total[s]['open']} |\n")
-    f.write("\nHow the walks from 2 get there:\n\n")
+    f.write("\n# What hangs on it?\n\nEvery walk opened its first question with the same four moves. The last, *what hangs on the answer?*, "
+            "is where consciousness and 2 part for the first time. In G and H nobody has mentioned pain yet.\n\n| Walk | Started from | What hangs on it |\n|---|---|---|\n")
+    for w in MIND + FROM2:
+        to = next(n for n in walks[w] if came.get((w, n)) == (1, "stake"))
+        f.write(f"| {name(w)} | {walks[w][1]['q']} | {walks[w][to]['q']} |\n")
+    f.write("\n# How the walks from 2 get to harm\n\n")
     for w in FROM2:
         for n in sorted(harm[w, "unfelt"] + harm[w, "open"]):
             f.write(f"- {w}: {route(w, n)}\n")

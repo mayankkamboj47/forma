@@ -42,46 +42,47 @@ So every collapse also records where it breaks. The way to find the spot is to t
 
 ## What has turned up so far
 
-**From consciousness, everyone finds the same core.** The walk was repeated by three fresh agents. Eleven problems turned up in all four walks, and another 13 in three of them. ([walks.md](walks.md))
+Nine walks have been made: six from consciousness and three from "What is 2?". Predictions were written down before the later ones came in, and some failed. ([walks.md](walks.md), [walks/predictions.md](walks/predictions.md))
 
-**The first walk's detours were its own.** Induction, memory, free will, what thoughts are about, is and ought, where reasons stop: none of the repeats went there. They first looked like a sign that consciousness has no clear edge. They were a sign of who was walking.
+**2 and consciousness part at the first "what hangs on it?".** All six walks from consciousness go straight to *whom we have to care about*. All three from 2 go to whether sums hold without us, or why they work on bridges. The split comes before pain is mentioned. Pain comes in afterwards, as the reason why anyone matters:
 
-**They belong to the neighbourhood of 2.** A fifth walk started from "What is 2?" and reached induction, memory, choice and aboutness without help. It gets to minds through *oneness*:
+> What is consciousness? → Which beings do we have to care about? → Why is suffering bad?
 
-> What is 2? → What makes something one thing? → Am I one thing, or many? → Is there really a me, or only thoughts and feelings?
+**From 2 you only reach harm that nobody feels.** Death, the unborn, never finding out. None of the three walks mentions pain, hurting or suffering.
 
-**It never gets to pain.** In 49 problems the walk from 2 never asks about hurting or suffering, and it misses 20 of the 24 problems that three or four of the other walks share. The two regions meet at blurry edges, wholes and parts, other minds, and whether there is a me. Past that, pain is on one side only.
+**Pain sits where the two sides meet.** The most widely shared question about harm is "Can something be bad for me if I never find out?" Both judges link it to "What makes pain bad?", and that to "Could someone feel pain and not mind it?". From the side of 2 comes badness that may not hurt. From the side of consciousness comes hurting that may not be bad. In pain the two look like one thing.
 
-**Pain isn't the first place 2 and consciousness part.** Put the same nine questions to both and they split early: consciousness can begin and end, can be hidden from everyone but one, and can't be learned from being told. None of that does anyone any harm. Pain doesn't make the first difference; it makes the earlier ones count. Being hidden is only a curiosity until what is hidden is that someone is hurting. ([two-and-consciousness.md](two-and-consciousness.md))
+**Minding pain is the firmest way across.** Questions about minds and questions about what matters barely touch. On the links both judges accept, "Could someone feel pain and not mind it?" is the only passage between them. That held after 15 problems were added and the judges, not the first reader, chose the links. With the links only one judge accepts, other ways open: through who it happens to, and through what is there without a viewer.
 
-**Very few things can be wronged by being left out.** Two readers separately answered the same nine questions about 21 things. Drawing the line wrongly can wrong somebody in many cases: money, nations, promises. But they agree on only three where the one wronged can be the very case we left out: a person, pain and consciousness. ([ladder.md](ladder.md))
+**Very few things can be wronged by being left out.** Two readers separately answered the same nine questions about 21 things. They agree on only three where the one wronged can be the very case we left out: a person, pain and consciousness. ([ladder.md](ladder.md))
 
-**Questions about minds and questions about what matters barely touch.** What makes pain bad, whether mattering needs someone, whether unfelt harm is harm, whose pain it is: these five hold together as a group on every version of the links. The places where they join the rest are few:
+**Judges agree on which pairs are closest, not on where to stop.** Of the 80 pairs the strict judge accepted, the more generous one accepted 78.
 
-- **Minding.** "What makes pain bad?" and "Could someone feel pain and not mind it?" This is the only crossing that both judges accepted. With the strong links alone, it's the only way across.
-- **Who it happens to.** One judge also joined them through the self: is there someone who has my experiences, would a copy be me, does it matter whose pain it is.
-- **What is there without a viewer.** The same judge joined "does anything matter apart from mattering to someone?" to "is a tomato still red when nobody is looking?" and to the view from nowhere.
+### Dropped along the way
 
-So minding pain is the firmest crossing, not the only one. An earlier claim that everything hangs on that single thread held for the strict judge and failed for the other.
+- *Consciousness has no clear edge.* Induction, free will and where reasons stop were the first reader's detours. They belong nearer to 2.
+- *From 2 you reach the one who does harm, from consciousness the one it happens to.* True of one walk, false of the next.
+- *Everything about what matters hangs on a single thread.* True only on the strictest links.
+- *From consciousness, felt harm outnumbers unfelt.* It failed in one of the two walks that tested it. Much of the pain in the first four walks came from having pain among the starting questions.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| [problems.md](problems.md) | the 49 problems, what each assumes, why it's hard, how it was found |
+| [problems.md](problems.md) | the 64 problems, what each assumes, why it's hard, how it was found |
 | [pairs.md](pairs.md) | every collapse with its grade, where the two part, its price, and some collapses that fail |
 | [breaks.md](breaks.md) | the kinds of break that kept coming back |
-| [walks.md](walks.md) | what other walkers found from the same start, and what a walk from "What is 2?" found |
+| [walks.md](walks.md) | what nine walks found, and where the two sides meet |
 | [two-and-consciousness.md](two-and-consciousness.md) | that one pair, followed answer by answer to where it breaks |
 | [ladder.md](ladder.md) | the same nine questions asked of 21 "What is x?" problems, to see where any two part |
 | [clusters.md](clusters.md) | groups computed from the links, and collapses that keep coming back |
-| `problems.jsonl`, `walk.jsonl`, `pairs.txt`, `breaks.txt`, `failures.txt`, `blank_sample.txt`, `ladder.txt`, `ladder_again.txt` | the data; edit these |
+| `problems.jsonl`, `added.jsonl`, `walk.jsonl`, `pairs.txt`, `breaks.txt`, `failures.txt`, `blank_sample.txt`, `ladder.txt`, `ladder_again.txt` | the data; edit these |
 | [judges/](judges/README.md) | what the judges accepted, pair by pair |
 | `build.py`, `ladder.py`, `walks/compare.py` | check the data and write the pages (`pip install networkx`) |
 
 ## What this can't show yet
 
-- **The repeats weren't fully blind.** At least one of the agents could see some of the conversation this project came from, including the remark about 2 and pain. They are also the same kind of reader as the first.
-- **The first reader linked too freely.** Of 327 links, both judges accepted 58 (strong), one accepted 76 (fair), and neither accepted 193 (loose). Almost everything the strict judge passed, the middle one passed too: 58 of 60. So they agree on which pairs are closest and differ on where to stop. The pages use strong and fair links and list the loose ones separately.
-- **Few links seem to be missing.** Of 94 blank pairs mixed in, the judges accepted one. The first reader's own rereading of blanks suggested far more, but by a looser standard.
-- **The clusters rest on few links.** With graded links they are clearly tighter than in shuffled versions, but 15 of the 49 problems belong to no stable group.
+- **The walkers weren't blind.** They could see some of the conversation this project came from, including the remark about 2 and pain. Several said so, and named steps where it may have pulled them towards pain or pushed them away.
+- **They are one kind of reader.** Every walker and judge is a version of Claude. What they all find may belong to the problems, or to what they have all read.
+- **The strongest claims rest on few links.** The passage through minding pain is counted on 78 links between 64 problems.
+- **Much of the sorting is by one reader:** which problems count as the same, and which harms count as felt.

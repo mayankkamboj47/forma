@@ -29,3 +29,10 @@ The first four walks from consciousness had "Does x feel pain?" among their star
 2. In both, questions about felt harm outnumber questions about unfelt harm.
 
 If the first fails, the link between consciousness and pain in this map came from the starting questions and not from consciousness.
+
+**Result.** One passed and one failed.
+
+1. Passed, but only just for G. H reaches "Why is suffering bad?" in two steps. G mentions suffering once, in problem 40 of 49.
+2. **Failed.** In H, felt harm outnumbers unfelt 3 to 0. In G it's 1 to 1.
+
+So a good deal of the pain in the first four walks came from having pain among the starting questions. What doesn't depend on them is the first "what hangs on it?": all six walks from consciousness go straight to who matters, and none of the three from 2 does. That was noticed in the first eight walks and then checked on G, which fits. G reported that this is also the step where the background was most likely to have steered it.

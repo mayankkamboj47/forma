@@ -2,7 +2,8 @@
 # felt   = about pain, suffering or how something feels to the one it happens to
 # unfelt = about harm the one harmed doesn't feel: the dead, the unborn, the deceived, killing without pain
 # open   = could be either
-# M, A, B and C started from consciousness (and pain was one of the four starting questions); D, E and F from 2.
+# M, A, B and C started from consciousness (and pain was one of the four starting questions); D, E and F from 2;
+# G and H from "What is consciousness?" alone.
 M felt 12 31 38
 M unfelt 30
 M open 8 25
@@ -24,3 +25,9 @@ E open
 F felt
 F unfelt 13 27 47 48
 F open 19 49
+G felt 40
+G unfelt 18
+G open 5 20 28 42 45
+H felt 18 19 44
+H unfelt
+H open 5 17 20 27 37
