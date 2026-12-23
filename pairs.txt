@@ -327,3 +327,5 @@
 2 34 | Is there a fact about whether x hurts that nothing could show? | Grants that the evidence stays silent however long we look.
 24 28 | If the feeling did nothing, could the word be about it? | Grants that a word is about whatever made us say it.
 44 48 | How can I check a source when every check relies on it? | Treats an instrument set up on past reports as a bet on the future.
+# passed by a judge after the first reader had left it blank
+12 31 | What about a pain makes it count, and for how much? | Grants that whatever makes a pain bad comes in amounts.

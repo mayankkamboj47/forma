@@ -96,7 +96,7 @@
 15 46 | wrong | At contradiction: a thought about itself can say that it is false. A noticing can't.
 16 17 | - | At what is missing: with a guess it may be facts. With every fact in hand it can't be.
 16 19 | - | At being mentioned: red could be in the complete description and still not be learnable from it.
-16 47 | none | No clear break. To split them, seeing red would have to give me something that is neither a fact nor an ability.
+16 47 | - | At the moment of seeing: I know how red looks right then, even if I'm left with no lasting knack.
 17 26 | arrives | At the correction: the experience comes and puts my picture right. Nothing comes to correct what I took to be possible.
 17 47 | - | At a shade between two I know: I might have it in advance, whichever kind of knowing it is.
 17 48 | - | At newness: tomorrow's sunrise is one more of the same. A first child isn't.
@@ -325,3 +325,4 @@
 2 34 | owner | At x: if it hurts, that shows up for x.
 24 28 | - | At another tie: something else could link the word to the feeling even if the feeling did nothing.
 44 48 | - | At answering back: the patient can object to the gauge. The future can't object until it's here.
+12 31 | owner | At two people: how strongly it hurts lets me rank my own pains. Nobody feels both mine and yours to rank them.
