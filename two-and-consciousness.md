@@ -26,7 +26,7 @@ Imagine a mind that only ever sees colours. Nothing hurts, nothing is wanted. It
 
 So pain isn't what makes consciousness a different problem from 2. It already was one. Pain is what makes the difference matter, and it reaches back to change the second break too. Being the only one who can check is a curiosity about colours. About pain it means that someone can be hurting and nobody else know.
 
-Walks from the two questions show the same thing from another angle. Asked what hangs on the answer, six out of six from consciousness say whom we have to care about, and none of three from 2 does. Pain turns up later, as the reason.
+Walks from the two questions show the same thing from another angle. Asked what hangs on the answer, six out of six from consciousness say whom we have to care about, and none of three from 2 does.
 
 ## The other way round
 

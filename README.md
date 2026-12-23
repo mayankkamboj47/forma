@@ -44,15 +44,15 @@ So every collapse also records where it breaks. The way to find the spot is to t
 
 Nine walks have been made: six from consciousness and three from "What is 2?". Predictions were written down before the later ones came in, and some failed. ([walks.md](walks.md), [walks/predictions.md](walks/predictions.md))
 
-**2 and consciousness part at the first "what hangs on it?".** All six walks from consciousness go straight to *whom we have to care about*. All three from 2 go to whether sums hold without us, or why they work on bridges. The split comes before pain is mentioned. Pain comes in afterwards, as the reason why anyone matters:
+**2 and consciousness part at the first "what hangs on it?".** All six walks from consciousness go straight to *whom we have to care about*. All three from 2 go to whether sums hold without us, or why they work on bridges. In the two walks that didn't have pain among their starting questions, this comes before any mention of it.
 
-> What is consciousness? → Which beings do we have to care about? → Why is suffering bad?
+How pain comes in after that isn't settled. One of those two walks reaches it as the reason anyone matters (*Which beings do we have to care about? → Why is suffering bad?*). The other gets there much later, through doubt: how should we treat something when we can't tell whether it can suffer?
 
-**From 2 you only reach harm that nobody feels.** Death, the unborn, never finding out. None of the three walks mentions pain, hurting or suffering.
+**From 2, no walk asks about pain.** None of the three mentions pain, hurting or suffering. Of their ten questions about harm, seven are about harm the one harmed doesn't feel: death, the unborn, never finding out. The other three, two on cruelty and one on killing, could be either.
 
 **Pain sits where the two sides meet.** The most widely shared question about harm is "Can something be bad for me if I never find out?" Both judges link it to "What makes pain bad?", and that to "Could someone feel pain and not mind it?". From the side of 2 comes badness that may not hurt. From the side of consciousness comes hurting that may not be bad. In pain the two look like one thing.
 
-**Minding pain is the firmest way across.** Questions about minds and questions about what matters barely touch. On the links both judges accept, "Could someone feel pain and not mind it?" is the only passage between them. That held after 15 problems were added and the judges, not the first reader, chose the links. With the links only one judge accepts, other ways open: through who it happens to, and through what is there without a viewer.
+**Minding pain is the firmest way across.** Questions about minds and questions about what matters barely touch: of the 78 links both judges accept, four cross over. Two go through "Could someone feel pain and not mind it?", and it is the only way to the main group of questions about what matters, the one around "What makes pain bad?". That stayed true when 15 problems were added with links chosen by the judges. The other two crossings lead to small side groups: weighing one suffering against another, and blaming a group. With the links only one judge accepts, more ways open, mostly through who it happens to and what is there without a viewer.
 
 **Very few things can be wronged by being left out.** Two readers separately answered the same nine questions about 21 things. They agree on only three where the one wronged can be the very case we left out: a person, pain and consciousness. ([ladder.md](ladder.md))
 
@@ -62,6 +62,7 @@ Nine walks have been made: six from consciousness and three from "What is 2?". P
 
 - *Consciousness has no clear edge.* Induction, free will and where reasons stop were the first reader's detours. They belong nearer to 2.
 - *From 2 you reach the one who does harm, from consciousness the one it happens to.* True of one walk, false of the next.
+- *Pain comes in as the reason anyone matters.* One walk of the two that could show it.
 - *Everything about what matters hangs on a single thread.* True only on the strictest links.
 - *From consciousness, felt harm outnumbers unfelt.* It failed in one of the two walks that tested it. Much of the pain in the first four walks came from having pain among the starting questions.
 
@@ -84,5 +85,5 @@ Nine walks have been made: six from consciousness and three from "What is 2?". P
 
 - **The walkers weren't blind.** They could see some of the conversation this project came from, including the remark about 2 and pain. Several said so, and named steps where it may have pulled them towards pain or pushed them away.
 - **They are one kind of reader.** Every walker and judge is a version of Claude. What they all find may belong to the problems, or to what they have all read.
-- **The strongest claims rest on few links.** The passage through minding pain is counted on 78 links between 64 problems.
+- **The strongest claims rest on few links.** The passage through minding pain is counted on 78 links between 64 problems, and only four of those cross over.
 - **Much of the sorting is by one reader:** which problems count as the same, and which harms count as felt.
