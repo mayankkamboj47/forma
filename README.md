@@ -52,7 +52,9 @@ So every collapse also records where it breaks. The way to find the spot is to t
 
 **It never gets to pain.** In 49 problems the walk from 2 never asks about hurting or suffering, and it misses 20 of the 24 problems that three or four of the other walks share. The two regions meet at blurry edges, wholes and parts, other minds, and whether there is a me. Past that, pain is on one side only.
 
-**Pain isn't the first place 2 and consciousness part.** Put the same nine questions to both and they split early: consciousness can begin and end, can be hidden from everyone but one, and can't be learned from being told. None of that does anyone any harm. Pain doesn't make the first difference; it makes the earlier ones count. Being hidden is only a curiosity until what is hidden is that someone is hurting. ([ladder.md](ladder.md))
+**Pain isn't the first place 2 and consciousness part.** Put the same nine questions to both and they split early: consciousness can begin and end, can be hidden from everyone but one, and can't be learned from being told. None of that does anyone any harm. Pain doesn't make the first difference; it makes the earlier ones count. Being hidden is only a curiosity until what is hidden is that someone is hurting. ([two-and-consciousness.md](two-and-consciousness.md))
+
+**Very few things can be wronged by being left out.** Two readers separately answered the same nine questions about 21 things. Drawing the line wrongly can wrong somebody in many cases: money, nations, promises. But they agree on only three where the one wronged can be the very case we left out: a person, pain and consciousness. ([ladder.md](ladder.md))
 
 ## Files
 
@@ -65,13 +67,13 @@ So every collapse also records where it breaks. The way to find the spot is to t
 | [two-and-consciousness.md](two-and-consciousness.md) | that one pair, followed answer by answer to where it breaks |
 | [ladder.md](ladder.md) | the same nine questions asked of 21 "What is x?" problems, to see where any two part |
 | [clusters.md](clusters.md) | groups computed from the links, and collapses that keep coming back |
-| `problems.jsonl`, `walk.jsonl`, `pairs.txt`, `breaks.txt`, `failures.txt`, `blank_sample.txt` | the data; edit these |
-| `build.py` | checks the data and writes the pages (`pip install networkx`) |
+| `problems.jsonl`, `walk.jsonl`, `pairs.txt`, `breaks.txt`, `failures.txt`, `blank_sample.txt`, `ladder.txt`, `ladder_again.txt` | the data; edit these |
+| `build.py`, `ladder.py`, `walks/compare.py` | check the data and write the pages (`pip install networkx`) |
 
 ## What this can't show yet
 
 - **The repeats weren't fully blind.** At least one of the agents could see some of the conversation this project came from, including the remark about 2 and pain. They are also the same kind of reader as the first.
 - **Links are missing.** 326 of 1,176 pairs collapse so far. After each pass, 30 random blank pairs were read slowly: 9 turned out to collapse after the first pass, and 7 after the second.
-- **One judge.** Every link, every break and every answer on the ladder comes from the reader who made the first walk (Claude).
+- **The links are too generous.** Three judges looked at 40 pairs without knowing which were linked. Of the 20 that were, they passed 13, 10 and 4. Each stricter judge's picks sit entirely inside the more generous one's, so they agree on which pairs are closest and differ on where to stop. ([judges/sample.jsonl](judges/sample.jsonl))
 - **The bar may have drifted.** The second pass went looking for collapses the first had missed, and may have accepted weaker ones.
 - **Clusters are weak.** They are only slightly tighter than in a shuffled version of the same links, and got weaker as links were added.

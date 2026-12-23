@@ -1,0 +1,23 @@
+# The same questions answered by a second reader who had not seen ladder.txt.
+# x | agree before halfway begin hidden told inside line self
+2 | n ? n n n y n n n
+a heap | y y y y n y n n n
+a chair | y n y y n y n n n
+red | ? ? y y ? ? ? n n
+money | y n y y n y n y n
+a nation | y n y y n y n y y
+a promise | y n y y n y n y n
+a species | ? y y y n y n y ?
+life | ? y y y n y ? y y
+time | n y n ? n ? n n n
+a cause | n y ? y n y n y n
+beauty | ? ? y y y n n y y
+justice | n ? y y n y n y n
+meaning | y n y y ? y n y n
+truth | n ? ? ? n y n y n
+love | n ? y y y n y y y
+death | ? y y n n ? ? y ?
+a person | n n ? y n n y y y
+pain | n y y y y n y y y
+consciousness | n y ? y y n y y y
+seeing without ever hurting | n ? ? y y n y ? ?
