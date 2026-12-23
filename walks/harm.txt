@@ -1,0 +1,26 @@
+# Every question in the walks about harm or good to someone, sorted by whether it is felt.
+# felt   = about pain, suffering or how something feels to the one it happens to
+# unfelt = about harm the one harmed doesn't feel: the dead, the unborn, the deceived, killing without pain
+# open   = could be either
+# M, A, B and C started from consciousness (and pain was one of the four starting questions); D, E and F from 2.
+M felt 12 31 38
+M unfelt 30
+M open 8 25
+A felt 12 16 23 33 41 44 45 46
+A unfelt 32 49
+A open 8 19 34
+B felt 12 15 35 40 42
+B unfelt 30 46
+B open 8 21 28 31 32
+C felt 10 12 16 23 33 38 44 46
+C unfelt 32 45 48
+C open 8 37 42
+D felt
+D unfelt 25
+D open 27
+E felt
+E unfelt 24 28
+E open
+F felt
+F unfelt 13 27 47 48
+F open 19 49
