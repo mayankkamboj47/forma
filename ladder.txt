@@ -1,0 +1,24 @@
+# "What is x?" asked of twenty x's, with the same nine questions put to each.
+# y = yes, n = no, ? = people who have thought about it disagree
+# x              | agree before halfway begin hidden told inside line self
+2                | n ? n n n y n n n
+a heap           | y y y y n y n n n
+a chair          | y n y y n y n n n
+red              | ? ? y y ? ? n n n
+money            | y n y y n y n y n
+a nation         | y n y y n y n y ?
+a promise        | y n y y ? y n y n
+a species        | ? y y y n y n ? n
+life             | ? y y y n y ? y ?
+time             | n y ? ? ? ? n n n
+a cause          | n y ? y n y n y n
+beauty           | ? ? y y ? ? n n n
+justice          | ? n y y n y n y n
+meaning          | y ? y y ? y n n n
+truth            | n ? ? ? n y n ? n
+love             | n ? y y y ? y ? n
+death            | ? y y ? n ? ? y y
+a person         | ? n ? y ? ? y y y
+pain             | n y ? y y n y y y
+consciousness    | n y ? y y n y y y
+seeing without ever hurting | n y ? y y n y ? ?
