@@ -1,0 +1,67 @@
+{"from":1,"move":"under","to":5,"why":"It assumes a yes or no."}
+{"from":1,"move":"nudge","to":6,"why":"Change x to everyone but me."}
+{"from":1,"move":"turn","to":7,"why":"Suppose the answer is no and nothing observable changes."}
+{"from":1,"move":"stake","to":8,"why":"A yes seems to change what we may do to x."}
+{"from":2,"move":"under","to":9,"why":"It assumes pain has to be felt."}
+{"from":2,"move":"nudge","to":10,"why":"Change 'pain' to 'the same pain as mine'."}
+{"from":2,"move":"turn","to":11,"why":"Suppose yes, for an x built nothing like us."}
+{"from":2,"move":"stake","to":12,"why":"A yes is supposed to be a reason to act."}
+{"from":3,"move":"under","to":13,"why":"It assumes a someone who is aware."}
+{"from":3,"move":"nudge","to":14,"why":"Change 'aware' to 'right'."}
+{"from":3,"move":"turn","to":15,"why":"Suppose awareness is what makes it felt."}
+{"from":3,"move":"stake","to":9,"why":"A no would be a pain that goes unfelt."}
+{"from":4,"move":"under","to":16,"why":"It assumes the facts leave something out."}
+{"from":4,"move":"nudge","to":17,"why":"Change the bat to me, later."}
+{"from":4,"move":"turn","to":18,"why":"Run it backwards, from inside to outside."}
+{"from":4,"move":"stake","to":19,"why":"If it can't be told, no telling is complete."}
+{"from":5,"move":"under","to":20,"why":"It assumes the edge is in the world, not the word."}
+{"from":5,"move":"nudge","to":21,"why":"Change 'how much' to 'how many'."}
+{"from":5,"move":"turn","to":22,"why":"Suppose there are no degrees: then there was a first."}
+{"from":5,"move":"stake","to":8,"why":"Degrees of inside might mean degrees of mattering."}
+{"from":6,"move":"under","to":14,"why":"It assumes I'm right about my own case."}
+{"from":6,"move":"nudge","to":23,"why":"Change other people to other times."}
+{"from":6,"move":"turn","to":24,"why":"Suppose I can't know: then what do I mean when I say you hurt?"}
+{"from":6,"move":"stake","to":25,"why":"I have to act before I know."}
+{"from":7,"move":"under","to":26,"why":"It assumes imagining is a guide."}
+{"from":7,"move":"nudge","to":27,"why":"Change 'nothing inside' to 'not me'."}
+{"from":7,"move":"turn","to":28,"why":"Suppose yes: then the inside was doing nothing."}
+{"from":7,"move":"stake","to":19,"why":"A yes means the physical description leaves something out."}
+{"from":8,"move":"under","to":29,"why":"It assumes some things matter."}
+{"from":8,"move":"nudge","to":30,"why":"Change 'has no inside' to 'has one, but never finds out'."}
+{"from":8,"move":"turn","to":31,"why":"Suppose yes: then insides have to be weighed."}
+{"from":8,"move":"stake","to":25,"why":"It decides what is at risk when I don't know."}
+{"from":9,"move":"under","to":32,"why":"It assumes something makes a state a pain."}
+{"from":9,"move":"nudge","to":33,"why":"Change pain to colour, and feeling to seeing."}
+{"from":9,"move":"turn","to":14,"why":"Suppose no: then nobody could be mistaken about pain."}
+{"from":9,"move":"stake","to":12,"why":"If unfelt pain is possible, is it bad?"}
+{"from":10,"move":"under","to":31,"why":"It assumes feelings can be compared across lives."}
+{"from":10,"move":"nudge","to":23,"why":"Change you to me, yesterday."}
+{"from":10,"move":"turn","to":34,"why":"Suppose they differ and nothing ever shows it."}
+{"from":10,"move":"stake","to":24,"why":"It decides whether we mean the same thing."}
+{"from":11,"move":"under","to":32,"why":"It assumes the stuff isn't what makes the feeling."}
+{"from":11,"move":"nudge","to":35,"why":"Change 'another creature' to 'me, after the stuff is swapped'."}
+{"from":11,"move":"turn","to":36,"why":"Suppose the pattern is enough: then which pattern is it running?"}
+{"from":11,"move":"stake","to":1,"why":"It decides which x's could be conscious at all."}
+{"from":12,"move":"under","to":37,"why":"It assumes badness is a kind of fact."}
+{"from":12,"move":"nudge","to":38,"why":"Change 'pain' to 'someone else's pain'."}
+{"from":12,"move":"turn","to":39,"why":"Suppose the feeling is what's bad: then nobody could shrug it off."}
+{"from":12,"move":"stake","to":25,"why":"It decides what I'd be risking."}
+{"from":13,"move":"under","to":40,"why":"It assumes an owner differs from what is owned."}
+{"from":13,"move":"nudge","to":35,"why":"Change 'someone now' to 'the same someone later'."}
+{"from":13,"move":"turn","to":41,"why":"Suppose there is nobody: then who decides?"}
+{"from":13,"move":"stake","to":38,"why":"With no owners, 'whose' stops mattering."}
+{"from":14,"move":"under","to":42,"why":"To be wrong about it, the judgement has to be about it."}
+{"from":14,"move":"nudge","to":43,"why":"Change 'my feeling' to 'anything'."}
+{"from":14,"move":"turn","to":44,"why":"Suppose yes: then something else could correct me."}
+{"from":14,"move":"stake","to":1,"why":"If reports can fail, so does our main evidence about any x."}
+{"from":15,"move":"under","to":22,"why":"It assumes nothing can give what it hasn't got."}
+{"from":15,"move":"nudge","to":45,"why":"Change noticing to giving a reason."}
+{"from":15,"move":"turn","to":46,"why":"Suppose the noticing notices itself."}
+{"from":15,"move":"stake","to":13,"why":"It decides whether there is an observer in there."}
+{"from":16,"move":"under","to":47,"why":"It assumes that learning means getting a fact."}
+{"from":16,"move":"nudge","to":17,"why":"Change 'all the facts' to 'my best guess'."}
+{"from":16,"move":"turn","to":7,"why":"Suppose yes: then the physical facts could stay put and the inside change."}
+{"from":16,"move":"stake","to":19,"why":"A yes means some truths can't be told."}
+{"from":17,"move":"under","to":26,"why":"It assumes imagining finds things out."}
+{"from":17,"move":"nudge","to":48,"why":"Change what it will be like to what will happen."}
+{"from":17,"move":"turn","to":49,"why":"Suppose no: I still have to choose."}

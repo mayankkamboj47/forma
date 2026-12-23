@@ -1,70 +1,50 @@
-# What is this
-Forma is a markup language to create web forms with minimal syntax.
+# Forma
 
-Here is a file called example.forma which creates a form with 2 inputs,
-a "Name" input, with default type text, and an age input, with type "number". 
-```
-Name
-Age : number
-```
-# How to use
+Take any two problems in philosophy. What do they have in common, and can they be collapsed into one?
 
-Once you have a file with your form, such as `example.forma` above,
-execute the command 'node script.js form.forma' and it will generate everything for you. 
+This is a first test with 49 problems, starting from four questions about consciousness.
 
-The rest is to see the form live, if you want to do so. 
+## How the problems were found
 
-1. Start the server using `node server.js <pathtoparsetree> <outputStorage>`. `<pathtoparsetree>` is where your parse tree is saved. By default, parse tree is stored in the `out` folder. `<outputStorage>` is a JSON file, where the data submitted by the users from the frontend is saved. If the filename provided in `outputStorage` doesn't exist, the file is created automatically. 
-2. Visit the frontend file. By default, this is `out/out.html`. 
+No topics were chosen. The walk started from four questions:
 
-Here is a more complete form which demonstrates almost all the features as of Nov 15 2022: 
-```
-Name
-Age|18
-Email|johndoe@mail.org
-Room Number which can take non-numerical input|211 : string
-Pick only one fruit : (apples, bananas, oranges)
-Pick any fruits     : (apples, bananas, oranges)
-!Must pick one fruit : (apples, bananas, oranges)
-!Must select all of these : [I sell my data, I sell my rights, I sell my soul]
-```
+1. Is x conscious?
+2. Does x feel pain?
+3. Is x aware that it is in pain?
+4. What is it like to be a bat?
 
-# Syntax of a line
+Every problem was then opened in the order it was found, with the same four moves:
 
-Each line in forma follows the following syntax : `initials name placeholder rest`.
-Out of these, only name is mandatory.
+- **under**: what does the question take for granted?
+- **nudge**: change one thing in it
+- **turn**: suppose an answer, or run it backwards; what is puzzling now?
+- **stake**: what hangs on the answer?
 
-Here is an example where the initials are `!`, the only initial in forma as of now. Name is age, and placeholder is 19. Forma automatically decides on the type from the placeholder, and will create a number input
-```
-!age|19
-```
+A move leads to a new problem or lands on one already found. The walk stopped at 49 problems, in the middle of opening number 17, so 32 have been found but not opened.
 
-Instead of providing placeholders, you could also manually specify the types
+## What counts as a collapse
 
-```
-!age : number
-```
+Problems are merged on why they are hard, not on what they are about. The single problem has to pass three tests:
 
-This sets the type without specifying the placeholder. In some exceptional cases, you need both : 
-```
-!House Number|192 : string
-```
-Here, the house number placeholder is a number, which will cause forma to behave as if the input is always going to be a number. However, we want to allow for possibilies like `21A` etc., and therefore choose to make the house number a string instead. 
+- both originals can be recovered from it
+- it says less than the two side by side
+- progress on it is progress on both
 
-# The Forma Parser
+"These two are the same problem" is itself a philosophical claim, so every collapse has a **price**: what has to be granted, or what gets lost.
 
-The parser takes the code and returns a parse tree. The parse tree is an object with at least the following attributes: 
-```
-id : string,
-type : string,
-children : Further subtrees
-```
-Apart from these, it may also contain 'placeholder', 'name', 'id' as of Nov 15 2022. The list of optional parameters is likely to grow as more options get added. 
+## Files
 
-To use the parser on a file, issue the filename as a second argument to script.js
-```
-node script.js <myFormaFile>.forma
-```
-The parse tree is by default saved in parseTree.json. You can change this default in script.js
+| File | What it is |
+|---|---|
+| [problems.md](problems.md) | the 49 problems, what each assumes, why it's hard, how it was found |
+| [pairs.md](pairs.md) | every collapse with its price, and some that fail |
+| [clusters.md](clusters.md) | groups computed from the links, and collapses that keep coming back |
+| `problems.jsonl`, `walk.jsonl`, `pairs.txt`, `failures.txt`, `blank_sample.txt` | the data; edit these |
+| `build.py` | checks the data and writes the three pages (`pip install networkx`) |
 
-The parse tree is used by server.js to get some type metadata for the form. Its also passed to parseTreeToHTML module to create a HTML file. 
+## What this can't show yet
+
+- **Links are missing.** 326 of 1,176 pairs collapse so far. After each pass, 30 random blank pairs were read slowly: 9 turned out to collapse after the first pass, and 7 after the second.
+- **One judge.** The same reader (Claude) walked, linked and checked. Knowing the literature surely shaped which neighbours came to mind, whatever the moves were.
+- **The bar may have drifted.** The second pass went looking for collapses the first had missed, and may have accepted weaker ones.
+- **Clusters are weak.** They are only slightly tighter than in a shuffled version of the same links, and got weaker as links were added.

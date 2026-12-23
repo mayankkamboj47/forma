@@ -1,0 +1,329 @@
+# a b | the single problem | what you have to grant, or what gets lost
+1 2 | Is there any felt state of a given kind in x? | Grants that pain is always felt.
+1 3 | Is anything in x there for x? | Grants that noticing is a way of being conscious, not a separate skill.
+1 4 | What, if anything, is it like to be x? | Grants that "nothing" is one of the possible answers about the bat.
+1 5 | How much of an inside does x have, if any? | If it really is yes or no, the only amounts are none and all.
+1 6 | What entitles me to say that something other than me has an inside? | Drops what consciousness is and keeps only how we'd know.
+1 7 | Do the outward facts about a thing settle whether it has an inside? | Treats what we can observe and what is physically there as the same.
+1 11 | What must a body have for there to be an inside? | Grants that whatever gives a particular feeling is what gives feeling at all.
+1 14 | How far can a report of a feeling be trusted? | Leaves out any x that can't report.
+1 18 | What can be known across the line between a point of view and everything else? | Grants that the line is the same from both sides.
+1 21 | How many insides are there here: none, one or several? | Grants that insides can be counted.
+1 22 | Which arrangements of matter have an inside, and why those? | Treats what starts an inside and what keeps it there as the same.
+1 44 | What counts as evidence of a feeling? | Drops the possibility that nothing does.
+2 3 | Is there a pain in x that is there for x? | Grants that some pains might not be.
+2 4 | What do x's states feel like from inside, pain included? | Grants that pain is one entry in a longer list.
+2 6 | How do I get from someone's outside to a feeling of theirs? | Uses pain as a stand-in for every feeling.
+2 9 | When a body is in the state we call pain, is it felt? | Grants that the state can be picked out without the feeling.
+2 10 | Which feeling, if any, goes with this behaviour in someone else? | Treats "none" and "a different one" as answers of the same sort.
+2 11 | What must a body be like in order to hurt? | Grants that one requirement covers every body.
+2 32 | What would have to be true of a state for it to be a pain? | Turns a question about x into a question about pain.
+2 44 | What counts as evidence that something hurts? | Treats the sufferer's word as evidence like any other.
+3 4 | How does x's experience appear to x? | Grants that whatever x notices is part of what it's like.
+3 9 | Is a pain ever there without being noticed? | Grants that feeling and noticing are the same thing.
+3 13 | Does a pain come with someone it is for? | Grants that being aware takes a someone.
+3 14 | How does having a feeling relate to knowing that I have it? | Treats missing a feeling and mistaking it as the same kind of failure.
+3 15 | What does noticing add to what is noticed? | Grants that noticing is a further state.
+3 32 | Which of the things that go with pain does pain need? | Grants that awareness is one candidate among several.
+3 39 | Which reactions to a pain are part of the pain? | Treats noticing and minding as reactions.
+3 46 | Is noticing a state a second state, or the first one turned on itself? | Grants that a feeling can be about something.
+4 6 | What can I know of a point of view that isn't mine? | Treats "is it there" and "what is it like" as more and less of one ignorance.
+4 7 | Do the facts about a body settle what is going on inside it? | Turns "we can't see how they would" into "maybe they don't".
+4 10 | Can anyone tell how another's experience compares with their own? | Treats the bat as an extreme case of you.
+4 16 | Is there something about experience that only having it can teach? | Grants that lacking bat sonar and lacking colour are the same sort of lack.
+4 17 | How far beyond my own experience can imagination reach? | Drops the claim that a fact is being missed.
+4 18 | What can be known across the line between a point of view and everything else? | Grants that the line is the same from both sides.
+4 19 | What does a description lose by leaving out who is describing? | Grants that "nothing" is a possible answer.
+4 47 | What is missing when I know all about an experience but haven't had it? | Drops the bat; any experience will do.
+5 20 | Is there a fact at the blurry edge of a word? | Grants that consciousness is blurry in the way heaps are.
+5 21 | Can insides be measured, in strength or in number? | Grants that strength and number are both measures of the same thing.
+5 22 | Does an inside arrive all at once or bit by bit? | Treats a scale between creatures and a history as the same line.
+5 31 | Is there a scale for experience, within one creature or across several? | Treats how conscious and how much it hurts as amounts of a similar sort.
+5 35 | Can something all-or-nothing rest on changes that are gradual? | Grants that being conscious and being me both look all-or-nothing.
+6 7 | Could everything I see of others be there with no inside? | Blurs "for all I know" with "possible at all".
+6 10 | How much of another's inside can I get from outside? | Treats whether it's there and which one it is as the same reach.
+6 18 | How do I get from my own experience to anything beyond it? | Treats other minds as just more outside world.
+6 23 | How do I get beyond what is present to me now? | Treats you and my past as equally far away.
+6 24 | What links my case to yours? | Blurs knowing about you with meaning something about you.
+6 44 | What could confirm a feeling, besides the one who has it? | Drops the worry that nobody else has any.
+6 48 | What lets the cases I have met speak for the cases I haven't? | Loses that tomorrow arrives to check me and your inside never does.
+7 10 | Could the inside vary while everything outside stays fixed? | Treats a missing inside and a swapped one as the same variation.
+7 11 | How tightly are bodies and insides tied together? | Loses direction: same body with a different inside, or the reverse.
+7 16 | Do the physical facts leave anything out? | Treats what can't be learned from them and what isn't fixed by them as one gap.
+7 19 | Is a complete physical description complete? | Treats "physical" and "from no point of view" as the same.
+7 22 | Does arranging matter in some way ever guarantee an inside? | Treats what makes an inside arrive and what makes it have to be there as one.
+7 26 | Does a story with no visible contradiction describe a way things could be? | Drops everything special to minds.
+7 27 | What can differ between two things that are exactly alike? | Treats having an inside and being me as extras of the same sort.
+7 28 | If the body stayed just as it is, would the feeling make any difference? | Grants that they could be pulled apart at least in thought.
+7 34 | Can two things differ when nothing could show it? | Ignores that the one inside might be able to tell.
+7 37 | When all the facts of one kind are in, are the facts of another kind settled? | Grants that both feelings and oughts are facts.
+8 12 | What is it about feeling that makes it count? | Drops whether anything else counts too.
+8 29 | Does mattering need someone there? | Treats being wronged and mattering as the same.
+8 30 | Can there be harm with nobody feeling it? | Blurs a thing that can't feel with one who never finds out.
+9 14 | Can a feeling and my sense of it come apart? | Treats missing a feeling and mistaking it as the same.
+9 15 | Is an unnoticed state ever a conscious one? | Grants that to feel something is to notice it.
+9 30 | Can things go badly for me without my feeling it? | Grants that an unfelt pain would be bad.
+9 32 | What can be taken away from a pain and leave a pain? | Grants that pain has separable parts.
+9 33 | Can something that is all about how it seems go on when it seems so to nobody? | Grants that colours are like feelings in this respect.
+9 39 | What can be taken away from a pain and leave a pain? | Grants that pain has separable parts.
+10 11 | What makes a feeling in one body the same as a feeling in another? | Drops the difference between can't tell and isn't so.
+10 24 | If our feelings differed and nothing showed it, would that change what we say to each other? | Grants that they could differ that way.
+10 31 | Can feelings in two lives be put side by side? | Treats which feeling and how much of it as the same comparison.
+10 34 | Is a difference that can't show a real one? | Ignores that each of us can tell our own side.
+11 22 | Which features of a body bring a feeling with them? | Drops when and why it began.
+11 27 | Is having the same pattern enough? | Enough for the same feeling may not be enough for the same person.
+11 32 | Is a feeling tied to what the body does, to what it is made of, or to neither? | Makes pain the example for every feeling.
+11 35 | What has to stay the same when the stuff changes? | Treats keeping a feeling and keeping a person as one kind of keeping.
+11 36 | What does it take for two different bodies to be doing the same thing? | Grants that a feeling is something a body does.
+12 29 | Does mattering come from the thing, or from the one it matters to? | Grants that pain's badness is a case of mattering.
+12 30 | Is what's bad for someone always a matter of how things feel to them? | Grants that bad and bad-for-someone are the same.
+12 37 | How can a fact about how things are give a reason to change them? | Drops that pain seems the one case where the reason comes free.
+12 38 | What in a pain gives anyone a reason? | Grants that my reason and yours come from the same place.
+12 39 | Is what's bad about pain the feeling or the minding? | Grants that those are two things.
+13 15 | Does an experience need an observer, and does that observer need another? | Grants that noticing and owning are the same job.
+13 21 | What makes experiences belong together as one someone's? | Grants that belonging together is all there is to being someone.
+13 35 | Is there a me beyond the parts and the experiences? | Treats lasting and being there at all as one question.
+13 38 | What makes a pain mine, and does that count for anything? | Leaves it open that ownership is real and still doesn't count.
+13 40 | Is there an owner over and above what is owned? | Treats having an experience like having a colour.
+13 41 | Is there someone in here doing things, or only things happening? | Treats having and doing as the same role.
+14 33 | When is how it seems all there is to how it is? | Treats colours like feelings.
+14 42 | What ties a judgement to a thing closely enough for it to be wrong about it? | Drops what's special about the judge and the judged being so close.
+14 43 | Is there anywhere that seeming and being can't come apart? | Makes feelings the test case for certainty in general.
+14 44 | Who has the last word on what I feel? | Grants that somebody does.
+15 22 | How does something come to have what nothing before it had? | Treats before in time and before in explanation as the same.
+15 41 | Where does a chain stop when each link gets its standing from the one before? | Treats being conscious and being up to me as standings that get passed along.
+15 45 | Where does a chain stop when each link gets its standing from the one before? | Treats being conscious and being justified as standings that get passed along.
+15 46 | Can something do for itself what it does for others? | Grants that noticing is a way of being about something.
+16 17 | Can any amount of information stand in for having had the experience? | Treats all the facts and my best guess as more and less of the same.
+16 19 | Is anything true that can't be put in a description anyone could use? | Grants that what is learned on seeing red is a truth.
+16 47 | What do I gain when I first have an experience? | Nothing much; these two are nearly one problem already.
+17 26 | What can imagining teach me? | Treats what it would be like and whether it could be as one lesson.
+17 47 | Is there any way to know how something feels except by feeling it? | Drops whether the knowing is of a fact.
+17 48 | How can what I've had so far tell me about what I haven't? | Treats new kinds and new instances as equally new.
+17 49 | How can I judge what I haven't lived? | Drops that the choice will change the judge.
+18 19 | Can we get outside our own point of view? | Treats knowing the world and describing it as one job.
+18 23 | How can I check a source when every check relies on it? | Grants that experience is a source, as memory is.
+18 26 | How can I check a source when every check relies on it? | Grants that experience and imagining are both sources.
+18 33 | What is there when nobody is experiencing it? | Blurs whether it exists with what it's like.
+18 34 | Could the world be different in a way that would make no difference to me? | Shrinks "anywhere" to "anywhere I could look".
+18 43 | What is left if I give up everything that could be mistaken? | Grants that I should start from what is left.
+18 44 | How can I check a source when every check relies on it? | Shrinks the world to one instrument.
+18 45 | What supports the belief that all my other support rests on? | Grants that beliefs about the world are inferred.
+18 48 | How can I check a source when every check relies on it? | Grants that expecting is a source, as sight is.
+19 27 | Would a full description of the world say which one is me? | Grants that which one is me is a fact.
+19 29 | What is left when everyone's point of view is taken away? | Treats describing and valuing as the same sort of view.
+19 33 | Which features of the world are there from no point of view? | Drops what a description is for.
+19 38 | Does "mine" survive in a view from nowhere? | Grants that reasons ought to survive there.
+20 35 | When no small step matters, how can many of them matter? | Grants that being me is blurry in the way heaps are.
+20 36 | Are the divisions there before anyone draws them? | Treats no sharp line and too many lines as the same trouble.
+21 27 | How many of me can there be? | Treats several in one brain and several brains as the same sum.
+21 35 | What does it take to be one someone, at a time or over time? | Grants that both kinds of oneness have the same source.
+21 40 | What makes many things into one? | Treats a subject as one more thing.
+22 28 | How does feeling connect to physical causes, going in and coming out? | Grants that it connects at all.
+22 37 | How can one kind of fact come out of another that has none of it? | Treats arising and following as the same.
+22 41 | How can a whole have a power that none of its parts have? | Treats choosing as something a whole does.
+22 42 | How can one kind of fact come out of another that has none of it? | Grants that being about something is a further fact.
+23 24 | What could show that I'm going on the same way as before? | Puts my earlier self where the other speaker was.
+23 26 | How can I check a source when every check relies on it? | Grants that imagining reports something, as memory does.
+23 44 | How can I check a source when every check relies on it? | Grants that a report of a feeling is a source like memory.
+23 48 | How can I check a source when every check relies on it? | Loses that one looks back and the other forward.
+24 32 | Is pain the part only I have, or the part everyone can see? | Treats what the word means and what the thing is as one.
+24 34 | Does something count if it can never show in what anyone does? | Treats having no use and not being real as the same.
+24 36 | What settles which pattern is being followed? | Treats using a word as running a pattern.
+24 42 | What fixes what is meant? | Treats words and thoughts as pointing in the same way.
+25 31 | How do I weigh what I can't measure? | Treats not knowing whether and not knowing how much as the same.
+25 49 | How should I act when what I need to know can't be known in time? | Drops that one is about another's inside and one about mine.
+26 44 | How can I check a source when every check relies on it? | Grants that instruments stand to reports as arguments stand to imagining.
+26 48 | How can I check a source when every check relies on it? | Treats what could be and what will be as two things we get wrong the same way.
+27 34 | Is there a fact about which one is me, if nothing could show it? | Ignores that the copy and I might each feel sure.
+27 35 | What makes someone the same one? | Treats having two at once and changing bit by bit as one difficulty.
+27 38 | Should I care more about me than about someone just like me? | Drops whether the copy is me and asks what hangs on it.
+27 40 | Can two things share every feature and still be two? | Treats me as one more thing.
+28 32 | Is a feeling the same as what it does? | Grants that if it does nothing it can't be what it does.
+28 41 | Does what goes on in here make anything happen? | Treats feelings and decisions alike.
+29 30 | Is there harm or worth that nobody registers? | Blurs nobody at all with somebody who doesn't know.
+29 33 | Is it in the thing, or in our response to the thing? | Grants that value is like colour in this respect.
+29 37 | Where in the world are the oughts? | Grants that if something matters there is something to be done.
+29 38 | Does mattering come with a someone built in? | Treats needing someone and needing a particular one as the same.
+30 34 | Can something make a difference to me if it never shows up for me? | Shrinks "anywhere" to one life.
+31 38 | How do pains in different lives count against each other? | Drops whether the amounts could ever be known.
+31 49 | How can lives be compared when nobody stands in both? | Treats who I become as a different person.
+32 36 | Can what something does settle what it is? | Grants that a pain could be a pattern.
+32 39 | What can be taken away from a pain and leave a pain? | Grants that pain has separable parts.
+33 36 | Is it there before anyone takes it that way? | Treats seeing and interpreting as one.
+35 40 | What is a thing besides its parts and features? | Treats me as one more thing.
+35 49 | Is the one who comes out the one who went in? | Treats a change of values like a change of parts.
+36 42 | What makes one thing stand for another, apart from someone taking it to? | Treats a pattern as something a process is about.
+37 48 | What takes me from what I have to a conclusion that goes beyond it? | Loses that one gap is in time and the other is in kind.
+41 45 | Where does a chain stop when each link gets its standing from the one before? | Treats being up to me and being justified as standings that get passed along.
+41 49 | Can I be the author of what makes me who I am? | Drops the choices that change nothing about me.
+42 46 | What does a thought need in order to reach its object, even when that is itself? | Treats aiming at itself as an ordinary case of aiming.
+43 45 | Is there a place where the demand for more has to stop? | Treats doubting and asking for reasons as one demand.
+43 46 | Are there thoughts that make themselves true? | Drops every certainty that isn't about the thinking itself.
+45 46 | Can anything hold itself up? | Treats supporting and being about as the same relation.
+45 48 | What supports a way of supporting things? | Narrows all reasons to reasoning from cases.
+# second pass, after a random check showed the first had missed many
+1 9 | Can everything that usually goes with a feeling be there without it? | Grants that x's outward signs are like an unfelt pain.
+1 10 | How much about an inside does the outside give away? | Treats whether there is one and which one it is as more and less of the same.
+1 15 | What makes anything conscious? | Drops which things are, until this is answered.
+1 16 | Do all the outward facts leave something out? | Treats failing to tell and failing to learn as the same.
+1 19 | Would a neutral description of everything mention who is conscious? | Grants that being conscious is part of what there is to describe.
+1 24 | What am I saying when I say that something else is conscious? | Turns a question about x into a question about our words.
+1 28 | Does having an inside make any difference to what a thing does? | Grants that if it does, we could look for the difference.
+1 32 | Is having an inside a matter of what a thing does? | Treats a feeling and being able to feel as the same.
+1 34 | Is there a fact about x that nothing could show? | Grants that the evidence stays silent however long we look.
+1 36 | Is it in x, or in how we take x? | Grants that being conscious could be a matter of reading.
+1 48 | Can what I know from familiar cases be stretched to strange ones? | Treats strange creatures and future days as equally strange.
+2 7 | Could x have all the signs of pain and none of the pain? | Treats this x as the thought experiment.
+2 14 | How far can a report of pain be trusted? | Leaves out any x that can't report.
+2 24 | What am I saying when I say that something else hurts? | Turns a question about x into a question about our words.
+2 28 | Do the signs of pain need the pain? | Grants that the signs can be fully described without it.
+3 7 | Could all the signs of noticing be there with nothing noticed? | Treats noticing as an inner thing, not a doing.
+3 21 | Is the one who hurts the one who reports it? | Grants that one body might hold two.
+3 30 | What changes for me when I find out something that was so already? | Treats feeling something and learning of it as the same.
+3 42 | What makes this a noticing of that? | Treats noticing as one more thought about something.
+3 44 | How could anyone tell whether a pain was noticed? | Grants that being unable to say isn't the same as not noticing.
+4 11 | Do different bodies bring different experiences with them? | Drops what the difference is like.
+4 22 | How do facts about bodies add up to a point of view? | Drops what is seen from it.
+4 24 | What can words do for a feeling the listener has never had? | Treats us as bats to each other.
+4 26 | Does failing to imagine something tell me anything about it? | Treats failing to picture and failing to rule out as the same.
+4 31 | Can I bring my own measure to another creature's life? | Treats what it's like and how much as the same reach.
+4 33 | Is there a way things are, apart from how they are for some creature? | Trades the bat's experience for the bat's world.
+4 49 | What would it be like to be someone I'm not, including someone I may become? | Loses that one of these I can find out.
+5 9 | Is there anything between felt and unfelt? | Grants that a faint feeling is less of a feeling.
+6 11 | Which bodies may I count as like mine? | Grants that being like mine is the evidence.
+6 14 | Is my own case any safer than yours? | Grants that knowing my own mind is a finding, as knowing yours is.
+6 17 | How can my experience tell me about experience I haven't had? | Treats yours and my own future's as equally foreign.
+6 28 | Does an inside leave traces? | Grants that without traces there is nothing to go by.
+6 34 | Is there a difference if I could never find out? | Shrinks "anywhere" to "anywhere I could look".
+6 43 | Is my own mind the only thing I can be sure of? | Drops what mere likelihood could give me.
+7 14 | Could I be wrong that there is anything in here at all? | Grants that my twin would say so too.
+7 18 | Could the inside and the outside each be just as they are without the other? | Blurs "for all I know" with "possible at all".
+7 24 | If your inside were missing, would your words still mean what mine do? | Grants that your twin speaks a language.
+7 32 | Could something do all that pain does and not hurt? | Narrows the whole twin to one state.
+7 40 | Is anything left over when every feature has been listed? | Treats feeling and being a thing as leftovers of the same sort.
+7 42 | Do the physical facts settle what is in a mind? | Treats feelings and thoughts as the same sort of content.
+7 47 | Is what the physical facts leave out a fact? | Grants that they leave something out.
+8 31 | Which lives count, and for how much? | Treats counting at all as counting more than zero.
+8 37 | What about a thing puts a claim on us? | Grants that claims come from how things are.
+8 38 | What about you gives me a reason? | Drops everything that isn't a someone.
+8 39 | Is it feeling that counts, or caring? | Grants that the two can be separated.
+9 13 | Does a feeling have to be somebody's? | Treats being felt and being owned as the same.
+9 18 | Is anything there when nobody is experiencing it? | Treats a pain as one more thing in the world.
+9 21 | If I don't feel it, might someone else in here? | Grants that one body might hold two.
+9 34 | Is a difference that nobody feels a difference? | Shrinks "anywhere" to anyone's experience.
+9 38 | Do pains need owners? | Grants that a pain is felt only by being someone's.
+9 44 | If the body says pain and the person says not, is there a pain? | Grants that the body can say it.
+10 19 | Is there neutral ground from which feelings can be described and compared? | Grants that comparing needs neutral ground.
+10 23 | Are these the same feeling, when they are never side by side? | Treats you and my past self as equally out of reach.
+10 27 | When are two things one and the same, and when only alike? | Treats a feeling as something that could be copied.
+10 28 | If our feelings were swapped, would anything go differently? | Grants that swapping them makes sense.
+10 32 | Could two states do the same work and feel different? | Grants that the work could be exactly the same.
+10 33 | When we both call it red, is there one thing we both see? | Trades pain for colour.
+11 24 | Can one word cover feelings in very different creatures? | Turns what is shared into what can be said.
+11 31 | Can the feelings of very different creatures be compared? | Treats the same sort and the same amount as one comparison.
+11 44 | Can an instrument tuned on us be used on them? | Drops whether there is a fact beyond the instrument.
+11 48 | How far does a rule learned from my own kind reach? | Treats another kind and another day as the same step.
+12 33 | Is the badness in the pain, or in our response to it? | Grants that badness is like colour in this respect.
+13 19 | Could a complete description of the world leave me out? | Grants that if I'm real I should be in it.
+13 27 | Is there more to being me than everything true of me? | Drops the difference between now and later.
+13 30 | Is there someone for things to go badly for? | Grants that harm needs a lasting someone.
+13 43 | Am I sure that I exist, or only that something is going on? | Makes the self the test case for certainty.
+13 46 | Can the one looking be what is looked at? | Treats a self as a thought of itself.
+14 17 | How well do I know my own experience, now or next? | Treats judging and guessing as the same skill.
+14 18 | Can my experience mislead me, about itself or about the world? | Treats the two mistakes as the same kind.
+14 23 | How well do I know my own experience once it's over? | Treats a moment ago as the edge of now.
+14 24 | Could I be using the word for my own feeling wrongly? | Treats misnaming and misjudging as the same.
+14 34 | If I could never find out that I was wrong, would I be? | Grants that nobody else could find out either.
+14 45 | Are there things I can simply tell, without needing a reason? | Drops whether what I can tell supports anything else.
+15 42 | Where does a chain stop when each link gets its standing from the one before? | Treats being conscious and being about something as standings that get passed along.
+16 22 | Does knowing all about the arrangement tell me about the feeling? | Treats what I can work out and what can come about as the same.
+16 24 | What about a feeling can't be handed over in words? | Drops whether it's a fact.
+16 26 | Can I work out by thinking alone what I have never met? | Treats what red is like and what is possible as the same find.
+16 33 | Does seeing red teach me about the tomato or about me? | Grants that it teaches something.
+16 37 | Can a complete list of one kind of fact ever yield another? | Treats learning red and learning what to do as the same step.
+16 40 | Is anything left over when the list is complete? | Treats what the list leaves out as the same in both.
+16 49 | What can be learned only by living it? | Drops that a life changes me more than a colour does.
+17 22 | Can anything really new come from rearranging what was already there? | Treats a new thought and a new kind of thing as new in one sense.
+17 23 | How much of an experience can I hold when I'm not having it? | Treats before and after as the same distance.
+18 24 | How can I know of, or speak of, anything beyond my own experience? | Grants that words start out private.
+18 29 | Is anything there apart from how it is for someone? | Treats existing and mattering as the same kind of standing.
+18 30 | If my life were a fake and I never found out, what would I have lost? | Turns "how do I know" into "why does it matter".
+18 40 | Is there something behind what shows? | Treats the world as a thing and experiences as its features.
+18 42 | How does anything in here reach something out there? | Treats knowing a thing and having it in mind as the same reach.
+19 22 | Can an account from no point of view explain how there came to be points of view? | Treats including them and explaining them as the same.
+19 24 | Is there something that can't be said in words we share? | Treats shared words as words from no point of view.
+19 31 | Could a view that is nobody's weigh one life against another? | Grants that weighing fairly means standing nowhere.
+19 37 | Would a full description of the world say what to do? | Grants that what to do is part of what is real.
+19 40 | Is a thing used up by what can be said about it? | Treats one thing and the whole world alike.
+19 41 | Does a view from outside leave room for my choosing? | Treats being left out and not being there as the same.
+19 46 | Can a description include itself? | Treats the describer as part of the description.
+19 47 | Can everything that is known be written down? | Drops reality and keeps only what we know of it.
+20 21 | Does "how many" always have an answer? | Grants that the trouble with counting minds is blurry edges.
+20 24 | Does anything fix exactly what a word covers? | Treats blurry edges and private feelings as one threat to meaning.
+20 34 | Is there a fact at the edge if nothing could reveal it? | Grants that nothing could.
+20 42 | Does anything fix exactly what a word or thought covers? | Treats missing by a little and missing entirely as the same.
+21 36 | How many things is this one lump doing, and who decides the count? | Grants that a subject could be a pattern.
+21 41 | Which of us in here is deciding? | Grants that there's at least one.
+21 44 | Who is speaking when a brain reports? | Treats a wrong report as someone else's right one.
+22 29 | How did anything come to matter in a world where nothing did? | Grants that mattering began.
+22 40 | When do parts make something more than the parts? | Treats having a feeling and being a thing as extras of the same sort.
+23 27 | Does remembering it mean it was me? | Drops how the memory got there.
+23 34 | If every trace of the past were gone, would it still have gone one way? | Treats being out of reach now and out of reach always as the same.
+23 35 | What ties me to who I was? | Drops whether the tie can be checked.
+23 42 | What makes this a memory of that? | Treats remembering as one more way of being about something.
+23 45 | What supports the belief that all my other support rests on? | Grants that memory gives reasons, not just beliefs.
+24 33 | What do we share when we both say "red"? | Trades pain for colour.
+24 44 | How can a public sign be tied to a private feeling? | Treats words and dials as signs of the same sort.
+24 45 | If every rule needs a rule for following it, how is any followed? | Grants that meaning something is following a rule.
+24 47 | What do I know about a feeling that I can't say? | Grants that there is something.
+24 48 | What makes the next case a continuation of the ones before? | Treats using a word and expecting an event as the same going-on.
+26 27 | Does imagining strange cases show what I am? | Treats the copy as a test of the method.
+26 34 | Is there more to what could be than what we could ever find out? | Treats what might be and what is as the same.
+26 35 | Does imagining strange cases show what I am? | Treats the swaps as a test of the method.
+26 45 | What supports a way of finding out that nothing else can test? | Grants that imagining gives reasons.
+27 36 | If the same pattern runs twice, is it one or two? | Grants that I'm a pattern.
+27 42 | Does being exactly alike carry over what a thing is connected to? | Treats who I am and what I think about as connections.
+28 34 | What is a difference that makes no difference? | Treats causing nothing and showing nothing as the same.
+28 36 | Does the pattern do anything, or only the stuff it is in? | Treats feelings as patterns.
+28 42 | Does what a thought is about change what it does? | Treats feelings and thoughts alike.
+28 44 | When I say it hurts, does the hurt make me say it? | Grants that a report is only as good as its cause.
+29 45 | Is there anything that isn't worth having only for something else? | Treats worth and reasons as passed along in the same way.
+29 49 | Is it worth something because I will value it? | Shrinks "someone" to a later me.
+30 39 | Is it bad for me if it doesn't bother me? | Treats not knowing and not minding as the same.
+30 49 | Who can say what is good for me: me before, me after, or neither? | Grants that my own view of it might not settle it.
+31 44 | How can suffering be measured when every reading rests on someone's word? | Treats comparing people and checking one as the same.
+32 33 | Is it what it does to us, or what it is like? | Treats a pain and a colour as the same sort of thing.
+32 34 | Is there more to a feeling than the difference it makes? | Treats what it does and what could show it as the same.
+32 40 | Is a thing anything besides what it does? | Treats what it does as all of its features.
+32 42 | Is a state the state it is because of what it does? | Treats feeling and being about something alike.
+32 47 | Does a feeling come down to what one can do? | Treats having a feeling and knowing it as the same.
+33 34 | Is there a way things are that goes beyond any way of finding out? | Treats how it looks as the only way of finding out.
+33 40 | Which features does a thing have on its own? | Grants that there is a thing to have them.
+34 35 | Is there a fact about where I went, if nothing could show it? | Ignores that whoever is left might feel sure.
+34 36 | Is there a fact about which pattern it is, if nothing decides? | Treats nothing deciding and nothing showing as the same.
+34 40 | Is there something there that no feature shows? | Grants that only features can show.
+34 42 | Is there a fact about what I mean, if nothing shows it? | Shrinks every difference to differences of meaning.
+35 36 | When does a changed thing still count as the same pattern? | Grants that I'm a pattern.
+35 38 | What is it to me whether it will be me? | Drops when I stop and asks why it matters.
+36 48 | Many patterns fit what has happened so far, so what picks out one? | Treats the process as if it were the past.
+37 38 | How does a fact about you become a reason for me? | Grants that facts about me already are reasons for me.
+37 42 | How can anything be right or wrong when there is only what happens? | Treats a mistaken thought and a wrong act as the same kind of wrong.
+37 45 | Where does the first reason to act come from? | Drops reasons to believe.
+38 39 | What makes a pain a problem for someone? | Grants that a pain could fail to be one.
+38 49 | Why should I care about who I will be? | Treats who I become as someone else.
+39 44 | When a report of a feeling makes no sense to us, who is right? | Turns whether it could happen into whether to believe it.
+41 46 | Can something do for itself what it does for others? | Treats steering and being about as the same.
+41 48 | Does the past settle what comes next? | Loses that for choices I hope not and for sunrises I hope so.
+42 44 | What makes a reading a reading of that? | Treats dials and thoughts alike.
+42 45 | Where does a chain stop when each link gets its standing from the one before? | Treats being about something and being justified as standings that get passed along.
+47 49 | What do I lack before I've lived it? | Drops the choosing.
+# from the random check after the second pass
+17 18 | How far past my own experience can I get? | Treats a new experience and an outside world as equally far.
+16 48 | Does what I have so far contain what comes next? | Treats seeing red and tomorrow as next items in one series.
+19 44 | When the view from inside and the view from outside disagree, which wins? | Treats an instrument as a view from no particular point of view.
+7 21 | Do the physical facts settle how many insides there are: none, one or two? | Treats a missing inside as a count of zero.
+7 13 | Could all of this go on with nobody home? | Treats having nothing inside and having no owner as the same absence.
+2 34 | Is there a fact about whether x hurts that nothing could show? | Grants that the evidence stays silent however long we look.
+24 28 | If the feeling did nothing, could the word be about it? | Grants that a word is about whatever made us say it.
+44 48 | How can I check a source when every check relies on it? | Treats an instrument set up on past reports as a bet on the future.

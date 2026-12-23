@@ -1,0 +1,62 @@
+# After each pass, 30 random blank pairs were read slowly. Doubtful ones count as missed.
+# a b | after pass | verdict | the single problem, if there is one
+10 19 | 1 | missed | Is there neutral ground from which feelings can be described and compared?
+40 44 | 1 | none | -
+5 14 | 1 | none | -
+12 25 | 1 | none | -
+21 45 | 1 | none | -
+2 25 | 1 | none | -
+3 7 | 1 | missed | Could all the signs of noticing be there with nothing noticed?
+30 40 | 1 | none | -
+17 22 | 1 | missed | Can anything really new come from rearranging what was already there?
+3 34 | 1 | none | -
+11 29 | 1 | none | -
+19 22 | 1 | missed | Can an account from no point of view explain how there came to be points of view?
+2 36 | 1 | none | -
+36 46 | 1 | none | -
+16 24 | 1 | missed | What about a feeling can't be handed over in words?
+6 47 | 1 | none | -
+2 14 | 1 | missed | How far can a report of pain be trusted?
+3 25 | 1 | none | -
+13 39 | 1 | none | -
+13 20 | 1 | none | -
+2 49 | 1 | none | -
+7 43 | 1 | none | -
+3 29 | 1 | none | -
+17 39 | 1 | none | -
+13 27 | 1 | missed | Is there more to being me than everything true of me?
+2 37 | 1 | none | -
+30 46 | 1 | none | -
+18 29 | 1 | missed | Is anything there apart from how it is for someone?
+4 28 | 1 | none | -
+7 18 | 1 | missed | Could the inside and the outside each be just as they are without the other?
+17 18 | 2 | missed | How far past my own experience can I get?
+22 30 | 2 | none | -
+38 40 | 2 | none | -
+17 34 | 2 | none | -
+16 48 | 2 | missed | Does what I have so far contain what comes next?
+19 44 | 2 | missed | When the view from inside and the view from outside disagree, which wins?
+23 41 | 2 | none | -
+7 21 | 2 | missed | Do the physical facts settle how many insides there are: none, one or two?
+7 12 | 2 | none | -
+40 47 | 2 | none | -
+20 22 | 2 | none | -
+17 45 | 2 | none | -
+26 28 | 2 | none | -
+25 33 | 2 | none | -
+39 45 | 2 | none | -
+7 13 | 2 | missed | Could all of this go on with nobody home?
+4 15 | 2 | none | -
+16 42 | 2 | none | -
+11 20 | 2 | none | -
+5 38 | 2 | none | -
+4 9 | 2 | none | -
+21 28 | 2 | none | -
+41 47 | 2 | none | -
+30 37 | 2 | none | -
+26 33 | 2 | none | -
+2 34 | 2 | missed | Is there a fact about whether x hurts that nothing could show?
+24 28 | 2 | missed | If the feeling did nothing, could the word be about it?
+14 40 | 2 | none | -
+27 43 | 2 | none | -
+33 47 | 2 | none | -
