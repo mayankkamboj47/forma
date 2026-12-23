@@ -36,4 +36,4 @@ Neither is a mere abstraction, then, but they push back differently. 2 pushes ba
 
 - Would the mind that only sees colours be wronged by being switched off?
 - Is it the hurting that matters, or the minding? Some people report pain they don't mind.
-- Is there something else that does for a problem what pain does for this one? Love is the best candidate so far. Two readers who answered the same nine questions about 21 things both put it among the nearest to pain: hidden, felt from inside, and not learned by being told.
+- Is there something else that does for a problem what pain does for this one? Love is the best candidate so far. Two readers who answered the same nine questions about 21 things both put it among the nearest to pain: it can be hidden from everyone but one, and it is felt from inside.
