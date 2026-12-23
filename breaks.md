@@ -274,7 +274,7 @@ At tomorrow: it shows whether my prediction was right. Nothing arrives to show t
 
 At waking up: I'll wake up as that later someone, however strange. I'll never wake up as you.
 
-## It shows, but only to one (17)
+## It shows, but only to one (18)
 
 What shows to nobody else shows to whoever has it.
 
@@ -321,6 +321,10 @@ At each side: my feeling shows to me and yours to you. Only the comparison shows
 **13. Is there someone who has my experiences, or only the experiences?** / **40. Is a thing anything over and above its features?**
 
 At the stone: it has no view on whether it is more than its features. I seem to have one.
+
+**19. Can a description from no particular point of view include everything real?** / **33. Is a tomato still red when nobody is looking?**
+
+At the looking itself: red can be moved off the tomato and into whoever sees it. How it looks to them has nobody further to be moved into.
 
 **19. Can a description from no particular point of view include everything real?** / **40. Is a thing anything over and above its features?**
 
@@ -534,17 +538,13 @@ At meeting: my copy and I could shake hands. Two subjects in one brain couldn't.
 
 At the rival: replaced bit by bit, I never have to face one.
 
-## No break found (3)
+## No break found (2)
 
 These may be one problem already.
 
 **3. Is x aware that it is in pain?** / **9. Can there be a pain that nobody feels?**
 
 No clear break. To split them you'd need a pain that is felt but not noticed, and whether there are any is the very thing in dispute.
-
-**11. Can the same feeling occur in creatures made of different stuff?** / **32. Is a state a pain because of how it feels or because of what it does?**
-
-No clear break. Whatever makes it a pain is what the other stuff would have to supply. To split them you'd need a feeling tied neither to its work nor to its stuff.
 
 **16. If I knew every physical fact about colour, would I learn anything by seeing red?** / **47. Is knowing how something feels knowing a fact, or having an ability?**
 

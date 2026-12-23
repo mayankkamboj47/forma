@@ -825,7 +825,7 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 32. Is a state a pain because of how it feels or because of what it does?**
 
 - **One problem:** Is a feeling tied to what the body does, to what it is made of, or to neither?
-- **They part:** No clear break. Whatever makes it a pain is what the other stuff would have to supply. To split them you'd need a feeling tied neither to its work nor to its stuff.
+- **They part:** At doing the same job: that would settle that the other creature is in pain, and leave open whether its pain feels like ours.
 - **Price:** Makes pain the example for every feeling.
 
 **with 35. If my parts were replaced one by one, when would I stop being me?**
@@ -1279,7 +1279,7 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 33. Is a tomato still red when nobody is looking?**
 
 - **One problem:** Which features of the world are there from no point of view?
-- **They part:** At shape: the tomato can lose its red in such a description and keep its roundness.
+- **They part:** At the looking itself: red can be moved off the tomato and into whoever sees it. How it looks to them has nobody further to be moved into.
 - **Price:** Drops what a description is for.
 
 **with 38. Does it matter whose pain it is?**

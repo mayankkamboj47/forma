@@ -72,7 +72,7 @@
 10 34 | owner | At each side: my feeling shows to me and yours to you. Only the comparison shows to nobody.
 11 22 | - | At a world where everything feels: the second question vanishes and the first is untouched.
 11 27 | both | At two at once: two creatures can share a feeling. They can't both be me.
-11 32 | none | No clear break. Whatever makes it a pain is what the other stuff would have to supply. To split them you'd need a feeling tied neither to its work nor to its stuff.
+11 32 | - | At doing the same job: that would settle that the other creature is in pain, and leave open whether its pain feels like ours.
 11 35 | - | At the steps between: a feeling can stop and start again. I may have to last through every step.
 11 36 | reader | At the reader: which pattern a machine runs may depend on who is reading it. Whether it hurts can't.
 12 29 | - | At the empty world: pain always brings its someone along, so it can't test whether mattering needs one.
@@ -112,7 +112,7 @@
 18 48 | arrives | At tomorrow: every day gives the one a fresh chance to fail. Nothing does that for the other.
 19 27 | - | At the loss: a view left out may be something real. "Which one is me" may not be.
 19 29 | - | At the empty world: describing it is easy. Saying whether it matters is the hard part.
-19 33 | - | At shape: the tomato can lose its red in such a description and keep its roundness.
+19 33 | owner | At the looking itself: red can be moved off the tomato and into whoever sees it. How it looks to them has nobody further to be moved into.
 19 38 | stake | At what we want: a neutral picture with no "mine" in it is missing something. A neutral justice with no "mine" in it may be the point.
 20 35 | stake | At the one being replaced: nobody asks the heap how it feels about the last grain.
 20 36 | - | At too few and too many: a borderline case has no line in it. A loose reading allows every line.
