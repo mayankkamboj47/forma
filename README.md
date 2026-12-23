@@ -62,6 +62,7 @@ So every collapse also records where it breaks. The way to find the spot is to t
 | [pairs.md](pairs.md) | every collapse, where the two part, its price, and some collapses that fail |
 | [breaks.md](breaks.md) | the kinds of break that kept coming back |
 | [walks.md](walks.md) | what other walkers found from the same start, and what a walk from "What is 2?" found |
+| [two-and-consciousness.md](two-and-consciousness.md) | that one pair, followed answer by answer to where it breaks |
 | [ladder.md](ladder.md) | the same nine questions asked of 21 "What is x?" problems, to see where any two part |
 | [clusters.md](clusters.md) | groups computed from the links, and collapses that keep coming back |
 | `problems.jsonl`, `walk.jsonl`, `pairs.txt`, `breaks.txt`, `failures.txt`, `blank_sample.txt` | the data; edit these |
