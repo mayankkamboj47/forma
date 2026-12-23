@@ -201,3 +201,24 @@ A fifth walk (D) made the same moves from one question, "What is 2?". It never a
 - Could something act just as if it felt, and feel nothing?
 - Is suffering worse for someone who knows they are suffering?
 - Would a world without pain be better?
+
+# Two ways of mattering
+
+Both neighbourhoods reach questions about what matters, but not the same ones. From consciousness they are nearly all about the one something **happens to**. From 2 they are nearly all about the one who **does** it. The sorting is in `walks/mattering.txt`.
+
+| Walk | about the one it happens to | about the one who does it | neither |
+|---|---|---|---|
+| consciousness, first walk | 6 | 0 | 2 |
+| consciousness, A | 13 | 1 | 1 |
+| consciousness, B | 12 | 2 | 1 |
+| consciousness, C | 14 | 1 | 4 |
+| from 2 | 1 | 4 | 1 |
+
+How the walk from 2 gets there:
+
+- What is 2? *under* → Do numbers exist, or are they only something we say? *under* → What does it mean for something to exist? *stake* → Can you do wrong to someone who does not exist yet?
+- What is 2? *under* → Do numbers exist, or are they only something we say? *nudge* → Is money real, if it only works because we all believe in it? *nudge* → Would cruelty still be wrong if everyone thought it was fine?
+- What is 2? *under* → Do numbers exist, or are they only something we say? *nudge* → Is money real, if it only works because we all believe in it? *turn* → Am I bound by rules I never agreed to?
+- What is 2? *under* → Do numbers exist, or are they only something we say? *nudge* → Is money real, if it only works because we all believe in it? *stake* → Who is to blame when everyone plays a small part in something harmful?
+- What is 2? *under* → Do numbers exist, or are they only something we say? *turn* → How can we know about something we can never touch, see or be affected by? *stake* → Is it ever right to believe something you have no evidence for?
+- What is 2? *nudge* → What makes something one thing rather than several? *nudge* → What makes something the same thing it was yesterday? *stake* → Does someone who has completely changed still deserve punishment for what they did long ago?

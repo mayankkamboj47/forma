@@ -1,0 +1,20 @@
+# Every question in the walks about what matters, sorted by whom it is about.
+# to    = someone something happens to: what is good or bad for them, or owed to them
+# by    = someone who does something: what they are answerable for or bound by
+# other = neither, for example whether anything matters at all
+# "How should I treat something that might feel?" counts as "to": what is in doubt is the one treated.
+M to 8 12 25 30 31 38
+M by
+M other 29 37
+A to 8 12 16 19 23 32 33 34 41 44 45 46 49
+A by 27
+A other 31
+B to 8 12 15 21 28 30 31 32 35 40 42 46
+B by 41 43
+B other 29
+C to 8 10 12 16 23 32 33 37 38 42 44 45 46 48
+C by 27
+C other 31 34 39 43
+D to 25
+D by 28 29 33 43
+D other 27
