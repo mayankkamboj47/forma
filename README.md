@@ -2,7 +2,7 @@
 
 Take any two problems in philosophy. What do they have in common, and can they be collapsed into one?
 
-This is a first test with 49 problems, starting from four questions about consciousness.
+This is a first test, growing outwards from four questions about consciousness.
 
 ## How the problems were found
 
@@ -40,6 +40,20 @@ Two problems can look the same all the way up to one spot, and the spot is the i
 
 So every collapse also records where it breaks. The way to find the spot is to take an answer that works for one problem, carry it to the other, and see where it first fails.
 
+## What has turned up so far
+
+**From consciousness, everyone finds the same core.** The walk was repeated by three fresh agents. Eleven problems turned up in all four walks, and another 13 in three of them. ([walks.md](walks.md))
+
+**The first walk's detours were its own.** Induction, memory, free will, what thoughts are about, is and ought, where reasons stop: none of the repeats went there. They first looked like a sign that consciousness has no clear edge. They were a sign of who was walking.
+
+**They belong to the neighbourhood of 2.** A fifth walk started from "What is 2?" and reached induction, memory, choice and aboutness without help. It gets to minds through *oneness*:
+
+> What is 2? → What makes something one thing? → Am I one thing, or many? → Is there really a me, or only thoughts and feelings?
+
+**It never gets to pain.** In 49 problems the walk from 2 never asks about hurting or suffering, and it misses 20 of the 24 problems that three or four of the other walks share. The two regions meet at blurry edges, wholes and parts, other minds, and whether there is a me. Past that, pain is on one side only.
+
+**Pain isn't the first place 2 and consciousness part.** Put the same nine questions to both and they split early: consciousness can begin and end, can be hidden from everyone but one, and can't be learned from being told. None of that does anyone any harm. Pain doesn't make the first difference; it makes the earlier ones count. Being hidden is only a curiosity until what is hidden is that someone is hurting. ([ladder.md](ladder.md))
+
 ## Files
 
 | File | What it is |
@@ -47,13 +61,16 @@ So every collapse also records where it breaks. The way to find the spot is to t
 | [problems.md](problems.md) | the 49 problems, what each assumes, why it's hard, how it was found |
 | [pairs.md](pairs.md) | every collapse, where the two part, its price, and some collapses that fail |
 | [breaks.md](breaks.md) | the kinds of break that kept coming back |
+| [walks.md](walks.md) | what other walkers found from the same start, and what a walk from "What is 2?" found |
+| [ladder.md](ladder.md) | the same nine questions asked of 21 "What is x?" problems, to see where any two part |
 | [clusters.md](clusters.md) | groups computed from the links, and collapses that keep coming back |
 | `problems.jsonl`, `walk.jsonl`, `pairs.txt`, `breaks.txt`, `failures.txt`, `blank_sample.txt` | the data; edit these |
 | `build.py` | checks the data and writes the pages (`pip install networkx`) |
 
 ## What this can't show yet
 
+- **The repeats weren't fully blind.** At least one of the agents could see some of the conversation this project came from, including the remark about 2 and pain. They are also the same kind of reader as the first.
 - **Links are missing.** 326 of 1,176 pairs collapse so far. After each pass, 30 random blank pairs were read slowly: 9 turned out to collapse after the first pass, and 7 after the second.
-- **One judge.** The same reader (Claude) walked, linked and checked. Knowing the literature surely shaped which neighbours came to mind, whatever the moves were.
+- **One judge.** Every link, every break and every answer on the ladder comes from the reader who made the first walk (Claude).
 - **The bar may have drifted.** The second pass went looking for collapses the first had missed, and may have accepted weaker ones.
 - **Clusters are weak.** They are only slightly tighter than in a shuffled version of the same links, and got weaker as links were added.
