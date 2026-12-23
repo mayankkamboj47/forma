@@ -1,19 +1,19 @@
-# Problems that more than one walk found. M is the first walk (problems.jsonl); A, B and C are the repeats.
+# Problems that more than one walk found. M is the first walk (problems.jsonl); A, B and C are the repeats. D started from "What is 2?".
 # Counted as the same only if an answer to one would be an answer to the other.
 Does being conscious come in degrees, or is it yes or no? | M5 A5 A22 B5 C5
-How do I know anyone but me has an inside? | M6 A7 B7 C9
+How do I know anyone but me has an inside? | M6 A7 B7 C9 D31
 Does something need an inside for it to matter how it is treated? | M8 A8 B8 C8
 Can there be a pain that nobody notices? | M9 A13 B9 C13
 Is my pain the same feeling as yours? | M10 A10 B10
 What makes pain bad? | M12 A12 B35 C12
-Is there someone who has my experiences, apart from the experiences? | M13 A35 B33 C15
+Is there someone who has my experiences, apart from the experiences? | M13 A35 B33 C15 D46
 Can I be wrong about what I'm feeling? | M14 A15 C14
 If I knew every physical fact, would I still be missing something? | M16 A18 B16 C18
 Is there anything outside my experience? | M18 A29
 Can everything be described from no point of view? | M19 C19
-Are blurry edges in the world, or in how we sort it? | M20 B22 C21
+Are blurry edges in the world, or in how we sort it? | M20 B22 C21 D37 D44
 Can one brain hold more than one mind? | M21 A25 C25
-How could feeling come from things that feel nothing? | M22 A26
+How could feeling come from things that feel nothing? | M22 A26 D48
 How can we mean the same by "pain"? | M24 A40 B37 C35
 How should I treat something that might have an inside? | M25 A23 B28 C23
 Does the feeling do anything? | M28 A43 B38 C28
@@ -21,8 +21,8 @@ Does anything matter apart from mattering to someone? | M29 A31 B29 C43
 Can something be bad for me if I never find out? | M30 A49 C48
 Can one suffering be weighed against another? | M31 A41 B19
 Is a red thing still red when nobody is looking? | M33 A36 B34
-If nothing could ever show the answer, is there one? | M34 A30
-How much could I change and still be me? | M35 C17
+If nothing could ever show the answer, is there one? | M34 A30 D24 D36
+How much could I change and still be me? | M35 C17 D41
 Is someone else's pain a reason for me? | M38 A45 B12
 Could someone be in pain and not mind it? | M39 A42
 Is there anything I can't be wrong about? | M43 C49
@@ -30,10 +30,10 @@ Could someone else know better than me what I feel? | M44 B36 C36
 Could something act just as if it felt, and feel nothing? | A11 B27 C11
 Is suffering worse for someone who knows they are suffering? | A16 B15 C16
 Would a world without pain be better? | A46 B40 C46
-When is a whole more than its parts? | A24 B24 C24
+When is a whole more than its parts? | A24 B24 C24 D3
 Is consciousness one thing or several under one name? | A20 B18
-Can a group have a mind of its own? | A6 C6
-Can a group be to blame when none of its members is? | A27 C27
+Can a group have a mind of its own? | A6 C6 D47
+Can a group be to blame when none of its members is? | A27 C27 D29
 Can you wrong someone who is dead? | A32 B30
 Is it wrong to kill someone painlessly? | B46 C45
 Does noticing a feeling change it? | A47 B14
@@ -42,3 +42,7 @@ Is x aware of itself? | A14 B13
 Could I be wrong that I'm conscious at all? | A28 B25
 Is pain always bad for whoever feels it? | A44 C44
 Can there be things in my mind that I don't know about? | A48 C47
+How do I know my memories are of things that happened? | M23 D40
+Why expect the future to be like the past? | M48 D18
+What makes a thought about one thing and not another? | M42 D19
+Are my choices up to me? | M41 D21

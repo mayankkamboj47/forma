@@ -59,19 +59,15 @@ The same four questions and the same moves, walked again by three fresh agents (
 - Can the same feeling occur in creatures made of different stuff?
 - If noticing makes a state conscious, what makes the noticing conscious?
 - Can I know what an experience will be like before I have it?
-- How do I know my memories are of things that happened?
 - Does being able to imagine something show that it is possible?
 - Would a perfect copy of me be me?
 - Is a state a pain because of how it feels or because of what it does?
 - What makes a physical process count as running one pattern and not another?
 - How do we get from what is the case to what ought to be?
 - Is a thing anything over and above its features?
-- Are my choices up to me?
-- What makes a thought about one thing and not another?
 - If every reason needs a reason, where does justification stop?
 - Can a thought be about itself?
 - Is knowing how something feels knowing a fact, or having an ability?
-- Why expect the future to be like the past?
 - How can I choose something when I can't know its worth until I've chosen it?
 
 ## Only in A
@@ -124,3 +120,84 @@ The same four questions and the same moves, walked again by three fresh agents (
 - Is a feeling nothing more than something happening in the body?
 - Could something act exactly as if it understands and understand nothing?
 - Would a friend who acted perfectly but felt nothing be just as good?
+
+# Starting from 2
+
+A fifth walk (D) made the same moves from one question, "What is 2?". It never asks about pain, hurting or suffering. This is where it runs into the others, and how it got there.
+
+**How do I know anyone but me has an inside?**
+
+- What is 2? *under* → Do numbers exist, or are they only something we say? *turn* → How can we know about something we can never touch, see or be affected by? *nudge* → How can I know what someone else feels, when I can never feel it myself?
+
+**Is there someone who has my experiences, apart from the experiences?**
+
+- What is 2? *nudge* → What makes something one thing rather than several? *stake* → Am I one thing, or many things working together? *under* → Is there really a me, or only thoughts and feelings going on?
+
+**Are blurry edges in the world, or in how we sort it?**
+
+- What is 2? *nudge* → What makes something one thing rather than several? *under* → Does the world come already divided into things, or do we do the dividing? *nudge* → Are there real kinds of things, like dogs and gold, or do we just sort things to suit ourselves?
+- What is 2? *nudge* → What makes something one thing rather than several? *turn* → If you take a thing apart bit by bit, at what moment does it stop being there? *under* → Can the world itself be blurry, or is it only our words that are?
+
+**How could feeling come from things that feel nothing?**
+
+- What is 2? *nudge* → What makes something one thing rather than several? *stake* → Am I one thing, or many things working together? *turn* → If I am made of parts that feel nothing, how is it that I feel anything?
+
+**If nothing could ever show the answer, is there one?**
+
+- What is 2? *under* → Do numbers exist, or are they only something we say? *under* → What does it mean for something to exist? *turn* → If something makes no difference to anything, is it there at all?
+- What is 2? *under* → Do numbers exist, or are they only something we say? *stake* → Can something be true if there is nothing that makes it true? *stake* → When nothing could ever settle a disagreement, is one side still wrong?
+
+**How much could I change and still be me?**
+
+- What is 2? *nudge* → What makes something one thing rather than several? *nudge* → What makes something the same thing it was yesterday? *nudge* → What makes me the same person I was as a child?
+
+**When is a whole more than its parts?**
+
+- What is 2? *nudge* → What makes something one thing rather than several?
+
+**Can a group have a mind of its own?**
+
+- What is 2? *nudge* → What makes something one thing rather than several? *stake* → Am I one thing, or many things working together? *nudge* → Could a group of people have a mind of its own?
+
+**Can a group be to blame when none of its members is?**
+
+- What is 2? *under* → Do numbers exist, or are they only something we say? *nudge* → Is money real, if it only works because we all believe in it? *stake* → Who is to blame when everyone plays a small part in something harmful?
+
+**How do I know my memories are of things that happened?**
+
+- What is 2? *nudge* → What makes something one thing rather than several? *nudge* → What makes something the same thing it was yesterday? *under* → How do I know yesterday really happened, and is not just something I seem to remember?
+
+**Why expect the future to be like the past?**
+
+- What is 2? *stake* → Why do sums done on paper tell us what will happen to a bridge? *under* → Why should the world go on tomorrow behaving the way it has up to now?
+
+**What makes a thought about one thing and not another?**
+
+- What is 2? *stake* → Why do sums done on paper tell us what will happen to a bridge? *nudge* → How can a thought in my head be about something far away from it?
+
+**Are my choices up to me?**
+
+- What is 2? *stake* → Why do sums done on paper tell us what will happen to a bridge? *stake* → If sums could tell in advance everything I will do, would I still be choosing?
+
+## Found by three or four of the others, and never reached from 2
+
+- Does being conscious come in degrees, or is it yes or no?
+- Does something need an inside for it to matter how it is treated?
+- Can there be a pain that nobody notices?
+- Is my pain the same feeling as yours?
+- What makes pain bad?
+- Can I be wrong about what I'm feeling?
+- If I knew every physical fact, would I still be missing something?
+- Can one brain hold more than one mind?
+- How can we mean the same by "pain"?
+- How should I treat something that might have an inside?
+- Does the feeling do anything?
+- Does anything matter apart from mattering to someone?
+- Can something be bad for me if I never find out?
+- Can one suffering be weighed against another?
+- Is a red thing still red when nobody is looking?
+- Is someone else's pain a reason for me?
+- Could someone else know better than me what I feel?
+- Could something act just as if it felt, and feel nothing?
+- Is suffering worse for someone who knows they are suffering?
+- Would a world without pain be better?
