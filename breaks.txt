@@ -1,0 +1,327 @@
+# a b | what kind of break, if it kept coming back | where the two stop being the same
+1 2 | stake | At a creature that sees colours and never hurts: the first answer is yes, the second is no, and it's unclear what we would owe it.
+1 3 | - | At a creature too absorbed to notice itself: there may be plenty going on in it and nobody taking note.
+1 4 | starts | At "yes": that ends the first question and only opens the second.
+1 5 | starts | At the faintest flicker: enough to settle the first, while the second asks how faint.
+1 6 | - | At me: I'm one x whose case I don't have to infer.
+1 7 | - | At "could": every real x might be conscious and a hollow one still be possible.
+1 11 | - | At someone in a coma: they are made of the right stuff, so the second question is silent and the first is urgent.
+1 14 | - | At anything that can't judge itself: it can be conscious without being right or wrong about it.
+1 18 | owner | At who else would know: if x has an inside, x knows. If there's no world, nobody out there knows it.
+1 21 | starts | At one: the first question stops there and the second has just started counting.
+1 22 | - | At the finished creature: knowing how minds began needn't tell me whether this x has one.
+1 44 | - | At something that can't report: there is no disagreement to settle, and the first question is still there.
+2 3 | - | At a body too busy to attend: the pain may be felt and still not be noted.
+2 4 | - | At sonar: I know pain from my own case, so "yes" tells me something. Nothing in my case helps with sonar.
+2 6 | - | At how much is doubted: one asks about this x, the other doubts everybody at once, and then no wince helps.
+2 9 | starts | At a creature with no pain state at all: the first is answered no, and the second never comes up.
+2 10 | stake | At what to do: if x's pain is different from mine it still needs stopping. If there is none, it doesn't.
+2 11 | - | At a body like mine under anaesthetic: the stuff is right, and whether it hurts is still a question.
+2 32 | - | At the lobster: two people can agree on what pain is and still disagree about whether it has any.
+2 44 | - | At something that can't report: there is no disagreement to settle, and the first question is still there.
+3 4 | - | At the fridge hum I notice only when it stops: it may have been part of what it was like all along.
+3 9 | none | No clear break. To split them you'd need a pain that is felt but not noticed, and whether there are any is the very thing in dispute.
+3 13 | - | At noticing with no "I" in it: a dog might notice the pain without noticing that it is the dog's.
+3 14 | wrong | At the kind of failure: missing a pain leaves me silent, mistaking one leaves me sure.
+3 15 | - | At the second step: one question is asked once, the other is asked again of every answer.
+3 32 | - | At a pain that is noticed and does nothing: that settles the first and is exactly what puzzles the second.
+3 39 | - | At the order: an unnoticed pain can't be minded, but an unminded pain can be noticed.
+3 46 | - | At something to lean on: a noticing has a pain to be about, a thought about itself has only itself.
+4 6 | starts | At the inside: the first grants from the start what the second hopes to reach.
+4 7 | - | At what my ignorance shows: the bat needs only a gap in what I can grasp, the hollow twin needs a gap in the world.
+4 10 | - | At talking: you and I at least have words to compare, even if they mislead us.
+4 16 | arrives | At the cure: I can go and see red, but I can't go and be a bat.
+4 17 | arrives | At waiting: my own next experience will come and tell me. The bat's never will.
+4 18 | starts | At what is granted: the bat's side is taken to be there, and the world's side is just what is in doubt.
+4 19 | - | At why it's missing: the bat's view is missing because I can't have it, all the others because I left them out on purpose.
+4 47 | - | At learning to click and listen for walls: that gives me an ability and still leaves the bat's case where it was.
+5 20 | stake | At the borderline case itself: it's nothing to a heap whether it counts as one.
+5 21 | - | At adding up: two subjects don't make one that is twice as conscious.
+5 22 | - | At now: degrees can be looked for in creatures alive today. The first time is gone.
+5 31 | owner | At the second creature: a scale within one life can be felt by whoever lives it, a scale across lives by nobody.
+5 35 | - | At halfway: halfway to not being me may leave someone else there. Halfway to not being conscious leaves nobody to take over.
+6 7 | - | At ordinary life: I can be sure you aren't hollow and still grant that a hollow twin is possible.
+6 10 | stake | At what to do: if your pain is different from mine I still owe you help. If it's missing, I don't.
+6 18 | stake | At being doubted: a table doesn't mind.
+6 23 | arrives | At having once had it: the past was mine to check for a moment. Your inside never was.
+6 24 | - | At getting along: we can use the word perfectly well together while I still wonder whether you feel anything.
+6 44 | starts | At the patient: arguing over what they feel already grants that they feel.
+6 48 | arrives | At tomorrow: it comes and checks my guess. Your inside never does.
+7 10 | stake | At what is left: a swapped feeling can still hurt. A missing one can't.
+7 11 | - | At evidence: a talking machine could bear on the second. Nothing that happens could bear on a twin that is only possible.
+7 16 | - | At being fixed: what can't be learned from the facts may still be settled by them.
+7 19 | - | At "I": even if feelings were entirely physical, a view from nowhere would still leave out which one is mine.
+7 22 | - | At "it just does": that could be why feeling began, and a hollow twin would still be possible.
+7 26 | - | At fool's gold: I can think I'm imagining gold and only be imagining something that looks like it. What seems like pain is pain, so that excuse is gone.
+7 27 | both | At the second body: the copy stands over there for everyone to see. What the hollow twin lacks shows to nobody.
+7 28 | - | At the scream: if feelings do real work, the hollow twin needs something else to do it. That counts against the twin without ruling it out.
+7 34 | owner | At the first person: this difference does show up, for me and only for me.
+7 37 | - | At two worlds alike in every fact: I can imagine them differing in what is felt, but not in what is right.
+8 12 | - | At a promise to the dead: the first is exactly about that, and the second has nothing to say.
+8 29 | - | At a painting: it has no inside and still matters to those who have one.
+8 30 | - | At finding out: the betrayed could and don't. A stone couldn't.
+9 14 | wrong | At what I never judge: I could be right about every pain I consider and still have others.
+9 15 | - | At the second step: only one of them goes on to ask about the noticing.
+9 30 | - | At when: an unfelt pain would have a time and a place. Having been deceived has no moment at which it hurts.
+9 32 | - | At the other pieces: take away the damage instead of the feeling and only the second question moves.
+9 33 | - | At what is left: the tomato is still there to be red. With the feeling gone, nothing is left to be the pain.
+9 39 | - | At saying it: people do say "it hurts and I don't mind". Nobody says "it hurts and I don't feel it".
+10 11 | - | At our bodies: yours being like mine is some reason to expect the same feeling. Across different stuff that reason goes.
+10 24 | - | At the word: our feelings could differ and the word go on working perfectly.
+10 31 | stake | At the last dose: I can leave it open whether your pain is like mine, but not which of us gets the medicine.
+10 34 | owner | At each side: my feeling shows to me and yours to you. Only the comparison shows to nobody.
+11 22 | - | At a world where everything feels: the second question vanishes and the first is untouched.
+11 27 | both | At two at once: two creatures can share a feeling. They can't both be me.
+11 32 | none | No clear break. Whatever makes it a pain is what the other stuff would have to supply. To split them you'd need a feeling tied neither to its work nor to its stuff.
+11 35 | - | At the steps between: a feeling can stop and start again. I may have to last through every step.
+11 36 | reader | At the reader: which pattern a machine runs may depend on who is reading it. Whether it hurts can't.
+12 29 | - | At the empty world: pain always brings its someone along, so it can't test whether mattering needs one.
+12 30 | - | At death: nothing hurts, so if it is bad, its badness comes from somewhere else.
+12 37 | stake | At the one who hurts: for them there seems to be no step at all between "this hurts" and "make it stop".
+12 38 | stake | At yours: the same thing may make both pains bad, and only one of them gets me out of my chair.
+12 39 | - | At what gets settled first: before asking whether an unminded pain is bad, we have to agree that it's pain.
+13 15 | - | At the owner: owning an experience needn't be noticing it, so an owner needn't start the chain.
+13 21 | starts | At none: the second takes for granted that there is something to count.
+13 35 | - | At a life one instant long: someone has it, and nothing had to last.
+13 38 | stake | At nobody: with no owners the pains still hurt, and "whose" drops out as a reason to ignore them.
+13 40 | owner | At the stone: it has no view on whether it is more than its features. I seem to have one.
+13 41 | - | At being carried along: someone can have everything happen to them and do nothing.
+14 33 | - | At the light switch: I can look at the tomato in better light. There is no better light for a feeling.
+14 42 | - | At distance: a thought about a star could fail to reach it. A feeling I'm having seems to be reached already.
+14 43 | - | At arithmetic: "2 + 2 = 4" may be as safe as any feeling, and it isn't one.
+14 44 | - | At the judge: I could be wrong with nobody better placed to say so.
+15 22 | - | At when: one chain is running now, the other started once.
+15 41 | - | At the stop: a state that is simply conscious sounds fine. A choice that simply happens sounds like luck.
+15 45 | - | At the circle: beliefs might hold each other up. Two states each making the other conscious sounds like a trick.
+15 46 | wrong | At contradiction: a thought about itself can say that it is false. A noticing can't.
+16 17 | - | At what is missing: with a guess it may be facts. With every fact in hand it can't be.
+16 19 | - | At being mentioned: red could be in the complete description and still not be learnable from it.
+16 47 | none | No clear break. To split them, seeing red would have to give me something that is neither a fact nor an ability.
+17 26 | arrives | At the correction: the experience comes and puts my picture right. Nothing comes to correct what I took to be possible.
+17 47 | - | At a shade between two I know: I might have it in advance, whichever kind of knowing it is.
+17 48 | - | At newness: tomorrow's sunrise is one more of the same. A first child isn't.
+17 49 | - | At the taster: I might foresee the taste exactly and not foresee who will be tasting.
+18 19 | - | At success: I could be certain there is a world and still have no neutral way to describe all of it.
+18 23 | - | At a second opinion: the world can help me check a memory. Nothing stands beside the world to check it.
+18 26 | arrives | At interruption: the world breaks in on me. What is possible never does.
+18 33 | - | At the tomato: I can be sure it is there and not sure that it is red.
+18 34 | arrives | At being found out: a grand deception could end tomorrow. A difference that can't show can't.
+18 43 | - | At arithmetic: it's safe from error and tells me nothing about what is outside.
+18 44 | - | At a second instrument: one gauge can be set beside another. I have no second experience to set beside mine.
+18 45 | - | At a good stopping place: I could find where reasons end and still find it was all on my side.
+18 48 | arrives | At tomorrow: every day gives the one a fresh chance to fail. Nothing does that for the other.
+19 27 | - | At the loss: a view left out may be something real. "Which one is me" may not be.
+19 29 | - | At the empty world: describing it is easy. Saying whether it matters is the hard part.
+19 33 | - | At shape: the tomato can lose its red in such a description and keep its roundness.
+19 38 | stake | At what we want: a neutral picture with no "mine" in it is missing something. A neutral justice with no "mine" in it may be the point.
+20 35 | stake | At the one being replaced: nobody asks the heap how it feels about the last grain.
+20 36 | - | At too few and too many: a borderline case has no line in it. A loose reading allows every line.
+21 27 | both | At meeting: my copy and I could shake hands. Two subjects in one brain couldn't.
+21 35 | - | At time: I may be one all at once and still not be one with who I was.
+21 40 | reader | At whose call it is: I can count a pile as one or as many, as it suits me. How many are in there isn't up to me.
+22 28 | - | At the way back: feeling could come from matter and never push on it.
+22 37 | - | At a date: the first feeling happened some day. It's odd to ask what day wrong became wrong.
+22 41 | - | At the parts' share: each part might do a little of the deciding. It's harder to say each does a little of the feeling.
+22 42 | wrong | At missing: a thought can fail to fit what it's about. A feeling is just there.
+23 24 | - | At company: you can correct my memory of a party. You can't correct what I called my own ache.
+23 26 | - | At traces: the past left marks. What might have been left none.
+23 44 | - | At voices: the instrument and I are two. A private memory often has only one.
+23 48 | arrives | At the check: tomorrow comes. Yesterday doesn't come back.
+24 32 | reader | At a creature with no words: pain can be what it is before anyone has a word for it.
+24 34 | owner | At falling silent: a difference may drop out of all we say and still be felt by one of us.
+24 36 | - | At company: speakers put each other right. Nobody puts a stone's pattern right.
+24 42 | - | At you: a thought has to reach its object. A word has to reach you as well.
+25 31 | starts | At zero: the first may be weighing nobody at all. The second knows there are two.
+25 49 | stake | At who pays: one mistake falls on somebody else, the other on me.
+26 44 | - | At the second voice: the patient can answer the instrument back. Imagining argues only with itself.
+26 48 | arrives | At being proved wrong: tomorrow can refute a prediction. Nothing that happens can show that a thing was impossible.
+27 34 | - | At what shows: the two bodies do. Which of them is me doesn't.
+27 35 | both | At the rival: replaced bit by bit, I never have to face one.
+27 38 | stake | At the bed: I could care about the copy just as much and still want to know which bed I'll wake up in.
+27 40 | - | At the place: the copy stands somewhere else, so it doesn't share every feature after all.
+28 32 | - | At idle feelings: if the feeling does nothing, pain can still be how it feels.
+28 41 | stake | At blame: if feelings do nothing, nobody is let off. If decisions do nothing, everybody may be.
+29 30 | - | At the missing person: the empty world has nobody in it. The deceived one is very much there.
+29 33 | stake | At disagreement: if you see another colour I shrug. If cruelty looks fine to you I don't.
+29 37 | - | At the stars: something could matter with nothing for anybody to do about it.
+29 38 | - | At which one: mattering may need someone and not care who.
+30 34 | - | At other people: the betrayal shows up plainly, only not for me.
+31 38 | starts | At two equal pains: the first question is finished and the second is just starting.
+31 49 | - | At the bridge: I'll live from who I am into who I become. Nobody lives from your life into mine.
+32 36 | reader | At the reader: I can read a pattern away. I can't read a pain away.
+32 39 | - | At how much goes: losing the minding takes away part of what pain does, not all of it.
+33 36 | reader | At being struck: red hits me whether I like it or not. A pattern waits for me to read it.
+35 40 | stake | At the ship: it's all one to a ship whether it's the same ship.
+35 49 | - | At the chooser: the parts are swapped on me. The new life I'd be picking myself.
+36 42 | wrong | At mistakes: a thought can be false. A process can't run the wrong pattern unless somebody wanted another.
+37 48 | arrives | At tomorrow: it shows whether my prediction was right. Nothing arrives to show that my ought was.
+41 45 | - | At the stop: an unsupported belief can still be true. It's not clear that an unsourced choice can still be mine.
+41 49 | - | At tea or coffee: that can be up to me without making me anyone.
+42 46 | - | At the target: the mountain is there whether or not I think of it. The thought about itself is there only once it's thought.
+43 45 | wrong | At the stopping place: reasons might end at something I could still be wrong about.
+43 46 | - | At making and reporting: "I am thinking" makes itself true. "It hurts" only reports.
+45 46 | - | At harm: a sentence about itself is often harmless. A reason that supports itself never helps.
+45 48 | - | At other reasons: they might stop somewhere good while this one still goes round.
+1 9 | - | At asking: the one with the unfelt pain can tell us they feel nothing. x may not be able to.
+1 10 | stake | At what to do: a different feeling can still be a bad one. A missing one can't.
+1 15 | - | At this x: knowing what does it still leaves finding out whether x has it.
+1 16 | arrives | At the cure: I can go and see red, but I can't go and be x.
+1 19 | - | At the wording: the description could say "x is conscious" and still not say how it is for x.
+1 24 | reader | At x: whatever we decide the word means, x's inside doesn't wait for us.
+1 28 | - | At someone lying perfectly still: they may have a full inside and do nothing with it.
+1 32 | - | At someone lying perfectly still: it would be a terrible inference that nobody is in there.
+1 34 | owner | At x: if there's a difference, it shows up for x.
+1 36 | reader | At the reader: a pattern may need one. An inside doesn't.
+1 48 | arrives | At tomorrow: it comes and checks my guess. x's inside never does.
+2 7 | stake | At the knife: I can leave the hollow twin as a puzzle. About this x I have to decide before I cut.
+2 14 | - | At the lobster: it says nothing, so there is nothing for it to get wrong.
+2 24 | reader | At x: if it hurts, it hurts whatever we decide the word means.
+2 28 | - | At a body that can't move: the pain may be there with none of the signs.
+3 7 | - | At how much is gone: someone can miss a pain and have plenty of inside left.
+3 21 | - | At plain distraction: a pain I miss needn't be felt by anybody else in here.
+3 30 | - | At what noticing does: learning of a betrayal adds hurt to a harm. Noticing a pain may be what makes it hurt at all.
+3 42 | - | At what is inside what: a noticing may contain its pain. A thought of Paris doesn't contain Paris.
+3 44 | - | At the reading: an instrument might show the pain and not show whether it was noticed.
+4 11 | - | At overlap: a bat may hurt just as I do and still hear a world I can't.
+4 22 | - | At a good explanation: that would satisfy the second. The first wants something explanations don't give.
+4 24 | - | At trying: you are trying to tell me. The bat isn't.
+4 26 | - | At what I conclude: I can't imagine the bat's experience, and I don't doubt it for a moment.
+4 31 | stake | At the farm: I can live without knowing what sonar is like, but not without some guess at how much it hurts.
+4 33 | owner | At sharing: the tomato is there for both of us. What sonar is like is there for one.
+4 49 | arrives | At arriving: I'll become that later someone. I'll never become the bat.
+5 9 | - | At zero: a scale can run down to nothing. An unfelt pain would have to carry on below it.
+6 11 | - | At my own kind: the first doubts even my twin. The second begins only when the stuff changes.
+6 14 | - | At the step: your feelings I have to work out from something. With mine it isn't clear what I'd be working from.
+6 17 | arrives | At waiting: mine will come. Yours won't.
+6 28 | - | At one wince: feelings could cause every wince there is, and I could still doubt this one.
+6 34 | owner | At you: the difference does show up, for you.
+6 43 | - | At arithmetic: I'm as sure of "2 + 2 = 4" as of my own mind, and it has no inside at all.
+7 14 | wrong | At which and whether: mistaking which feeling I have is ordinary. Mistaking whether I have any is nearly unthinkable.
+7 18 | - | At what I already have: the inside is the half I can't doubt.
+7 24 | - | At a good conversation: the hollow twin might mean every word and still have nothing inside.
+7 32 | - | At how much: I could allow one state that does pain's work without hurting, and never allow a whole person like that.
+7 40 | stake | At losing it: drop the bare thing behind a stone's features and nobody misses it. Drop the feeling and what mattered most is gone.
+7 42 | - | At my surroundings: what I'm thinking of may depend on them. What I feel doesn't seem to.
+7 47 | - | At a knack: if all that was left out is an ability, the hollow twin loses its best argument.
+8 31 | - | At equals: having an inside might be enough to count, with no more or less about it.
+8 37 | - | At how: knowing which facts put claims on us isn't knowing how any fact could.
+8 38 | - | At a forest: there is no "whose" to ask about.
+8 39 | stake | At someone who feels everything and minds nothing: they have an inside, and it's unclear what could wrong them.
+9 13 | - | At forgetting: a pain I don't feel could still be mine, like a debt I've forgotten.
+9 18 | arrives | At coming back: the candle I wasn't watching has burned down. An unfelt pain leaves nothing like that to find.
+9 21 | - | At the other someone: if they feel it, it's a felt pain after all, and the first question is back where it was.
+9 34 | - | At the limp: an unfelt pain might show there.
+9 38 | - | At no owners: a pain could be felt and still be nobody's.
+9 44 | - | At silence: the patient may feel it and be unable to say so.
+10 19 | - | At being so and being said: our feelings could be alike with no neutral way to say it.
+10 23 | owner | At what is left over: yesterday's pain was mine and left me a memory. Yours left me nothing.
+10 27 | both | At counting: two feelings exactly alike are the same feeling in the only sense we want. Two people exactly alike are still two.
+10 28 | - | At working feelings: ours could both do real work, the same work, and differ.
+10 32 | - | At "could": one asks whether we do differ, the other only whether something could.
+10 33 | owner | At pointing: we can both point at the tomato. Neither of us can point at the other's pain.
+11 24 | reader | At the creature: its feeling can be like mine though no word of ours ever reaches it.
+11 31 | starts | At the same sort: that settles the first, and how much is still open.
+11 44 | - | At a blank dial: the creature might feel exactly as I do with nothing on it moving.
+11 48 | arrives | At the outcome: tomorrow shows whether my rule held. The strange creature never shows me.
+12 33 | stake | At changing our response: if I train myself to see another colour, nothing is wrong. If I train myself not to mind your pain, something is.
+13 19 | - | At the conclusion: being left out of a description doesn't show that I'm not there.
+13 27 | both | At the second one: the copy brings a rival. The first question comes up even when I'm alone.
+13 30 | - | At the dead: things may be bad for someone who is no longer there to be found.
+13 43 | - | At the smaller claim: "something is going on" may be certain when "someone is here" isn't.
+13 46 | - | At what turns up: a thought about itself finds itself. I look and find everything but me.
+14 17 | arrives | At being corrected: next week will tell me whether I guessed right. About now there is nothing to wait for.
+14 18 | - | At the gap: light and eyes come between me and a tree. It's hard to say what comes between me and an ache.
+14 23 | - | At the minute that has passed: things get lost in a minute.
+14 24 | - | At being corrected: you can put my word right. You can't put my ache right.
+14 34 | arrives | At later: I can come to see that I was angry all along.
+14 45 | wrong | At mistakes: I may need no reason for a belief and still be wrong.
+15 42 | - | At the giver: people can lend a mark its meaning. Nobody can lend me a feeling.
+16 22 | - | At working it out: feeling might follow from the arrangement though nobody could ever work it out.
+16 24 | - | At having both seen it: then the word does its job.
+16 26 | arrives | At the cure: opening my eyes settles red. There's nothing to open that settles what is possible.
+16 33 | - | At a knock on the head: I could see red with no tomato there, and learn the one thing without the other.
+16 37 | - | At looking: one look teaches me red. No look teaches me what to do.
+16 40 | arrives | At going to get it: I can go and see red. I can never go and meet the thing behind the features.
+16 49 | - | At the change: red is added to me. A life alters what it's added to.
+17 22 | - | At who is stuck: my imagining may stall where nature didn't.
+17 23 | - | At traces: the past has left something in me. The future hasn't.
+18 24 | - | At stating it: if I can't speak of anything beyond my experience, I can't even state the doubt.
+18 29 | - | At the empty world: stars with nobody there are easy to picture. Their mattering isn't.
+18 30 | stake | At the pleasant fake: I'd never find out, and I'd still want it not to be so.
+18 40 | arrives | At surprise: the world keeps doing things I didn't expect. A bare thing behind the features never does anything.
+18 42 | - | At dragons: a thought can be about what isn't there.
+19 22 | - | At telling the story: it could say how feeling began and still not say how anything feels.
+19 24 | - | At "sour" and "here": words we share can still come from our point of view.
+19 31 | - | At the trade: the description could give both amounts and not say how to trade them.
+19 37 | - | At using it: a missing point of view is a gap in the picture. A missing ought is a gap in what to do with it.
+19 40 | owner | At complaining: a stone isn't around to say that something was left out.
+19 41 | - | At deciding: I can accept that the map doesn't show me. I can't decide by waiting to see what I'll do.
+19 46 | - | At one more line: a description can add a line about itself. A missing point of view isn't a missing line.
+19 47 | - | At riding a bicycle: known, not written down, and nothing real has been left out.
+20 21 | stake | At the clouds: count them either way, and no cloud is worse off.
+20 24 | - | At getting by: a blurry word still works. A word with a private meaning wouldn't work at all.
+20 34 | - | At what is missing: at the edge, no hidden fact seems to be. With a hidden difference, that's all there is.
+20 42 | - | At the clear cases: blurry words still have some. Without anything to fix aboutness there would be none.
+21 36 | reader | At the reader: I can count the patterns to suit myself. Whoever is in there is in there.
+21 41 | starts | At just one: that settles the first and leaves the second as hard as ever.
+21 44 | - | At an honest mistake: one person alone can be wrong about what they feel.
+22 29 | stake | At the first pain: feeling needed something new in the world. Once something hurt, mattering may have come free.
+22 40 | reader | At whose call it is: whether a heap is one thing may be up to us. Whether it feels isn't.
+23 27 | - | At my childhood: the copy can be right about it without having had it.
+23 34 | arrives | At having been there: the past did show, once.
+23 35 | - | At forgetting: I lose the memory and don't seem to lose myself.
+23 42 | wrong | At what never was: I can think of it. I can't remember it.
+23 45 | - | At the argument itself: I need memory to follow any reasoning at all, so stopping there isn't arbitrary.
+24 33 | owner | At pointing: we can both point at the tomato. Neither of us can point at the other's pain.
+24 44 | - | At meaning it: a word is meant by someone. A dial isn't.
+24 45 | - | At just doing it: going on without a further rule looks fine. Believing without a further reason looks lazy.
+24 47 | - | At the plain statement: I can fail to say how it feels and still truly say that it hurts.
+24 48 | reader | At who decides: my neighbours can settle how a word goes on. They can't settle the weather.
+26 27 | stake | At what I want to know: not whether the story hangs together, but whether I'd survive it.
+26 34 | - | At what is so: a possibility that never shows needn't be a difference in how things are.
+26 35 | - | At my cells: they really are being replaced, so this case isn't only imagined.
+26 45 | - | At the stopping place: other reasons may end in something seen. This one ends in something pictured.
+27 36 | stake | At switching one off: for the pattern nothing is lost while the other runs. For the one switched off, everything may be.
+27 42 | - | At my mother: the copy never met her. That may change who it's thinking of without settling who it is.
+28 34 | owner | At the one who feels: a pain that does nothing still shows, to its owner.
+28 36 | - | At doing it through the stuff: a pattern may do its work that way. A feeling that only rides along does none.
+28 42 | - | At making sense: what I thought explains what I did by making sense of it. A pain needn't.
+28 44 | - | At the right answer for the wrong reason: it could be true that it hurts though something else made me say so.
+29 45 | stake | At the stop: "because it hurts" seems a fine place for reasons to act to end. Reasons to believe have nothing so good.
+29 49 | - | At brainwashing: that later me would value it too.
+30 39 | - | At finding out: whoever doesn't know would mind. Whoever doesn't mind already knows.
+30 49 | arrives | At waiting: one of them gets its answer in time. The whole point of the other is that it never does.
+31 44 | stake | At perfect gauges: they would settle the second and leave me standing between two people.
+32 33 | - | At what stands behind it: there is a tomato to cause the look. Nothing like that stands behind the hurt.
+32 34 | owner | At the owner: a feeling that makes no difference outside makes all the difference to whoever has it.
+32 40 | - | At the hammer: being only what it does leaves nothing out. Saying that of a pain seems to leave out the pain.
+32 42 | wrong | At mistakes: a thought can be false. A pain can't.
+32 47 | - | At losing every ability: I could still hurt.
+33 34 | arrives | At the light switch: the unseen colour can be looked at after all. The hidden difference can't.
+33 40 | - | At what is left: take the colour away and the tomato is still there.
+34 35 | stake | At wanting to know: nothing could ever show it, and I'd still care.
+34 36 | reader | At "both": two readings of a process can both be right. A hidden difference is there or it isn't.
+34 40 | stake | At letting go: I can stop believing in the bare thing at no cost. If I stop believing in the hidden feeling, someone may pay.
+34 42 | owner | At me: I seem to know what I mean even if nobody else could tell.
+35 36 | reader | At whose call it is: whether it's still the same program is up to us. I wouldn't leave it to a vote whether I'm still here.
+35 38 | stake | At bad news: tell me that it's me who will hurt, and I'm afraid before I've settled what "me" means.
+36 48 | arrives | At tomorrow: it will throw out some of the patterns. Nothing throws out a loose reading.
+37 38 | - | At my own pain: even there "it hurts" and "I ought to stop it" are two thoughts, though it doesn't feel that way.
+37 42 | stake | At getting it wrong: a mistaken thought is only mistaken. A wrong act wrongs someone.
+37 45 | stake | At the stop: a reason to act can end at someone's pain. It's harder to say what a reason to believe ends at.
+38 39 | - | At not minding: my own unminded pain has lost its pull on me, though perhaps not on you.
+38 49 | arrives | At waking up: I'll wake up as that later someone, however strange. I'll never wake up as you.
+39 44 | - | At agreement: the patient and the instruments may both say pain. It's only the rest of us who balk.
+41 46 | - | At how long it takes: a thought can be about itself in an instant. Making myself takes a past I didn't make.
+41 48 | - | At a friend: I can predict exactly what they'll do and still think it was up to them.
+42 44 | reader | At the maker: we built the gauge to be about something. Nobody built the thought.
+42 45 | - | At borrowing: a belief borrows support from others that already mean something. Meaning has nowhere to borrow from.
+47 49 | stake | At the deadline: I can go through life not knowing how red looks. Whether to have the child won't wait.
+17 18 | arrives | At arriving: the new experience will come. What is outside comes in only as more experience.
+16 48 | - | At newness: tomorrow is mostly more of the same. Red is something I've never had.
+19 44 | stake | At losing the argument: if the view from outside wins, someone has been told that they aren't in pain.
+7 21 | - | At what might show: an extra someone could act up. A missing one never would.
+7 13 | stake | At what is left: with no owner it can still hurt. With nothing inside it can't.
+2 34 | owner | At x: if it hurts, that shows up for x.
+24 28 | - | At another tie: something else could link the word to the feeling even if the feeling did nothing.
+44 48 | - | At answering back: the patient can object to the gauge. The future can't object until it's here.
