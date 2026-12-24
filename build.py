@@ -47,7 +47,8 @@ for r in by_judges:
             passed[name].add((r["a"], r["b"]))
 GRADES = {2: "strong", 1: "fair", 0: "loose"}
 # links to the added problems come from the judges, in their words, and have no price
-pairs += [(r["a"], r["b"], r["B" if "B" in r else "C"]["one"], None) for r in by_judges]
+said = {tuple(map(int, r[1].split())): r[2:] for r in ([x.strip() for x in line.split("|")] for line in open("wording.txt") if line.startswith("1 "))}  # judges' merges I have put more plainly
+pairs += [(r["a"], r["b"], said.get((r["a"], r["b"]), [r["B" if "B" in r else "C"]["one"]])[0], None) for r in by_judges]
 grade = {p[:2]: GRADES[sum(p[:2] in s for s in passed.values())] for p in pairs}
 assert passed["middle"] | passed["strict"] <= set(grade)
 kept = [p for p in pairs if grade[p[:2]] != "loose"]
@@ -73,7 +74,7 @@ listed = [(a, b) for a, b, *_ in pairs + failures]
 assert len(set(listed)) == len(listed), [k for k, c in Counter(listed).items() if c > 1]
 assert all(1 <= a < b <= len(problems) for a, b in listed)
 
-breaks |= {(r["a"], r["b"]): ("-", r["B" if "B" in r else "C"]["part"]) for r in by_judges}
+breaks |= {(r["a"], r["b"]): ("-", (said.get((r["a"], r["b"]), [])[1:] or [r["B" if "B" in r else "C"]["part"]])[0]) for r in by_judges}
 assert set(breaks) == {p[:2] for p in pairs}, set(breaks) ^ {p[:2] for p in pairs}
 KINDS = {
     "stake": ("Someone can lose by the answer", "Up to here it made no difference to anyone how we settled it."),

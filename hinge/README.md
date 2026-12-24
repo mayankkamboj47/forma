@@ -12,7 +12,7 @@ What would break it: an agreed crossing into the main group that has nothing to 
 
 ## Before the results
 
-**The sides.** The two outsiders agree with each other on 161 of 162 questions, and with me on all but one: "How can I choose something when I can't know its worth until I've chosen it?" (49). I had put it with minds, and both say that it's about what matters. So there was one more agreed crossing than I counted, 17–49, and it has nothing to do with pain. It leads to 49 and no further, so the claim about the *main* group still stands.
+**The sides.** The two outsiders agree with each other on 161 of 162 questions, and with me on all but one: "How can I choose something, like having a child, when I can't know what it's worth until I've chosen it?" (49). I had put it with minds, and both say that it's about what matters. So there was one more agreed crossing than I counted, 17–49, and it has nothing to do with pain. It leads to 49 and no further, so the claim about the *main* group still stands.
 
 **Does climbing blur things?** Two guessers get a merged problem and 25 candidates, and have to pick the two it was made from. If level 3 merges are vaguer than level 1 merges, they'll be harder to trace back.
 
@@ -51,7 +51,7 @@ These judges were more generous than the earlier ones. Of 20 pairs that both ear
 So minding pain is the *surest* way across, not the only one. With three judges out of four there are two more:
 
 - **Whose is it?** (13–38, 27–38) "Would a perfect copy of me be me?" and "Does it matter whose pain it is?" both ask whether being mine adds anything when all else is the same. **Where they part:** "The one tied to this body over time is me" says that the copy isn't me. It doesn't say why that tie should make my pain count for more than yours.
-- **Is it there without anyone?** (19–29, 29–33) "Is a tomato still red when nobody is looking?" and "Does anything matter apart from mattering to someone?" both ask whether a thing has something by itself or only through someone. **Where they part:** "It's red because it would look red to us if we looked" keeps the tomato red in the dark. That we *would* care about something doesn't show that it matters now, when nobody does.
+- **Is it there without anyone?** (19–29, 29–33) "Is a tomato still red when nobody is looking?" and "Can something matter even if it doesn't matter to anyone?" both ask whether a thing has something by itself or only through someone. **Where they part:** "It's red because it would look red to us if we looked" keeps the tomato red in the dark. That we *would* care about something doesn't show that it matters now, when nobody does.
 
 **Other walks cross without any of this.** Walks G and H don't contain the question about pain you don't mind. Both judges accept 8 crossings of 418 in G and 10 of 468 in H. I had said that several would mean my map only made this bridge look special. None of the 18 pairs asks about minding pain. The places that come up more than once are when someone starts or stops being there (a new life, a body kept alive), whether a group can be to blame, and whether we find things or make them.
 

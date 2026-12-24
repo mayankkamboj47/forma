@@ -6,481 +6,481 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 ## The 25 problems
 
-**1. How do I get from someone's outside to their inside, if there is one?** Everything I can see is outside, and I've only ever met one inside.
+**1. How can I get from what I see of someone to what they feel, if they feel anything?** I only ever see what others do and say, and the only feelings I've ever had are my own.
 
-- Is there anything it is like to be x?
-- What entitles me to say that anyone but me has an inside?
-- How much of what goes on inside someone else can I get from outside?
+- Does it feel like anything to be x?
+- What gives me the right to say that anyone but me is conscious?
+- How much of what someone else feels can I find out from the outside?
 - What counts as evidence that something hurts?
 
-**2. How do I get from my own experience to anything beyond it?** Every check I could make is more of my own experience.
+**2. How can I know about anything beyond my own experience?** Every check I could make is more of my own experience.
 
-- What entitles me to say that anyone but me has an inside?
-- What is there when nobody is experiencing it?
-- How do I get from my own experience to anything beyond it?
+- What gives me the right to say that anyone but me is conscious?
+- What are things like when nobody is experiencing them?
+- How can I know about anything beyond my own experience?
 
-**3. Can I get to an experience in any way but having it?** Whatever I'm told or imagine is built from experiences I've already had.
+**3. Can I know what an experience is like in any way other than having it?** Whatever I'm told or imagine is built from experiences I've already had.
 
-- How much of what goes on inside someone else can I get from outside?
-- Can feelings in two different lives be compared?
+- How much of what someone else feels can I find out from the outside?
+- Can one creature's feelings be compared with another's?
 - Can you know what an experience is like without having had it?
 - Does a full description of the world leave out how things feel?
-- How can I judge what I haven't lived through?
+- How can I judge an experience I haven't lived through?
 
 **4. What does having an experience give me that nothing else can?** It feels like learning something, and it's hard to say what.
 
-- How much of what goes on inside someone else can I get from outside?
+- How much of what someone else feels can I find out from the outside?
 - Can you know what an experience is like without having had it?
-- What do I gain when I first have an experience?
-- How can I judge what I haven't lived through?
+- What do I gain when I have an experience for the first time?
+- How can I judge an experience I haven't lived through?
 
-**5. Can a description from outside hold what is only found from inside?** A description is for anyone, and what's found from inside is found by one.
+**5. Can a description from the outside tell you how something feels to the one who feels it?** A description is for anyone, and a feeling is felt by only one.
 
-- How much of what goes on inside someone else can I get from outside?
-- What do I gain when I first have an experience?
+- How much of what someone else feels can I find out from the outside?
+- What do I gain when I have an experience for the first time?
 - Does a full description of the world leave out how things feel?
-- Is there more to being me than everything that is true of me?
+- Is there more to being me than all the facts about me?
 
-**6. Is a feeling anything over and above everything else that goes on?** Yes makes it an odd extra, and no seems to leave out the feel of it.
+**6. When someone is in pain, is the feeling something extra, on top of everything that goes on in their body?** Yes makes it an odd extra, and no seems to leave out the feel of it.
 
 - Does a full description of the world leave out how things feel?
-- Do the physical facts settle how things feel?
-- Could the feeling be missing while everything else stayed the same?
-- Is doing everything that a pain does enough to hurt?
-- If the feeling were taken away, would anything go differently?
-- Is a feeling the same thing as what it does?
-- What makes a feeling in one body the same feeling as one in another?
-- What can be taken away from a pain and leave a pain?
+- If all the physical facts are fixed, does that fix how things feel too?
+- Could someone's feelings be missing while everything else about them stayed the same?
+- If something does everything that pain does, is that enough for it to hurt?
+- If our feelings were taken away, would anything happen differently?
+- Is a feeling nothing more than what it does to us?
+- What makes a feeling in your body the same feeling as one in mine?
+- What could you take away from a pain and still have a pain?
 
-**7. Could everything else be there and the feeling not?** It seems easy to imagine, and nothing could ever show that it had happened.
+**7. Could everything in someone's body and behaviour be the same, with no feeling there?** It seems easy to imagine, and nothing could ever show that it had happened.
 
-- Do the physical facts settle how things feel?
-- Could the feeling be missing while everything else stayed the same?
-- Is doing everything that a pain does enough to hurt?
-- Could I be the one with nothing inside?
+- If all the physical facts are fixed, does that fix how things feel too?
+- Could someone's feelings be missing while everything else about them stayed the same?
+- If something does everything that pain does, is that enough for it to hurt?
+- Could it be me who isn't conscious, without my knowing it?
 
-**8. Does the feeling itself make any difference to what happens?** The body seems to have causes enough, yet we surely flinch because it hurts.
+**8. Does a feeling itself make any difference to what happens?** The body seems to have causes enough, yet we surely flinch because it hurts.
 
 - If our feelings differed and nothing ever showed it, would we still mean the same by our words for them?
-- Could the feeling be missing while everything else stayed the same?
-- Is doing everything that a pain does enough to hurt?
-- If the feeling were taken away, would anything go differently?
+- Could someone's feelings be missing while everything else about them stayed the same?
+- If something does everything that pain does, is that enough for it to hurt?
+- If our feelings were taken away, would anything happen differently?
 
-**9. What makes a feeling the feeling it is?** How it feels, what it does and what it's made of can each give a different answer.
+**9. What makes a feeling that feeling, say a pain and not an itch?** How it feels, what it does and what it's made of can each give a different answer.
 
-- Can feelings in two different lives be compared?
+- Can one creature's feelings be compared with another's?
 - If our feelings differed and nothing ever showed it, would we still mean the same by our words for them?
-- Is doing everything that a pain does enough to hurt?
-- What makes a feeling in one body the same feeling as one in another?
-- What can be taken away from a pain and leave a pain?
+- If something does everything that pain does, is that enough for it to hurt?
+- What makes a feeling in your body the same feeling as one in mine?
+- What could you take away from a pain and still have a pain?
 
-**10. How can what is felt in two lives be put on one scale?** Nobody ever has both feelings, so nobody can hold one against the other.
+**10. How can one creature's feelings and another's be put on the same scale?** Nobody ever has both feelings, so nobody can hold one against the other.
 
-- Can feelings in two different lives be compared?
-- How can I judge what I haven't lived through?
+- Can one creature's feelings be compared with another's?
+- How can I judge an experience I haven't lived through?
 - Can what one creature feels count for more than what another feels?
 
-**11. Can what is inside me be other than I find it?** The only way to check what I find is to look again.
+**11. Can my own feelings be different from how they seem to me?** The only way to check what I find is to look again.
 
 - How wrong can I be about my own experience?
 - When I look at my own feelings, do I see them as they are?
-- Can something be felt without being noticed?
+- Can I feel something without noticing it?
 - Who has the last word on what I feel?
-- Could I be the one with nothing inside?
-- Can something that is all about how it seems go on when it seems so to nobody?
+- Could it be me who isn't conscious, without my knowing it?
+- Can something that is all about how it seems to someone, like pain or red, be there with nobody it seems that way to?
 
-**12. Can anyone else know better than me what I feel?** I'm the only one there, and I'm sometimes wrong.
+**12. Can anyone else know better than I do what I'm feeling?** I'm the only one there, and I'm sometimes wrong.
 
-- How much of what goes on inside someone else can I get from outside?
+- How much of what someone else feels can I find out from the outside?
 - How wrong can I be about my own experience?
 - When I look at my own feelings, do I see them as they are?
 - Who has the last word on what I feel?
 
-**13. Does noticing a feeling find it, or make it?** I can't look at a feeling the way it was before I looked.
+**13. When I notice a feeling, was it already there, or does the noticing make it?** I can't look at a feeling the way it was before I looked.
 
 - When I look at my own feelings, do I see them as they are?
-- Can something be felt without being noticed?
+- Can I feel something without noticing it?
 
-**14. Can what is felt be there with nobody feeling it?** Take away the one who feels and it's unclear what's left.
+**14. Can a feeling be there with nobody feeling it?** Take away the one who feels and it's unclear what's left.
 
-- Can something be felt without being noticed?
-- Does a feeling have to be somebody's?
-- Can something that is all about how it seems go on when it seems so to nobody?
+- Can I feel something without noticing it?
+- Does every feeling have to belong to someone?
+- Can something that is all about how it seems to someone, like pain or red, be there with nobody it seems that way to?
 
-**15. What is left of things when nobody is there to see them?** Any way of finding out puts somebody there.
+**15. What is left of things when nobody is there to experience them?** Any way of finding out puts somebody there.
 
-- Can something that is all about how it seems go on when it seems so to nobody?
-- What is there when nobody is experiencing it?
+- Can something that is all about how it seems to someone, like pain or red, be there with nobody it seems that way to?
+- What are things like when nobody is experiencing them?
 
-**16. Is there someone who has my experiences, or only the experiences?** I never meet the someone apart from the experiences.
+**16. Is there a me who has my experiences, or are there only the experiences?** I never meet the someone apart from the experiences.
 
-- Does a feeling have to be somebody's?
-- Is there an owner over and above what is owned?
-- Is there more to being me than everything that is true of me?
-- What makes someone the same one over time?
-- What makes for one mind rather than many?
+- Does every feeling have to belong to someone?
+- A stone has features and I have experiences. Is there also an owner, besides what is owned?
+- Is there more to being me than all the facts about me?
+- What makes someone the same person over time?
+- What makes something one mind and not several?
 
-**17. Is a thing anything more than all that goes into it?** Yes seems to add something from nowhere, and no seems to lose the thing.
+**17. Is there more to a thing than everything that goes into it?** Yes seems to add something from nowhere, and no seems to lose the thing.
 
-- Is there an owner over and above what is owned?
-- Is there more to being me than everything that is true of me?
-- Can two things share every feature and still be two?
-- Is a thing anything beyond all that makes it up?
-- What makes someone the same one over time?
+- A stone has features and I have experiences. Is there also an owner, besides what is owned?
+- Is there more to being me than all the facts about me?
+- Can two things have all the same features and still be two things?
+- Is there more to a thing than everything that makes it up?
+- What makes someone the same person over time?
 
-**18. Is a group anything more than the ones in it?** It does things none of them does, and there's nothing there but them.
+**18. Is there more to a group than its members?** It does things none of them does, and there's nothing there but them.
 
-- Is a thing anything beyond all that makes it up?
-- Can a group be a someone in its own right?
+- Is there more to a thing than everything that makes it up?
+- Can a group be a someone in its own right, besides its members?
 
-**19. What makes this one this one, and not another just like it?** A list of features never says which one has them.
+**19. If two things are exactly alike, what makes this one this one and not the other?** A list of features never says which one has them.
 
-- Is there more to being me than everything that is true of me?
-- Can two things share every feature and still be two?
-- What makes someone the same one over time?
+- Is there more to being me than all the facts about me?
+- Can two things have all the same features and still be two things?
+- What makes someone the same person over time?
 
-**20. What ties many parts, or many moments, into one someone?** Every tie we can name could also hold between two.
+**20. What makes many parts, or many moments, add up to one person?** Every tie we can name could also hold between two.
 
-- What makes someone the same one over time?
-- What makes for one mind rather than many?
-- Can a group be a someone in its own right?
+- What makes someone the same person over time?
+- What makes something one mind and not several?
+- Can a group be a someone in its own right, besides its members?
 
-**21. Can anything hold itself up, with nothing behind it?** Holding up seems to take two, the one that holds and the one that is held.
+**21. Can a reason or a thought hold itself up, with nothing else behind it?** Holding up seems to take two, the one that holds and the one that is held.
 
-- Can something do for itself what it does for others?
-- Is there a place where the demand for more has to stop?
+- Can a thought be about itself, or a noticing notice itself?
+- When every reason needs another, or every claim can be doubted, is there a place where that has to stop?
 
-**22. Can anything be good or bad without someone it's good or bad for?** We can only ask as someones, so we always bring one along.
+**22. Can something be good or bad if there is nobody it is good or bad for?** We can only ask as someones, so we always bring one along.
 
 - Is how things feel the only thing that can make them good or bad for someone?
-- Can something be bad for someone who isn't there to feel it?
-- Does anything matter without someone it matters to?
+- Can something be bad for someone who never feels it, or isn't there any more?
+- Can something matter if there is nobody it matters to?
 
 **23. Is there more to good and bad than how things feel?** Nearly every clear case is felt, and a few that aren't won't go away.
 
 - Is how things feel the only thing that can make them good or bad for someone?
-- Can something be bad for someone who isn't there to feel it?
+- Can something be bad for someone who never feels it, or isn't there any more?
 - Is there anything good about pain?
 
-**24. Is it the minding that makes things bad?** Whatever is bad we mind, so it's hard to see which comes first.
+**24. Are things bad only because someone minds them?** Whatever is bad we mind, so it's hard to see which comes first.
 
 - Is how things feel the only thing that can make them good or bad for someone?
-- Does anything matter without someone it matters to?
-- Is it the hurting that makes pain bad, or the minding?
+- Can something matter if there is nobody it matters to?
+- Is pain bad because it hurts, or because we mind it?
 
-**25. When someone hurts and doesn't mind, what has gone missing?** It's hard to say whether what's left is a pain, or whether it was ever only one thing.
+**25. When someone is in pain but doesn't mind it, what has gone missing?** It's hard to say whether what's left is a pain, or whether it was ever only one thing.
 
-- What can be taken away from a pain and leave a pain?
-- Is it the hurting that makes pain bad, or the minding?
+- What could you take away from a pain and still have a pain?
+- Is pain bad because it hurts, or because we mind it?
 
 ## The 48 collapses both judges accepted
 
-**How do I get from what is mine to what isn't?**
+**How can my own experience tell me about anything that isn't part of it?**
 
-- 1. How do I get from someone's outside to their inside, if there is one?
-- 2. How do I get from my own experience to anything beyond it?
-- *Where they part:* "Things push back when I push them" gets me to a world beyond my experience. Nothing pushes back from inside you.
+- 1. How can I get from what I see of someone to what they feel, if they feel anything?
+- 2. How can I know about anything beyond my own experience?
+- *Where they part:* "Things push back when I push them" gets me to a world beyond my experience. Your feelings never push back at me like that.
 
 **How much of someone else's experience can I reach?**
 
-- 1. How do I get from someone's outside to their inside, if there is one?
-- 3. Can I get to an experience in any way but having it?
-- *Where they part:* "They're made the way I am" is a reason to think there's somebody in there. It doesn't give me what it's like for them.
+- 1. How can I get from what I see of someone to what they feel, if they feel anything?
+- 3. Can I know what an experience is like in any way other than having it?
+- *Where they part:* "They're made the way I am" is a reason to think that they feel something. It doesn't tell me what it's like for them.
 
-**Can an inside be caught from outside?**
+**Can someone who looks on from the outside ever find out how it feels?**
 
-- 1. How do I get from someone's outside to their inside, if there is one?
-- 5. Can a description from outside hold what is only found from inside?
-- *Where they part:* "I can feel my way into a friend" gets me some of my friend's inside. It puts none of it into a description that anyone could read.
+- 1. How can I get from what I see of someone to what they feel, if they feel anything?
+- 5. Can a description from the outside tell you how something feels to the one who feels it?
+- *Where they part:* "I can feel my way into a friend" gets me some of what my friend feels. It puts none of it into a description that anyone could read.
 
-**Does anything outside guarantee an inside?**
+**Does anything about how someone looks and acts guarantee that they feel something?**
 
-- 1. How do I get from someone's outside to their inside, if there is one?
-- 7. Could everything else be there and the feeling not?
-- *Where they part:* "No, but an inside is by far the likeliest story" is enough for me to trust that you feel. It doesn't show that something exactly like you without feeling is impossible.
+- 1. How can I get from what I see of someone to what they feel, if they feel anything?
+- 7. Could everything in someone's body and behaviour be the same, with no feeling there?
+- *Where they part:* "No, but it's by far the likeliest story that they do" is enough for me to trust that you feel. It doesn't show that something exactly like you without feeling is impossible.
 
 **Does anything a body does need a feeling behind it?**
 
-- 1. How do I get from someone's outside to their inside, if there is one?
-- 8. Does the feeling itself make any difference to what happens?
+- 1. How can I get from what I see of someone to what they feel, if they feel anything?
+- 8. Does a feeling itself make any difference to what happens?
 - *Where they part:* "The feeling does the work here, but something else could do it" means that my feelings make a difference. It leaves your actions no proof that you feel. *(I had missed this one.)*
 
 **How can I set someone else's feeling beside my own?**
 
-- 1. How do I get from someone's outside to their inside, if there is one?
-- 10. How can what is felt in two lives be put on one scale?
-- *Where they part:* "Their face shows that it hurts" tells me there's a pain in there. It doesn't tell me whether it's worse than mine. *(I had missed this one.)*
+- 1. How can I get from what I see of someone to what they feel, if they feel anything?
+- 10. How can one creature's feelings and another's be put on the same scale?
+- *Where they part:* "Their face shows that it hurts" tells me that they are in pain. It doesn't tell me whether their pain is worse than mine. *(I had missed this one.)*
 
 **How much can anyone tell about a feeling that isn't theirs?**
 
-- 1. How do I get from someone's outside to their inside, if there is one?
-- 12. Can anyone else know better than me what I feel?
+- 1. How can I get from what I see of someone to what they feel, if they feel anything?
+- 12. Can anyone else know better than I do what I'm feeling?
 - *Where they part:* "They can tell a lot from my face" says how far others can get. It doesn't say who is right when they and I disagree.
 
 **Can things be other than they seem to me?**
 
-- 2. How do I get from my own experience to anything beyond it?
-- 11. Can what is inside me be other than I find it?
+- 2. How can I know about anything beyond my own experience?
+- 11. Can my own feelings be different from how they seem to me?
 - *Where they part:* "Yes, there could be no table there" is easy to grant. It's much harder to grant that there's no pain when it seems to me that there is. *(I had missed this one.)*
 
 **What can I say about things when nobody is experiencing them?**
 
-- 2. How do I get from my own experience to anything beyond it?
-- 15. What is left of things when nobody is there to see them?
+- 2. How can I know about anything beyond my own experience?
+- 15. What is left of things when nobody is there to experience them?
 - *Where they part:* "Something must be there to explain what I see" gives me a world beyond my experience. It doesn't tell me what that world is like unseen.
 
 **Is there anything that only having an experience gives?**
 
-- 3. Can I get to an experience in any way but having it?
+- 3. Can I know what an experience is like in any way other than having it?
 - 4. What does having an experience give me that nothing else can?
 - *Where they part:* "Yes, the feel of it" says what I get by having it. It doesn't tell me how near I could have come without.
 
 **Can how something feels be given to someone who hasn't felt it?**
 
-- 3. Can I get to an experience in any way but having it?
-- 5. Can a description from outside hold what is only found from inside?
+- 3. Can I know what an experience is like in any way other than having it?
+- 5. Can a description from the outside tell you how something feels to the one who feels it?
 - *Where they part:* "Yes, if they have enough imagination" gets someone there without the experience. It isn't the description that got them there.
 
 **Can someone who doesn't have a feeling know it as well as the one who does?**
 
-- 3. Can I get to an experience in any way but having it?
-- 12. Can anyone else know better than me what I feel?
+- 3. Can I know what an experience is like in any way other than having it?
+- 12. Can anyone else know better than I do what I'm feeling?
 - *Where they part:* "No, only having it tells you what it's like" keeps others from knowing how it feels. They might still know better than I do that I'm angry. *(I had missed this one.)*
 
 **When I first feel something, do I get something no description had?**
 
 - 4. What does having an experience give me that nothing else can?
-- 5. Can a description from outside hold what is only found from inside?
+- 5. Can a description from the outside tell you how something feels to the one who feels it?
 - *Where they part:* "Only an ability" says what I got. It means that the description wasn't missing a fact, though it still couldn't give me the ability.
 
 **What is there in a feeling that all the rest leaves out?**
 
 - 4. What does having an experience give me that nothing else can?
-- 6. Is a feeling anything over and above everything else that goes on?
+- 6. When someone is in pain, is the feeling something extra, on top of everything that goes on in their body?
 - *Where they part:* "Only an ability" says what I gain by having it. It means that the feeling needn't be anything more than the rest. *(I had missed this one.)*
 
-**When everything that can be said from outside has been said, is the feeling in there?**
+**When everything that can be said from the outside has been said, does that include how it feels?**
 
-- 5. Can a description from outside hold what is only found from inside?
-- 6. Is a feeling anything over and above everything else that goes on?
+- 5. Can a description from the outside tell you how something feels to the one who feels it?
+- 6. When someone is in pain, is the feeling something extra, on top of everything that goes on in their body?
 - *Where they part:* "It's nothing more than the rest, but words can't give it to you" says that the feeling isn't an extra. The description still leaves something out.
 
-**Does the whole story from outside settle what it's like inside?**
+**Does everything you can find out from the outside settle how someone feels?**
 
-- 5. Can a description from outside hold what is only found from inside?
-- 7. Could everything else be there and the feeling not?
+- 5. Can a description from the outside tell you how something feels to the one who feels it?
+- 7. Could everything in someone's body and behaviour be the same, with no feeling there?
 - *Where they part:* "It settles it, but can't tell you" means that the feeling couldn't be missing. The description still doesn't hold it. *(I had missed this one.)*
 
-**Does the feeling come free with everything else?**
+**If everything in the body is in place, does the feeling have to be there too?**
 
-- 6. Is a feeling anything over and above everything else that goes on?
-- 7. Could everything else be there and the feeling not?
+- 6. When someone is in pain, is the feeling something extra, on top of everything that goes on in their body?
+- 7. Could everything in someone's body and behaviour be the same, with no feeling there?
 - *Where they part:* "It's something more, but it always comes along" makes the feeling an extra and still means that it can't be missing.
 
-**Is the feeling something besides what the body does?**
+**Is a feeling something more than what the body does?**
 
-- 6. Is a feeling anything over and above everything else that goes on?
-- 8. Does the feeling itself make any difference to what happens?
+- 6. When someone is in pain, is the feeling something extra, on top of everything that goes on in their body?
+- 8. Does a feeling itself make any difference to what happens?
 - *Where they part:* "It's something more, and it does nothing" answers the first question with yes and the second with no. So being something more doesn't mean making a difference.
 
 **Is there anything to a feeling besides what it does and what it's made of?**
 
-- 6. Is a feeling anything over and above everything else that goes on?
-- 9. What makes a feeling the feeling it is?
+- 6. When someone is in pain, is the feeling something extra, on top of everything that goes on in their body?
+- 9. What makes a feeling that feeling, say a pain and not an itch?
 - *Where they part:* "How it feels" tells us what makes two pains the same. Whether how it feels is something over and above the body is still open.
 
 **Once everything that goes into something is there, is there anything left to add?**
 
-- 6. Is a feeling anything over and above everything else that goes on?
-- 17. Is a thing anything more than all that goes into it?
+- 6. When someone is in pain, is the feeling something extra, on top of everything that goes on in their body?
+- 17. Is there more to a thing than everything that goes into it?
 - *Where they part:* "No, it's only the parts put together the right way" is easy to accept about a table. It's hard to accept about how a pain feels. *(I had missed this one.)*
 
-**Could the feeling drop out and leave everything as it was?**
+**Could our feelings disappear and leave everything else as it was?**
 
-- 7. Could everything else be there and the feeling not?
-- 8. Does the feeling itself make any difference to what happens?
+- 7. Could everything in someone's body and behaviour be the same, with no feeling there?
+- 8. Does a feeling itself make any difference to what happens?
 - *Where they part:* "In me it does the work, but something else could have done it" means the feeling makes a difference here. Something else could still do everything without it.
 
 **Can how a feeling feels be pulled apart from what it does?**
 
-- 8. Does the feeling itself make any difference to what happens?
-- 9. What makes a feeling the feeling it is?
+- 8. Does a feeling itself make any difference to what happens?
+- 9. What makes a feeling that feeling, say a pain and not an itch?
 - *Where they part:* "A feeling is whatever does that job" says what makes it that feeling. It means that taking the feeling away and leaving the job isn't even possible. *(I had missed this one.)*
 
-**What does a pain have to have to be a pain?**
+**What must something be like to count as a pain?**
 
-- 9. What makes a feeling the feeling it is?
-- 25. When someone hurts and doesn't mind, what has gone missing?
+- 9. What makes a feeling that feeling, say a pain and not an itch?
+- 25. When someone is in pain but doesn't mind it, what has gone missing?
 - *Where they part:* "It only has to hurt" says that someone who doesn't mind is still in pain. It doesn't tell us what makes your pain the same as mine.
 
 **Could I be wrong about what I feel, and who could tell me so?**
 
-- 11. Can what is inside me be other than I find it?
-- 12. Can anyone else know better than me what I feel?
+- 11. Can my own feelings be different from how they seem to me?
+- 12. Can anyone else know better than I do what I'm feeling?
 - *Where they part:* "Yes, now and then" admits that I can be wrong. It doesn't follow that anybody else does better.
 
-**Can I trust what I find when I look inside?**
+**Can I trust what I find when I look at my own feelings?**
 
-- 11. Can what is inside me be other than I find it?
-- 13. Does noticing a feeling find it, or make it?
+- 11. Can my own feelings be different from how they seem to me?
+- 13. When I notice a feeling, was it already there, or does the noticing make it?
 - *Where they part:* "Looking changes it" explains why I may not know how it was before. I could still be right about how it is now.
 
 **Is there more to a feeling than its being felt?**
 
-- 11. Can what is inside me be other than I find it?
-- 14. Can what is felt be there with nobody feeling it?
+- 11. Can my own feelings be different from how they seem to me?
+- 14. Can a feeling be there with nobody feeling it?
 - *Where they part:* "I can take an itch for a pain" shows that I can be wrong about a feeling. I'm still feeling it, so it doesn't show a feeling that nobody feels. *(I had missed this one.)*
 
-**Is there a way something is, apart from how it is found?**
+**Is there a way things are that doesn't depend on how anyone finds them?**
 
-- 11. Can what is inside me be other than I find it?
-- 15. What is left of things when nobody is there to see them?
+- 11. Can my own feelings be different from how they seem to me?
+- 15. What is left of things when nobody is there to experience them?
 - *Where they part:* "Yes, the stone is there whether or not we look" is easy to say. A pain that is nothing like how I find it is hard even to picture. *(I had missed this one.)*
 
 **When I say what I feel, am I reporting it or deciding it?**
 
-- 12. Can anyone else know better than me what I feel?
-- 13. Does noticing a feeling find it, or make it?
+- 12. Can anyone else know better than I do what I'm feeling?
+- 13. When I notice a feeling, was it already there, or does the noticing make it?
 - *Where they part:* "Reporting it" means that the feeling was there before I looked. It doesn't say whether somebody else could report it better. *(I had missed this one.)*
 
 **Is a feeling there before anyone attends to it?**
 
-- 13. Does noticing a feeling find it, or make it?
-- 14. Can what is felt be there with nobody feeling it?
+- 13. When I notice a feeling, was it already there, or does the noticing make it?
+- 14. Can a feeling be there with nobody feeling it?
 - *Where they part:* "Yes, and it was mine all along" means that noticing only finds it. It was never without somebody feeling it.
 
 **Is what I find already there before I look?**
 
-- 13. Does noticing a feeling find it, or make it?
-- 15. What is left of things when nobody is there to see them?
+- 13. When I notice a feeling, was it already there, or does the noticing make it?
+- 15. What is left of things when nobody is there to experience them?
 - *Where they part:* "Looking disturbs it" may be true of a faint feeling. The moon doesn't change because we look. *(I had missed this one.)*
 
-**Does how I take something make it so, or find it so?**
+**When I find something painful or bad, was it that way already, or does my finding it so make it that way?**
 
-- 13. Does noticing a feeling find it, or make it?
-- 24. Is it the minding that makes things bad?
+- 13. When I notice a feeling, was it already there, or does the noticing make it?
+- 24. Are things bad only because someone minds them?
 - *Where they part:* "Looking at it changed it" can explain how a feeling became what I found. It doesn't tell us whether minding a loss makes it bad or shows that it was. *(I had missed this one.)*
 
-**What can be there with nobody there for it?**
+**What can exist when nobody is there to experience it?**
 
-- 14. Can what is felt be there with nobody feeling it?
-- 15. What is left of things when nobody is there to see them?
+- 14. Can a feeling be there with nobody feeling it?
+- 15. What is left of things when nobody is there to experience them?
 - *Where they part:* "The stones stay" says what is left of the world. A pain isn't left the way a stone is.
 
 **Does a feeling need someone who has it?**
 
-- 14. Can what is felt be there with nobody feeling it?
-- 16. Is there someone who has my experiences, or only the experiences?
+- 14. Can a feeling be there with nobody feeling it?
+- 16. Is there a me who has my experiences, or are there only the experiences?
 - *Where they part:* "There are only feelings, and no someone behind them" does away with the owner. It doesn't make it any easier to believe in a pain that nobody feels.
 
-**Can there be a hurt or a harm that is nobody's?**
+**Can there be a pain or a harm that doesn't happen to anyone?**
 
-- 14. Can what is felt be there with nobody feeling it?
-- 22. Can anything be good or bad without someone it's good or bad for?
+- 14. Can a feeling be there with nobody feeling it?
+- 22. Can something be good or bad if there is nobody it is good or bad for?
 - *Where they part:* "No, every pain is somebody's" answers the question about feelings. A forest might still be worth something with nobody around. *(I had missed this one.)*
 
 **What would still be so of a world with nobody in it?**
 
-- 15. What is left of things when nobody is there to see them?
-- 22. Can anything be good or bad without someone it's good or bad for?
+- 15. What is left of things when nobody is there to experience them?
+- 22. Can something be good or bad if there is nobody it is good or bad for?
 - *Where they part:* "The stones would be there" says what would be left. It doesn't say whether that world would be good or bad. *(I had missed this one.)*
 
-**Is there anything behind what a thing has?**
+**Besides everything a thing has, is there also something that has it?**
 
-- 16. Is there someone who has my experiences, or only the experiences?
-- 17. Is a thing anything more than all that goes into it?
+- 16. Is there a me who has my experiences, or are there only the experiences?
+- 17. Is there more to a thing than everything that goes into it?
 - *Where they part:* "Yes, the way its parts are put together" can make a table more than its parts. That isn't somebody who has the table's features.
 
-**Besides the many, is there also a one that they belong to?**
+**When many things go together, is there also one thing that they all belong to?**
 
-- 16. Is there someone who has my experiences, or only the experiences?
-- 18. Is a group anything more than the ones in it?
+- 16. Is there a me who has my experiences, or are there only the experiences?
+- 18. Is there more to a group than its members?
 - *Where they part:* "No, only the many, joined up" is easy to accept about a club. When the many are my own experiences, it seems to leave me out. *(I had missed this one.)*
 
-**Is there a me behind everything that's true of me?**
+**Besides everything that's true of me, is there also a me that it's true of?**
 
-- 16. Is there someone who has my experiences, or only the experiences?
-- 19. What makes this one this one, and not another just like it?
+- 16. Is there a me who has my experiences, or are there only the experiences?
+- 19. If two things are exactly alike, what makes this one this one and not the other?
 - *Where they part:* "Yes, a bare someone who has it all" gives an owner. A bare someone would be the same in everybody, so it can't say which one is me.
 
 **Are my experiences held together by someone who has them, or only by ties between them?**
 
-- 16. Is there someone who has my experiences, or only the experiences?
-- 20. What ties many parts, or many moments, into one someone?
+- 16. Is there a me who has my experiences, or are there only the experiences?
+- 20. What makes many parts, or many moments, add up to one person?
 - *Where they part:* "Only by ties" does away with the someone. It doesn't say which ties make one person here and not two.
 
 **Is a whole anything more than its parts?**
 
-- 17. Is a thing anything more than all that goes into it?
-- 18. Is a group anything more than the ones in it?
-- *Where they part:* "Yes, because of how it's organised" makes a group more than a crowd, and a clock more than a heap of wheels. For the group we also want to know whether it's a someone.
+- 17. Is there more to a thing than everything that goes into it?
+- 18. Is there more to a group than its members?
+- *Where they part:* "Yes, because of how it's organised" makes a group more than a crowd, and a clock more than a heap of wheels. For the group we also want to know whether the group itself is somebody.
 
 **When many parts make one, what is there besides the parts?**
 
-- 17. Is a thing anything more than all that goes into it?
-- 20. What ties many parts, or many moments, into one someone?
+- 17. Is there more to a thing than everything that goes into it?
+- 20. What makes many parts, or many moments, add up to one person?
 - *Where they part:* "The way they're put together" makes one clock out of many wheels. It doesn't say which way of being joined makes one someone. *(I had missed this one.)*
 
-**When do many make one?**
+**When do many things add up to one thing?**
 
-- 18. Is a group anything more than the ones in it?
-- 20. What ties many parts, or many moments, into one someone?
+- 18. Is there more to a group than its members?
+- 20. What makes many parts, or many moments, add up to one person?
 - *Where they part:* "When they work together" makes a team out of many people. They still have many minds.
 
-**What makes someone the same someone?**
+**What makes someone the same person, and not just someone like them?**
 
-- 19. What makes this one this one, and not another just like it?
-- 20. What ties many parts, or many moments, into one someone?
+- 19. If two things are exactly alike, what makes this one this one and not the other?
+- 20. What makes many parts, or many moments, add up to one person?
 - *Where they part:* "They remember being me" ties yesterday's someone to today's. A copy of me would remember the same things.
 
 **Does good and bad always come down to someone feeling it?**
 
-- 22. Can anything be good or bad without someone it's good or bad for?
+- 22. Can something be good or bad if there is nobody it is good or bad for?
 - 23. Is there more to good and bad than how things feel?
-- *Where they part:* "It takes someone who cares, not someone who feels it" lets things be bad for me that I never hear of. It still takes a someone.
+- *Where they part:* "It takes someone who cares, not someone who feels it" lets things be bad for me that I never hear of. It still takes somebody for them to be bad for.
 
 **Is anything bad in itself, or only because someone minds it?**
 
-- 22. Can anything be good or bad without someone it's good or bad for?
-- 24. Is it the minding that makes things bad?
+- 22. Can something be good or bad if there is nobody it is good or bad for?
+- 24. Are things bad only because someone minds them?
 - *Where they part:* "Pain is bad all by itself" says that the minding isn't what makes it bad. There's always someone in pain, so it doesn't show that anything is bad for nobody.
 
 **What is it that makes things bad: how they feel, or that we mind?**
 
 - 23. Is there more to good and bad than how things feel?
-- 24. Is it the minding that makes things bad?
+- 24. Are things bad only because someone minds them?
 - *Where they part:* "That we mind" lets me be harmed by things I don't feel, as long as I would mind them. It doesn't tell us whether the hurting in a pain is also bad.
 
 **Is a hurt bad just because of how it feels?**
 
 - 23. Is there more to good and bad than how things feel?
-- 25. When someone hurts and doesn't mind, what has gone missing?
+- 25. When someone is in pain but doesn't mind it, what has gone missing?
 - *Where they part:* "Yes" would mean that someone who hurts and doesn't mind is as badly off as someone who does. They say they aren't, so either the feeling has changed or feeling isn't all that counts. *(I had missed this one.)*
 
 **Which part of a pain is the bad part?**
 
-- 24. Is it the minding that makes things bad?
-- 25. When someone hurts and doesn't mind, what has gone missing?
+- 24. Are things bad only because someone minds them?
+- 25. When someone is in pain but doesn't mind it, what has gone missing?
 - *Where they part:* "The minding" says what is bad about pain. It doesn't tell us whether what's left without it is still a pain.
 
 ## Only one judge accepted (11)
 
-- How do I get from someone's outside to their inside, if there is one? / Is a feeling anything over and above everything else that goes on? → Is someone's inside already there in everything that goes on outside it?
-- How do I get from my own experience to anything beyond it? / Is there someone who has my experiences, or only the experiences? → All I ever find is experiences, so what lets me say there is anything else?
-- Can I get to an experience in any way but having it? / Is a feeling anything over and above everything else that goes on? → Is there anything in a feeling that can't be got without having it?
-- Can I get to an experience in any way but having it? / Can what is felt be there with nobody feeling it? → Is there anything to an experience besides having it?
-- What does having an experience give me that nothing else can? / Could everything else be there and the feeling not? → If everything but the feeling were there, what would be missing?
-- What does having an experience give me that nothing else can? / Can anyone else know better than me what I feel? → What does having a feeling let me know about it that others can't?
-- Can a description from outside hold what is only found from inside? / How can what is felt in two lives be put on one scale? → Can what is only felt from inside be put in terms we all share?
-- Can a description from outside hold what is only found from inside? / Can anyone else know better than me what I feel? → Can looking from outside do as well as being inside?
-- Could everything else be there and the feeling not? / What makes a feeling the feeling it is? → Does everything else about a feeling settle how it feels?
-- What makes a feeling the feeling it is? / Can what is inside me be other than I find it? → Is how a feeling seems to me all there is to it?
-- Is a thing anything more than all that goes into it? / What makes this one this one, and not another just like it? → Is there more to a thing than everything that can be said about it?
+- How can I get from what I see of someone to what they feel, if they feel anything? / When someone is in pain, is the feeling something extra, on top of everything that goes on in their body? → Is someone's inside already there in everything that goes on outside it?
+- How can I know about anything beyond my own experience? / Is there a me who has my experiences, or are there only the experiences? → All I ever find is experiences, so what lets me say there is anything else?
+- Can I know what an experience is like in any way other than having it? / When someone is in pain, is the feeling something extra, on top of everything that goes on in their body? → Is there anything in a feeling that can't be got without having it?
+- Can I know what an experience is like in any way other than having it? / Can a feeling be there with nobody feeling it? → Is there anything to an experience besides having it?
+- What does having an experience give me that nothing else can? / Could everything in someone's body and behaviour be the same, with no feeling there? → If everything but the feeling were there, what would be missing?
+- What does having an experience give me that nothing else can? / Can anyone else know better than I do what I'm feeling? → What does having a feeling let me know about it that others can't?
+- Can a description from the outside tell you how something feels to the one who feels it? / How can one creature's feelings and another's be put on the same scale? → Can what is only felt from inside be put in terms we all share?
+- Can a description from the outside tell you how something feels to the one who feels it? / Can anyone else know better than I do what I'm feeling? → Can looking from outside do as well as being inside?
+- Could everything in someone's body and behaviour be the same, with no feeling there? / What makes a feeling that feeling, say a pain and not an itch? → Does everything else about a feeling settle how it feels?
+- What makes a feeling that feeling, say a pain and not an itch? / Can my own feelings be different from how they seem to me? → Is how a feeling seems to me all there is to it?
+- Is there more to a thing than everything that goes into it? / If two things are exactly alike, what makes this one this one and not the other? → Is there more to a thing than everything that can be said about it?
 
 ## I linked these, and neither judge did (2)
 
-- Can I get to an experience in any way but having it? / How can what is felt in two lives be put on one scale? → How can I weigh something against an experience I've never had?
-- Can a description from outside hold what is only found from inside? / What makes this one this one, and not another just like it? → Does a full list of what is so ever say which one is me?
+- Can I know what an experience is like in any way other than having it? / How can one creature's feelings and another's be put on the same scale? → How can I weigh something against an experience I've never had?
+- Can a description from the outside tell you how something feels to the one who feels it? / If two things are exactly alike, what makes this one this one and not the other? → Does a full list of what is so ever say which one is me?
 
 ## Why some obvious collapses fail
 

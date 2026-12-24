@@ -1,18 +1,18 @@
 # My own links between the 43 second-level problems, written before either judge was in.
 # a b | the single problem | where they part: an answer that works for one and fails for the other
-1 2 | How do I tell, of anything but me, that there is someone in there? | "It's built like me" is a good answer about a neighbour. For x it may be no help at all: x could be a squid or a machine.
+1 2 | How can I tell whether anything other than me is conscious? | "It's built like me" is a good answer about a neighbour. For x it may be no help at all: x could be a squid or a machine.
 1 21 | If saying so proves nothing, what does show that there is an inside? | "Just being it" settles my own case and tells me nothing about any other x.
 1 29 | Is there anyone there for it to be like something? | "It decides and acts as one" may be enough to make a group a someone, and still leave nothing it is like to be it.
-2 3 | How do I get from someone's outside to their inside? | "They're made the way I am" tells me there's an inside, and not what's in it.
-2 5 | What on the outside counts as a sign of an inside? | "It cries and flinches" is evidence of pain once I grant that it feels at all. It can't make me grant that.
+2 3 | How can I get from what I see of someone to what they feel? | "They're made the way I am" is a reason to think that they feel something. It doesn't tell me what.
+2 5 | What can I see from the outside that counts as a sign of feeling? | "It cries and flinches" is evidence of pain once I grant that it feels at all. It can't make me grant that.
 2 11 | Does anything I can see guarantee an inside? | "No, but it's by far the likeliest story" is enough to trust that you have one. It doesn't show that something without one is impossible.
 2 21 | How do I know there's an inside, when acting as if there were would look the same? | "I can tell from in here" settles it for me and does nothing for you.
-2 32 | How do I get from my own experience to what isn't mine? | "Things push back" gives me stones and doors. Nothing pushes back from inside you.
-3 4 | How much of another's experience can I ever have in view? | "Their face shows that it hurts" gets some of it across, and still doesn't put it next to mine.
-3 5 | What on the outside tells me what's going on inside? | "What they say and what we measure, together" may show that it hurts, and not how.
-3 7 | Can I get to an experience in any way but having it? | "Yes, by imagining from something like it" may work for a sea I've never seen. For a creature nothing like me there's nothing to start from.
+2 32 | How can my own experience tell me about anything that isn't part of it? | "Things push back" gives me stones and doors. Your feelings never push back at me like that.
+3 4 | How much can I ever know about what another person's experience is like? | "Their face shows that it hurts" gets some of it across, and still doesn't put it next to mine.
+3 5 | What can I see of someone that tells me what they feel? | "What they say and what we measure, together" may show that it hurts, and not how.
+3 7 | Can I know what an experience is like in any way other than having it? | "Yes, by imagining from something like it" may work for a sea I've never seen. For a creature nothing like me there's nothing to start from.
 4 6 | If nobody can put two feelings side by side, is there anything in calling them the same? | "No, and nothing is lost" is fine about words. It leaves us stuck when your pain has to be weighed against mine.
-4 15 | What would it be for your feeling and mine to match? | "They do the same job in us" could make them the same feeling, and not tell us which of us has it worse.
+4 15 | What would it take for your feeling and mine to be the same? | "They do the same job in us" could make them the same feeling, and not tell us which of us has it worse.
 4 43 | Is there one scale for what is felt in two lives? | "Yes, and this one hurts more" compares them. It doesn't show that this one counts for more.
 5 20 | Whose word settles what is felt? | "The one who feels it" works for anyone who can tell us. It's no use with a fish.
 6 15 | What would make your feeling and mine the same? | "We use the word alike" can make the words mean the same, and leaves the feelings free to differ.
@@ -22,68 +22,68 @@
 7 32 | How can what I've experienced tell me about what I haven't? | "It has always gone this way" lets me expect the sunrise. It can't give me a taste I've never had.
 7 33 | How can I know about what I haven't lived? | "Ask those who have" may be enough to choose by, and not enough to know what it's like.
 8 9 | When I first feel something, do I get something that no description had? | "Only a knack" means that no fact was left out, though the description still didn't give me what I gained.
-9 10 | Once everything that can be said from outside is in, are the feelings in too? | "They're settled by the facts, but not spelled out in them" lets the facts settle everything and the description still leave something out.
-9 24 | Does a full list of what is so leave out what can only be found from inside? | "Yes, how it feels" fills the gap about feelings. Add every feeling to the list and it still doesn't say which of these people is me.
+9 10 | Once everything that can be said from the outside has been said, does that take in the feelings too? | "They're settled by the facts, but not spelled out in them" lets the facts settle everything and the description still leave something out.
+9 24 | Could a complete list of facts leave out something that only I can find out about myself? | "Yes, how it feels" fills the gap about feelings. Add every feeling to the list and it still doesn't say which of these people is me.
 9 31 | What is left of the world when every point of view is taken out? | "The shapes but not the colours" says what's there with nobody looking. It doesn't say what we miss about those who look.
-10 11 | Does the feeling come along with the physical facts? | "There has to be some feeling, but not this one" rules out the missing feeling, and still leaves the facts not settling which.
-10 12 | Is anything short of the feeling enough to guarantee the feeling? | "Only the right stuff doing it" lets the physical facts settle it while the doing alone doesn't.
+10 11 | If the physical facts are all in place, does the feeling have to be there? | "There has to be some feeling, but not this one" rules out the missing feeling, and still leaves the facts not settling which.
+10 12 | Is there anything other than the feeling itself that guarantees that it's there? | "Only the right stuff doing it" lets the physical facts settle it while the doing alone doesn't.
 10 15 | How alike do two bodies have to be to feel alike? | "Alike in everything is enough" means the facts settle it, and doesn't say whether an octopus can have my ache.
 10 26 | Once the parts and how they're put together are fixed, is everything fixed? | "Yes, nothing more is needed" goes down easily for a house and its bricks. It's hard to see how putting parts together gets you an ache.
 10 36 | Do the physical facts settle everything about a thing? | "It depends how you take it" is a live answer about what something stands for. It can't be the answer about whether something hurts.
-11 12 | Could everything that goes with a feeling go on with no feeling there? | "A stand-in could, an exact copy couldn't" lets something do all that a pain does without hurting, and still rules out the copy with nothing inside.
-11 13 | Could the feeling drop out and leave everything as it was? | "They're one and the same" rules out the missing feeling. Then there's also nothing that could be taken away to see what changes.
-11 21 | Could all this be going on with nobody home? | "No, because here I am" shows that I'm not such a one. It doesn't show that there couldn't be one.
+11 12 | Could everything that usually goes with a feeling go on without the feeling? | "A stand-in could, an exact copy couldn't" lets something do all that a pain does without hurting, and still rules out an exact copy that feels nothing.
+11 13 | Could our feelings disappear and leave everything else as it was? | "They're one and the same" rules out the missing feeling. Then there's also nothing that could be taken away to see what changes.
+11 21 | Could everything I say and do go on without anyone here being conscious? | "No, because here I am" shows that I'm not such a one. It doesn't show that there couldn't be one.
 11 25 | Can there be a difference when every difference we could name is gone? | "One is here and the other is there" keeps two alike things two. It gives a copy of me no reason to feel nothing.
 12 13 | Does the hurting do anything that couldn't be done without it? | "In me it does the work, but something else could do it" means I'd be different without it, and something else might do it all and not hurt.
 12 14 | Is there more to a feeling than the job it does? | "The job always brings the feeling, as fire brings heat" makes the doing enough, and still leaves them two things.
 12 15 | Does what a feeling does make it the feeling it is? | "Same job, same feeling" says when two feelings match. It doesn't show that the job alone brings any feeling with it.
-12 16 | What does a pain have to have to be a pain? | "It has to hurt" says what can't be taken away. It leaves open whether all the rest could ever go on without it.
+12 16 | What must something be like to count as a pain? | "It has to hurt" says what can't be taken away. It leaves open whether all the rest could ever go on without it.
 12 29 | If something does everything that a someone does, is there someone there? | "Doing it is all there is to it" goes down easily for a club. For pain it doesn't: it has to hurt somebody.
-13 14 | Is the feeling something besides the doing? | "No, they're one thing" lets the feeling do plenty, and leaves nothing to take away.
+13 14 | Is a feeling something more than what it makes us do? | "No, they're one thing" lets the feeling do plenty, and leaves nothing to take away.
 13 42 | What does the hurting add that a painless warning wouldn't? | "It makes us act" shows that the hurting changes something, and not that the change is worth the hurt.
 14 15 | Is there anything to a feeling besides what it does? | "No, but what does it matters too" could be why my ache isn't an octopus's, though each is only something a body does.
 14 16 | Is a pain anything more than what it does to us? | "They're one thing" explains why the parts come together. It can't explain people who say it hurts and doesn't bother them.
-15 16 | What makes a feeling the feeling it is? | "How it feels" tells me what I couldn't lose from my own pain. It doesn't help me say whether yours is the same.
+15 16 | What makes a feeling that feeling, say a pain and not an itch? | "How it feels" tells me what I couldn't lose from my own pain. It doesn't help me say whether yours is the same.
 17 18 | Can my view of my own feelings be off? | "Yes, looking changes them" explains how I miss what was there before. I could still be right about what's there now.
-17 19 | Can there be more to my experience than I take there to be? | "Yes, like the hum I only notice when it stops" shows that I can miss a feeling, and not that I can take one for another.
+17 19 | Can there be things in my experience that I haven't noticed? | "Yes, like the hum I only notice when it stops" shows that I can miss a feeling, and not that I can take one for another.
 17 20 | Could I be wrong about what I feel, and who could tell me so? | "Yes, sometimes" admits that I can be wrong. It doesn't give anyone else the last word.
-17 21 | How far can I be wrong about what's inside me? | "About which feeling, yes" still leaves it certain that there's something.
+17 21 | How wrong can I be about what I feel, and about whether I feel at all? | "About which feeling, yes" still leaves it certain that there's something.
 17 37 | Is there anything I can just see to be so, with nothing behind it? | "That it seems this way to me" may be beyond doubt, and still too little to rest anything else on.
-18 19 | Does noticing a feeling find it, or make it? | "It finds it" means it was felt all along, and not that I see it the way it was.
+18 19 | When I notice a feeling, was it already there, or does the noticing make it? | "It finds it" means it was felt all along, and not that I see it the way it was.
 18 31 | Can I find out what something is like when I'm not looking? | "It goes on just the same without us" is easy to say about a stone. A feeling may be nothing apart from someone having it.
 18 35 | Can the one who looks also be what is looked at? | "One part of me watches another" lets me look at my feelings, and then nothing is looking at itself.
 19 22 | Can a feeling be there with nobody there for it? | "Yes, someone has it without noticing" lets it go unnoticed, and it's still somebody's.
-19 30 | Can a seeming go on when nothing seems so to anyone? | "Yes, they have it and aren't attending" works for a feeling. It's no help with red once everyone has left.
+19 30 | Can there be a feeling that nobody is having, or a colour that nobody is seeing? | "Yes, they have it and aren't attending" works for a feeling. It's no help with red once everyone has left.
 19 35 | Does a feeling need something else to notice it? | "It notices itself" would mean that nothing felt is unnoticed. It doesn't say how anything can be on both ends.
 20 21 | Is my own word enough for what goes on inside me? | "Yes, I'm the one who's there" may give me the last word on which feeling it is. The one with nothing inside would say it too.
-22 23 | Is there someone who has the feelings, or only the feelings? | "There are only the things, and no owner" is easy to say about a stone and its features. A pain with nobody in pain is hard to call a pain.
-22 30 | Can what is felt be there without anyone feeling it? | "Yes, as what it would look like to someone" keeps the tomato red. There's no such thing as an ache waiting in an empty room.
+22 23 | Is there someone who has the feelings, or are there only the feelings? | "There are only the things, and no owner" is easy to say about a stone and its features. A pain with nobody in pain is hard to call a pain.
+22 30 | Can a feeling be there without anyone feeling it? | "Yes, as what it would look like to someone" keeps the tomato red. There's no such thing as an ache waiting in an empty room.
 22 40 | Does a someone come built in? | "Yes, a pain is always somebody's" means that every pain matters to someone. It doesn't show that nothing else matters.
-23 24 | Is there a me behind everything I have and go through? | "Yes, a bare something that has it all" gives an owner. A bare something is the same in everyone, so it can't say which one is me.
-23 25 | Is there anything to a thing besides its features? | "They're in different places" is enough to make two alike things two, with no owner behind the features.
-23 26 | Is a thing anything more than what it has? | "Yes, the way its parts hang together" makes it more than its parts. But that's one more thing it has, and not the one that has it.
-24 25 | Once every feature is given, is anything left to say which one it is? | "Where it is" tells two alike balls apart. Knowing where two copies of me are standing doesn't tell me which one I am.
-24 27 | What makes someone me? | "They carry on from who I was" makes someone the same one over time. It doesn't say why that whole line of someones is mine.
+23 24 | Besides everything I have and go through, is there also a me that it all belongs to? | "Yes, a bare something that has it all" gives an owner. A bare something is the same in everyone, so it can't say which one is me.
+23 25 | Is there more to a thing than all its features put together? | "They're in different places" is enough to make two alike things two, with no owner behind the features.
+23 26 | Is there more to a thing than everything it has? | "Yes, the way its parts hang together" makes it more than its parts. But that's one more thing it has, and not the one that has it.
+24 25 | If you've listed all of a thing's features, have you said which thing it is? | "Where it is" tells two alike balls apart. Knowing where two copies of me are standing doesn't tell me which one I am.
+24 27 | What makes a certain person me? | "They carry on from who I was" says who is the same person over time. It doesn't say why one of those people is me.
 25 26 | Is there more to a thing than everything that goes into it? | "Yes, how it's put together" makes a thing more than its parts. Two things put together alike are still two.
-25 27 | What makes this one this one, and not another just like it? | "Its own past" tells me from a copy made yesterday. It can't tell apart two things that are alike in their pasts too.
+25 27 | If two things are exactly alike, what makes this one this one and not the other? | "Its own past" tells me from a copy made yesterday. It can't tell apart two things that are alike in their pasts too.
 26 27 | Is a thing its parts, or something the parts carry? | "What they carry" makes a thing more than its parts. Two could carry it on at once, and they can't both be the same one.
 26 28 | What turns many into one? | "Working together" makes one clock out of many wheels. Two people rowing together still have two minds.
-26 29 | Is a group anything more than the ones in it? | "Yes, the way it's organised" makes it more than a crowd. It doesn't make it a someone.
-27 28 | What ties many moments, or many parts, into one someone? | "Remembering" ties my days together. Two halves of a brain can share all their memories and still be two.
-28 29 | What makes many parts one someone? | "They share everything as it happens" could make two halves of a brain one. By that test no group would ever be one.
-30 31 | What is left of things when nobody is there to see them? | "The shapes stay and the colours go" says what's there. It doesn't say whether something that is all seeming could ever stay.
+26 29 | Is there more to a group than its members? | "Yes, the way it's organised" makes a group more than a crowd. It doesn't show that the group itself is somebody.
+27 28 | What makes many parts, or many moments, add up to one person? | "Remembering" ties my days together. Two halves of a brain can share all their memories and still be two.
+28 29 | What makes many parts add up to one person? | "They share everything as it happens" could make two halves of a brain one. By that test no group would ever be one.
+30 31 | What is left of things when nobody is there to experience them? | "The shapes stay and the colours go" says what's there. It doesn't say whether something that is all seeming could ever stay.
 30 40 | Is it there anyway, or only for someone? | "Only for someone" loses us nothing if it's about colours. Say it about what matters and a world with nobody left in it is no loss.
-31 32 | Can I get at anything beyond what is experienced? | "Something must be there to explain what I experience" gets me to a world beyond, and says little about what it's like.
+31 32 | Can I know anything about what nobody is experiencing? | "Something must be there to explain what I experience" gets me to a world beyond, and says little about what it's like.
 31 40 | What would be left if there were nobody? | "Stones and stars" says what there'd be. It doesn't say whether any of it would be good or bad.
 32 33 | How can what I've lived through guide me about what I haven't? | "It has gone this way before" is a fair guide to tomorrow. It isn't one to something that would change what I care about.
 32 37 | What can I lean on, if everything I lean on needs holding up? | "Some things you just start from" lets the asking stop. If I start from my own experience, I still haven't got beyond it.
 33 43 | How can lives be weighed by someone who has lived only one of them? | "Ask someone who has lived both" can work for two lives that I might lead. Nobody has been both creatures.
-35 37 | Can anything hold itself up, with nothing behind it? | "Yes, some things are plain in themselves" may stop the asking for reasons. It doesn't show how a thought could be about itself.
+35 37 | Can a reason or a thought hold itself up, with nothing else behind it? | "Yes, some things are plain in themselves" may stop the asking for reasons. It doesn't show how a thought could be about itself.
 36 37 | If each thing rests on another, what does the first one rest on? | "On nothing, we just take it so" may be where our reasons end. About what stands for what, it's the one answer that was ruled out.
 38 39 | Can anything be bad for me that I never feel? | "Yes, it goes against what I want" covers a betrayal I never hear of. Once I'm gone there's nobody left who wants anything.
-38 40 | Does good and bad always come down to someone? | "It takes someone who cares, not someone who feels it" allows harm that is never felt, and still makes mattering need a someone.
+38 40 | Can something be good or bad only if it's good or bad for someone? | "It takes someone who cares, not someone who feels it" allows harm that is never felt. It still means that nothing matters unless it matters to somebody.
 38 41 | What is it about how things feel that can make them bad? | "It's the minding" says what's bad about pain. But I can mind things I never feel, so it reaches further than feelings.
 38 42 | Is there more to good and bad than how something feels at the time? | "Yes, it warns us" makes pain good for something. If it only spares us worse feelings, feelings may still be all that counts.
-39 40 | Can it be bad with nobody there for it to be bad for? | "It's bad for the one they were" gives the dead a someone. A world that never had anyone doesn't even have that.
+39 40 | Can something be bad if there is nobody there for it to be bad for? | "It's bad for the person they were" works for the dead. A world that never had anyone in it doesn't even have that.
 40 43 | Is there any side from which everyone's good and bad can be seen together? | "Each matters to the one who has it" gives every pain its someone. It leaves nobody for whom two of them could be weighed.
 41 42 | What exactly is bad about pain? | "Only the minding" says which part is bad. It doesn't say whether the warning would still work without that part.

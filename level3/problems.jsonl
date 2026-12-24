@@ -1,25 +1,25 @@
-{"id": 1, "q": "How do I get from someone's outside to their inside, if there is one?", "hard": "Everything I can see is outside, and I've only ever met one inside.", "from": [[1, 2], [1, 3], [1, 5], [2, 3], [2, 5], [3, 5]]}
-{"id": 2, "q": "How do I get from my own experience to anything beyond it?", "hard": "Every check I could make is more of my own experience.", "from": [[2, 32], [31, 32]]}
-{"id": 3, "q": "Can I get to an experience in any way but having it?", "hard": "Whatever I'm told or imagine is built from experiences I've already had.", "from": [[3, 4], [3, 7], [3, 33], [7, 9], [7, 33]]}
+{"id": 1, "q": "How can I get from what I see of someone to what they feel, if they feel anything?", "hard": "I only ever see what others do and say, and the only feelings I've ever had are my own.", "from": [[1, 2], [1, 3], [1, 5], [2, 3], [2, 5], [3, 5]]}
+{"id": 2, "q": "How can I know about anything beyond my own experience?", "hard": "Every check I could make is more of my own experience.", "from": [[2, 32], [31, 32]]}
+{"id": 3, "q": "Can I know what an experience is like in any way other than having it?", "hard": "Whatever I'm told or imagine is built from experiences I've already had.", "from": [[3, 4], [3, 7], [3, 33], [7, 9], [7, 33]]}
 {"id": 4, "q": "What does having an experience give me that nothing else can?", "hard": "It feels like learning something, and it's hard to say what.", "from": [[3, 8], [7, 8], [8, 33]]}
-{"id": 5, "q": "Can a description from outside hold what is only found from inside?", "hard": "A description is for anyone, and what's found from inside is found by one.", "from": [[3, 9], [8, 9], [9, 24]]}
-{"id": 6, "q": "Is a feeling anything over and above everything else that goes on?", "hard": "Yes makes it an odd extra, and no seems to leave out the feel of it.", "from": [[9, 10], [9, 11], [9, 14], [10, 14], [11, 14], [12, 14], [13, 14], [14, 15], [14, 16]]}
-{"id": 7, "q": "Could everything else be there and the feeling not?", "hard": "It seems easy to imagine, and nothing could ever show that it had happened.", "from": [[10, 11], [10, 12], [11, 12], [11, 21]]}
-{"id": 8, "q": "Does the feeling itself make any difference to what happens?", "hard": "The body seems to have causes enough, yet we surely flinch because it hurts.", "from": [[6, 13], [11, 13], [12, 13]]}
-{"id": 9, "q": "What makes a feeling the feeling it is?", "hard": "How it feels, what it does and what it's made of can each give a different answer.", "from": [[4, 15], [6, 15], [12, 15], [12, 16], [15, 16]]}
-{"id": 10, "q": "How can what is felt in two lives be put on one scale?", "hard": "Nobody ever has both feelings, so nobody can hold one against the other.", "from": [[4, 33], [4, 43]]}
-{"id": 11, "q": "Can what is inside me be other than I find it?", "hard": "The only way to check what I find is to look again.", "from": [[17, 18], [17, 19], [17, 21], [17, 30], [18, 21], [19, 20]]}
-{"id": 12, "q": "Can anyone else know better than me what I feel?", "hard": "I'm the only one there, and I'm sometimes wrong.", "from": [[3, 20], [17, 20], [18, 20]]}
-{"id": 13, "q": "Does noticing a feeling find it, or make it?", "hard": "I can't look at a feeling the way it was before I looked.", "from": [[18, 19]]}
-{"id": 14, "q": "Can what is felt be there with nobody feeling it?", "hard": "Take away the one who feels and it's unclear what's left.", "from": [[19, 30], [22, 30]]}
-{"id": 15, "q": "What is left of things when nobody is there to see them?", "hard": "Any way of finding out puts somebody there.", "from": [[30, 31]]}
-{"id": 16, "q": "Is there someone who has my experiences, or only the experiences?", "hard": "I never meet the someone apart from the experiences.", "from": [[22, 23], [23, 24], [23, 27], [23, 28]]}
-{"id": 17, "q": "Is a thing anything more than all that goes into it?", "hard": "Yes seems to add something from nowhere, and no seems to lose the thing.", "from": [[23, 25], [23, 26], [24, 26], [25, 26], [26, 27]]}
-{"id": 18, "q": "Is a group anything more than the ones in it?", "hard": "It does things none of them does, and there's nothing there but them.", "from": [[26, 29]]}
-{"id": 19, "q": "What makes this one this one, and not another just like it?", "hard": "A list of features never says which one has them.", "from": [[24, 25], [24, 27], [25, 27]]}
-{"id": 20, "q": "What ties many parts, or many moments, into one someone?", "hard": "Every tie we can name could also hold between two.", "from": [[27, 28], [28, 29]]}
-{"id": 21, "q": "Can anything hold itself up, with nothing behind it?", "hard": "Holding up seems to take two, the one that holds and the one that is held.", "from": [[35, 37]]}
-{"id": 22, "q": "Can anything be good or bad without someone it's good or bad for?", "hard": "We can only ask as someones, so we always bring one along.", "from": [[38, 40], [39, 40]]}
+{"id": 5, "q": "Can a description from the outside tell you how something feels to the one who feels it?", "hard": "A description is for anyone, and a feeling is felt by only one.", "from": [[3, 9], [8, 9], [9, 24]]}
+{"id": 6, "q": "When someone is in pain, is the feeling something extra, on top of everything that goes on in their body?", "hard": "Yes makes it an odd extra, and no seems to leave out the feel of it.", "from": [[9, 10], [9, 11], [9, 14], [10, 14], [11, 14], [12, 14], [13, 14], [14, 15], [14, 16]]}
+{"id": 7, "q": "Could everything in someone's body and behaviour be the same, with no feeling there?", "hard": "It seems easy to imagine, and nothing could ever show that it had happened.", "from": [[10, 11], [10, 12], [11, 12], [11, 21]]}
+{"id": 8, "q": "Does a feeling itself make any difference to what happens?", "hard": "The body seems to have causes enough, yet we surely flinch because it hurts.", "from": [[6, 13], [11, 13], [12, 13]]}
+{"id": 9, "q": "What makes a feeling that feeling, say a pain and not an itch?", "hard": "How it feels, what it does and what it's made of can each give a different answer.", "from": [[4, 15], [6, 15], [12, 15], [12, 16], [15, 16]]}
+{"id": 10, "q": "How can one creature's feelings and another's be put on the same scale?", "hard": "Nobody ever has both feelings, so nobody can hold one against the other.", "from": [[4, 33], [4, 43]]}
+{"id": 11, "q": "Can my own feelings be different from how they seem to me?", "hard": "The only way to check what I find is to look again.", "from": [[17, 18], [17, 19], [17, 21], [17, 30], [18, 21], [19, 20]]}
+{"id": 12, "q": "Can anyone else know better than I do what I'm feeling?", "hard": "I'm the only one there, and I'm sometimes wrong.", "from": [[3, 20], [17, 20], [18, 20]]}
+{"id": 13, "q": "When I notice a feeling, was it already there, or does the noticing make it?", "hard": "I can't look at a feeling the way it was before I looked.", "from": [[18, 19]]}
+{"id": 14, "q": "Can a feeling be there with nobody feeling it?", "hard": "Take away the one who feels and it's unclear what's left.", "from": [[19, 30], [22, 30]]}
+{"id": 15, "q": "What is left of things when nobody is there to experience them?", "hard": "Any way of finding out puts somebody there.", "from": [[30, 31]]}
+{"id": 16, "q": "Is there a me who has my experiences, or are there only the experiences?", "hard": "I never meet the someone apart from the experiences.", "from": [[22, 23], [23, 24], [23, 27], [23, 28]]}
+{"id": 17, "q": "Is there more to a thing than everything that goes into it?", "hard": "Yes seems to add something from nowhere, and no seems to lose the thing.", "from": [[23, 25], [23, 26], [24, 26], [25, 26], [26, 27]]}
+{"id": 18, "q": "Is there more to a group than its members?", "hard": "It does things none of them does, and there's nothing there but them.", "from": [[26, 29]]}
+{"id": 19, "q": "If two things are exactly alike, what makes this one this one and not the other?", "hard": "A list of features never says which one has them.", "from": [[24, 25], [24, 27], [25, 27]]}
+{"id": 20, "q": "What makes many parts, or many moments, add up to one person?", "hard": "Every tie we can name could also hold between two.", "from": [[27, 28], [28, 29]]}
+{"id": 21, "q": "Can a reason or a thought hold itself up, with nothing else behind it?", "hard": "Holding up seems to take two, the one that holds and the one that is held.", "from": [[35, 37]]}
+{"id": 22, "q": "Can something be good or bad if there is nobody it is good or bad for?", "hard": "We can only ask as someones, so we always bring one along.", "from": [[38, 40], [39, 40]]}
 {"id": 23, "q": "Is there more to good and bad than how things feel?", "hard": "Nearly every clear case is felt, and a few that aren't won't go away.", "from": [[38, 39], [38, 42]]}
-{"id": 24, "q": "Is it the minding that makes things bad?", "hard": "Whatever is bad we mind, so it's hard to see which comes first.", "from": [[38, 41], [40, 41]]}
-{"id": 25, "q": "When someone hurts and doesn't mind, what has gone missing?", "hard": "It's hard to say whether what's left is a pain, or whether it was ever only one thing.", "from": [[16, 41]]}
+{"id": 24, "q": "Are things bad only because someone minds them?", "hard": "Whatever is bad we mind, so it's hard to see which comes first.", "from": [[38, 41], [40, 41]]}
+{"id": 25, "q": "When someone is in pain but doesn't mind it, what has gone missing?", "hard": "It's hard to say whether what's left is a pain, or whether it was ever only one thing.", "from": [[16, 41]]}

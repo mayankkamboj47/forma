@@ -149,7 +149,7 @@ Every walk opened its first question with the same four moves. The last, *what h
 
 | Walk | Started from | What hangs on it |
 |---|---|---|
-| first | Is x conscious? | Does something need an inside for it to matter how it is treated? |
+| first | Is x conscious? | Does something have to be conscious for it to matter how we treat it? |
 | A | Is x conscious? | Does something have to be conscious for it to matter how we treat it? |
 | B | Is x conscious? | Does something have to be conscious for it to matter how we treat it? |
 | C | Is x conscious? | Do we owe something to a being just because it is conscious? |
@@ -176,17 +176,17 @@ Every walk opened its first question with the same four moves. The last, *what h
 
 ## The first walk
 
-- Could there be something physically just like me with nothing inside?
-- If noticing makes a state conscious, what makes the noticing conscious?
+- Could there be an exact physical copy of me that isn't conscious at all?
+- If a feeling is conscious because I notice it, what makes the noticing conscious?
 - Can I know what an experience will be like before I have it?
 - Would a perfect copy of me be me?
-- Is a state a pain because of how it feels or because of what it does?
-- What makes a physical process count as running one pattern and not another?
-- How do we get from what is the case to what ought to be?
-- If every reason needs a reason, where does justification stop?
+- What makes something a pain: how it feels, or what it does to us?
+- What makes it true that a brain or a machine is running one program and not another?
+- How can facts about how things are tell us how they should be?
+- If every reason needs another reason behind it, where does it end?
 - Can a thought be about itself?
-- Is knowing how something feels knowing a fact, or having an ability?
-- How can I choose something when I can't know its worth until I've chosen it?
+- When I know how something feels, do I know a fact, or have I gained an ability?
+- How can I choose something, like having a child, when I can't know what it's worth until I've chosen it?
 
 ## A
 

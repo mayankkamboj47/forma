@@ -27,8 +27,8 @@
 3 32 | - | At a pain that is noticed and does nothing: that settles the first and is exactly what puzzles the second.
 3 39 | - | At the order: an unnoticed pain can't be minded, but an unminded pain can be noticed.
 3 46 | - | At something to lean on: a noticing has a pain to be about, a thought about itself has only itself.
-4 6 | starts | Asking what it's like to be a bat already takes for granted that the bat has an inside. Asking how I know that others have insides doesn't.
-4 7 | - | If I can't imagine being a bat, that may only show a limit in me. A copy of me with nothing inside could exist only if the physical facts themselves leave the feeling unsettled.
+4 6 | starts | Asking what it's like to be a bat already takes for granted that the bat is conscious. Asking how I know that others are conscious doesn't.
+4 7 | - | If I can't imagine being a bat, that may only show a limit in me. A copy of me that isn't conscious could exist only if the physical facts themselves leave the feeling unsettled.
 4 10 | - | You and I can at least compare our words for pain, even if they mislead us. A bat has no words to compare.
 4 16 | arrives | If I've never seen red, I can go and look at something red. I can't go and be a bat.
 4 17 | arrives | If I wonder what skydiving will be like, I can jump and find out. I can never find out that way about being a bat.
@@ -40,25 +40,25 @@
 5 22 | - | Whether consciousness comes in degrees can be studied in animals alive today. The first experience ever is long past, and nobody can go back to look.
 5 31 | owner | At the second creature: a scale within one life can be felt by whoever lives it, a scale across lives by nobody.
 5 35 | - | At halfway: halfway to not being me may leave someone else there. Halfway to not being conscious leaves nobody to take over.
-6 7 | - | I can be sure that you have an inside, and still think that a copy of you without one is possible. So being sure about you doesn't settle what is possible.
+6 7 | - | I can be sure that you are conscious, and still think that a copy of you that isn't is possible. So being sure about you doesn't settle what is possible.
 6 10 | stake | If your pain feels different from mine, I should still help you. If you feel nothing at all, there's nobody to help.
 6 18 | stake | If I wrongly doubt that the table is real, the table loses nothing. If I wrongly doubt that you feel, you can be hurt by it.
 6 23 | arrives | At having once had it: the past was mine to check for a moment. Your inside never was.
 6 24 | - | We can use the word "pain" together without any trouble, and I can still wonder whether you feel anything at all.
 6 44 | starts | When the patient and the scanner disagree about what the patient feels, both sides already accept that the patient feels something. Doubting other minds doesn't accept even that.
 6 48 | arrives | If I expect the sun to rise, tomorrow will show whether I was right. If I think that you feel pain, no day will come that shows me your pain.
-7 10 | stake | If your pain feels different from mine, it can still hurt you. If a copy of me has nothing inside, nothing hurts it.
+7 10 | stake | If your pain feels different from mine, it can still hurt you. If a copy of me isn't conscious, nothing hurts it.
 7 11 | - | If a robot turned out to feel pain, we'd know that the same feeling can occur in different stuff. It would tell us nothing about whether an exact copy of me could feel nothing.
 7 16 | - | Perhaps seeing red teaches me something I couldn't have worked out from the physical facts. Those facts could still be what makes red look the way it does, so that a copy of me would have to see it too.
 7 19 | - | Suppose feelings are completely physical, so that no copy of me could lack them. A description from no point of view would still not say which of the people in it is me.
 7 22 | - | Suppose feeling just does appear when matter is arranged in a certain way. That would explain how the first experience came about. It wouldn't show that a copy of me without feelings is impossible.
 7 26 | - | I can think I'm imagining gold when I'm only imagining something that looks like it. I can't make that mistake about pain, because what feels like pain is pain. So a copy without feelings is harder to explain away than other things we only seem to imagine.
-7 27 | both | Everyone can see that my copy is a second body standing over there. If a copy had nothing inside, nobody could see that.
-7 28 | - | Suppose pain really is what makes me scream. Then feelings do something. A copy of me that screams with nothing inside would need some other cause for its scream, which makes it unlikely but not impossible.
-7 34 | owner | Nobody else could tell me from a copy with nothing inside. But the difference shows up for me, because I'm the one who feels something.
+7 27 | both | Everyone can see that my copy is a second body standing over there. If a copy wasn't conscious, nobody could see that.
+7 28 | - | Suppose pain really is what makes me scream. Then feelings do something. A copy of me that screams without feeling anything would need some other cause for its scream, which makes it unlikely but not impossible.
+7 34 | owner | Nobody else could tell me from a copy that isn't conscious. But the difference shows up for me, because I'm the one who feels something.
 7 37 | - | At two worlds alike in every fact: I can imagine them differing in what is felt, but not in what is right.
-8 12 | - | Take a promise to someone who has died. Whether something with no inside can matter is exactly the question there. What makes pain bad has nothing to say about it, because nothing hurts.
-8 29 | - | A painting has no inside, and it still matters to the people who love it. So it doesn't need an inside to matter, though it may need someone it matters to.
+8 12 | - | Take a promise to someone who has died. Whether something that isn't conscious can matter is exactly the question there. What makes pain bad has nothing to say about it, because nothing hurts.
+8 29 | - | A painting isn't conscious, and it still matters to the people who love it. So a thing doesn't have to be conscious to matter, though it may need someone it matters to.
 8 30 | - | Someone betrayed behind their back never finds out, but they could have. A stone couldn't find out anything. So harm that isn't felt may be possible for a person and still not for a stone.
 9 14 | wrong | I could be right about every feeling I stop to think about, and still have pains I never notice.
 9 15 | - | Suppose a pain has to be noticed to be felt. That answers whether there can be a pain nobody feels. It leaves the other question hanging: is the noticing itself felt, and who notices that?
@@ -82,7 +82,7 @@
 12 39 | - | Suppose the minding is what's bad about pain. That says why pain is bad. It doesn't show that anyone can actually feel pain and not mind it.
 13 15 | - | If having an experience means noticing it, then something has to notice the noticer, and so on. If I can simply have it, without noticing, that chain never starts.
 13 21 | starts | Perhaps there is nobody who has my experiences. Then asking how many somebodies are in this brain has nothing to count.
-13 35 | - | Imagine a someone who exists for a single moment. They have an experience, and the question whether they stay the same over time never comes up.
+13 35 | - | Imagine a person who exists for a single moment. They have an experience, and the question whether they stay the same over time never comes up.
 13 38 | stake | Suppose there are no owners, only pains. The pains still hurt, and I can no longer ignore one by saying that it isn't mine.
 13 40 | owner | A stone doesn't care whether it's more than its features, and nor do we. I seem to be here having my experiences, so "there's nobody, only the experiences" is much harder to accept.
 13 41 | - | At being carried along: someone can have everything happen to them and do nothing.
@@ -190,11 +190,11 @@
 4 33 | owner | At sharing: the tomato is there for both of us. What sonar is like is there for one.
 4 49 | arrives | At arriving: I'll become that later someone. I'll never become the bat.
 5 9 | - | At zero: a scale can run down to nothing. An unfelt pain would have to carry on below it.
-6 11 | - | Doubting that anyone else has an inside means doubting even my own twin. Whether feelings need the same stuff only comes up with bodies that are made differently.
+6 11 | - | Doubting that anyone else is conscious means doubting even my own twin. Whether feelings need the same stuff only comes up with bodies that are made differently.
 6 14 | - | At the step: your feelings I have to work out from something. With mine it isn't clear what I'd be working from.
 6 17 | arrives | At waiting: mine will come. Yours won't.
 6 28 | - | Feelings might cause every wince there has ever been. I could still doubt whether a feeling caused this wince of yours.
-6 34 | owner | Whether you have an inside might never show up for me, but it shows up for you. So it isn't a difference that shows up nowhere.
+6 34 | owner | Whether you are conscious might never show up for me, but it shows up for you. So it isn't a difference that shows up nowhere.
 6 43 | - | At arithmetic: I'm as sure of "2 + 2 = 4" as of my own mind, and it has no inside at all.
 7 14 | wrong | At which and whether: mistaking which feeling I have is ordinary. Mistaking whether I have any is nearly unthinkable.
 7 18 | - | At what I already have: the inside is the half I can't doubt.

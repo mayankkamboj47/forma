@@ -1,35 +1,35 @@
 # My own links between the 25 level 3 problems, written before either judge was in.
 # a b | the single problem | where they part: an answer that works for one and fails for the other
-1 2 | How do I get from what is mine to what isn't? | "Things push back when I push them" gets me to a world beyond my experience. Nothing pushes back from inside you.
-1 3 | How much of someone else's experience can I reach? | "They're made the way I am" is a reason to think there's somebody in there. It doesn't give me what it's like for them.
-1 5 | Can an inside be caught from outside? | "I can feel my way into a friend" gets me some of my friend's inside. It puts none of it into a description that anyone could read.
-1 7 | Does anything outside guarantee an inside? | "No, but an inside is by far the likeliest story" is enough for me to trust that you feel. It doesn't show that something exactly like you without feeling is impossible.
+1 2 | How can my own experience tell me about anything that isn't part of it? | "Things push back when I push them" gets me to a world beyond my experience. Your feelings never push back at me like that.
+1 3 | How much of someone else's experience can I reach? | "They're made the way I am" is a reason to think that they feel something. It doesn't tell me what it's like for them.
+1 5 | Can someone who looks on from the outside ever find out how it feels? | "I can feel my way into a friend" gets me some of what my friend feels. It puts none of it into a description that anyone could read.
+1 7 | Does anything about how someone looks and acts guarantee that they feel something? | "No, but it's by far the likeliest story that they do" is enough for me to trust that you feel. It doesn't show that something exactly like you without feeling is impossible.
 1 12 | How much can anyone tell about a feeling that isn't theirs? | "They can tell a lot from my face" says how far others can get. It doesn't say who is right when they and I disagree.
 2 15 | What can I say about things when nobody is experiencing them? | "Something must be there to explain what I see" gives me a world beyond my experience. It doesn't tell me what that world is like unseen.
 3 4 | Is there anything that only having an experience gives? | "Yes, the feel of it" says what I get by having it. It doesn't tell me how near I could have come without.
 3 5 | Can how something feels be given to someone who hasn't felt it? | "Yes, if they have enough imagination" gets someone there without the experience. It isn't the description that got them there.
 3 10 | How can I weigh something against an experience I've never had? | "Ask someone who has had both" helps me choose between two lives I might lead. Nobody has led both your life and mine.
 4 5 | When I first feel something, do I get something no description had? | "Only an ability" says what I got. It means that the description wasn't missing a fact, though it still couldn't give me the ability.
-5 6 | When everything that can be said from outside has been said, is the feeling in there? | "It's nothing more than the rest, but words can't give it to you" says that the feeling isn't an extra. The description still leaves something out.
+5 6 | When everything that can be said from the outside has been said, does that include how it feels? | "It's nothing more than the rest, but words can't give it to you" says that the feeling isn't an extra. The description still leaves something out.
 5 19 | Does a full list of what is so ever say which one is me? | "Add how everything feels to everyone" would put the feelings in the list. It still wouldn't say which of those people I am.
-6 7 | Does the feeling come free with everything else? | "It's something more, but it always comes along" makes the feeling an extra and still means that it can't be missing.
-6 8 | Is the feeling something besides what the body does? | "It's something more, and it does nothing" answers the first question with yes and the second with no. So being something more doesn't mean making a difference.
+6 7 | If everything in the body is in place, does the feeling have to be there too? | "It's something more, but it always comes along" makes the feeling an extra and still means that it can't be missing.
+6 8 | Is a feeling something more than what the body does? | "It's something more, and it does nothing" answers the first question with yes and the second with no. So being something more doesn't mean making a difference.
 6 9 | Is there anything to a feeling besides what it does and what it's made of? | "How it feels" tells us what makes two pains the same. Whether how it feels is something over and above the body is still open.
-7 8 | Could the feeling drop out and leave everything as it was? | "In me it does the work, but something else could have done it" means the feeling makes a difference here. Something else could still do everything without it.
-9 25 | What does a pain have to have to be a pain? | "It only has to hurt" says that someone who doesn't mind is still in pain. It doesn't tell us what makes your pain the same as mine.
+7 8 | Could our feelings disappear and leave everything else as it was? | "In me it does the work, but something else could have done it" means the feeling makes a difference here. Something else could still do everything without it.
+9 25 | What must something be like to count as a pain? | "It only has to hurt" says that someone who doesn't mind is still in pain. It doesn't tell us what makes your pain the same as mine.
 11 12 | Could I be wrong about what I feel, and who could tell me so? | "Yes, now and then" admits that I can be wrong. It doesn't follow that anybody else does better.
-11 13 | Can I trust what I find when I look inside? | "Looking changes it" explains why I may not know how it was before. I could still be right about how it is now.
+11 13 | Can I trust what I find when I look at my own feelings? | "Looking changes it" explains why I may not know how it was before. I could still be right about how it is now.
 13 14 | Is a feeling there before anyone attends to it? | "Yes, and it was mine all along" means that noticing only finds it. It was never without somebody feeling it.
-14 15 | What can be there with nobody there for it? | "The stones stay" says what is left of the world. A pain isn't left the way a stone is.
+14 15 | What can exist when nobody is there to experience it? | "The stones stay" says what is left of the world. A pain isn't left the way a stone is.
 14 16 | Does a feeling need someone who has it? | "There are only feelings, and no someone behind them" does away with the owner. It doesn't make it any easier to believe in a pain that nobody feels.
-16 17 | Is there anything behind what a thing has? | "Yes, the way its parts are put together" can make a table more than its parts. That isn't somebody who has the table's features.
-16 19 | Is there a me behind everything that's true of me? | "Yes, a bare someone who has it all" gives an owner. A bare someone would be the same in everybody, so it can't say which one is me.
+16 17 | Besides everything a thing has, is there also something that has it? | "Yes, the way its parts are put together" can make a table more than its parts. That isn't somebody who has the table's features.
+16 19 | Besides everything that's true of me, is there also a me that it's true of? | "Yes, a bare someone who has it all" gives an owner. A bare someone would be the same in everybody, so it can't say which one is me.
 16 20 | Are my experiences held together by someone who has them, or only by ties between them? | "Only by ties" does away with the someone. It doesn't say which ties make one person here and not two.
-17 18 | Is a whole anything more than its parts? | "Yes, because of how it's organised" makes a group more than a crowd, and a clock more than a heap of wheels. For the group we also want to know whether it's a someone.
+17 18 | Is a whole anything more than its parts? | "Yes, because of how it's organised" makes a group more than a crowd, and a clock more than a heap of wheels. For the group we also want to know whether the group itself is somebody.
 17 19 | Is there more to a thing than everything that can be said about it? | "Yes, how its parts are put together" makes a thing more than its parts. Two things put together alike are still two.
-18 20 | When do many make one? | "When they work together" makes a team out of many people. They still have many minds.
-19 20 | What makes someone the same someone? | "They remember being me" ties yesterday's someone to today's. A copy of me would remember the same things.
-22 23 | Does good and bad always come down to someone feeling it? | "It takes someone who cares, not someone who feels it" lets things be bad for me that I never hear of. It still takes a someone.
+18 20 | When do many things add up to one thing? | "When they work together" makes a team out of many people. They still have many minds.
+19 20 | What makes someone the same person, and not just someone like them? | "They remember being me" ties yesterday's someone to today's. A copy of me would remember the same things.
+22 23 | Does good and bad always come down to someone feeling it? | "It takes someone who cares, not someone who feels it" lets things be bad for me that I never hear of. It still takes somebody for them to be bad for.
 22 24 | Is anything bad in itself, or only because someone minds it? | "Pain is bad all by itself" says that the minding isn't what makes it bad. There's always someone in pain, so it doesn't show that anything is bad for nobody.
 23 24 | What is it that makes things bad: how they feel, or that we mind? | "That we mind" lets me be harmed by things I don't feel, as long as I would mind them. It doesn't tell us whether the hurting in a pain is also bad.
 24 25 | Which part of a pain is the bad part? | "The minding" says what is bad about pain. It doesn't tell us whether what's left without it is still a pain.

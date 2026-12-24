@@ -1,20 +1,20 @@
 # The 18 links both level 3 judges accepted and I hadn't made, in my words, drawn from theirs.
 # a b | the single problem | where they part: an answer that works for one and fails for the other
 1 8 | Does anything a body does need a feeling behind it? | "The feeling does the work here, but something else could do it" means that my feelings make a difference. It leaves your actions no proof that you feel.
-1 10 | How can I set someone else's feeling beside my own? | "Their face shows that it hurts" tells me there's a pain in there. It doesn't tell me whether it's worse than mine.
+1 10 | How can I set someone else's feeling beside my own? | "Their face shows that it hurts" tells me that they are in pain. It doesn't tell me whether their pain is worse than mine.
 2 11 | Can things be other than they seem to me? | "Yes, there could be no table there" is easy to grant. It's much harder to grant that there's no pain when it seems to me that there is.
 3 12 | Can someone who doesn't have a feeling know it as well as the one who does? | "No, only having it tells you what it's like" keeps others from knowing how it feels. They might still know better than I do that I'm angry.
 4 6 | What is there in a feeling that all the rest leaves out? | "Only an ability" says what I gain by having it. It means that the feeling needn't be anything more than the rest.
-5 7 | Does the whole story from outside settle what it's like inside? | "It settles it, but can't tell you" means that the feeling couldn't be missing. The description still doesn't hold it.
+5 7 | Does everything you can find out from the outside settle how someone feels? | "It settles it, but can't tell you" means that the feeling couldn't be missing. The description still doesn't hold it.
 6 17 | Once everything that goes into something is there, is there anything left to add? | "No, it's only the parts put together the right way" is easy to accept about a table. It's hard to accept about how a pain feels.
 8 9 | Can how a feeling feels be pulled apart from what it does? | "A feeling is whatever does that job" says what makes it that feeling. It means that taking the feeling away and leaving the job isn't even possible.
 11 14 | Is there more to a feeling than its being felt? | "I can take an itch for a pain" shows that I can be wrong about a feeling. I'm still feeling it, so it doesn't show a feeling that nobody feels.
-11 15 | Is there a way something is, apart from how it is found? | "Yes, the stone is there whether or not we look" is easy to say. A pain that is nothing like how I find it is hard even to picture.
+11 15 | Is there a way things are that doesn't depend on how anyone finds them? | "Yes, the stone is there whether or not we look" is easy to say. A pain that is nothing like how I find it is hard even to picture.
 12 13 | When I say what I feel, am I reporting it or deciding it? | "Reporting it" means that the feeling was there before I looked. It doesn't say whether somebody else could report it better.
 13 15 | Is what I find already there before I look? | "Looking disturbs it" may be true of a faint feeling. The moon doesn't change because we look.
-13 24 | Does how I take something make it so, or find it so? | "Looking at it changed it" can explain how a feeling became what I found. It doesn't tell us whether minding a loss makes it bad or shows that it was.
-14 22 | Can there be a hurt or a harm that is nobody's? | "No, every pain is somebody's" answers the question about feelings. A forest might still be worth something with nobody around.
+13 24 | When I find something painful or bad, was it that way already, or does my finding it so make it that way? | "Looking at it changed it" can explain how a feeling became what I found. It doesn't tell us whether minding a loss makes it bad or shows that it was.
+14 22 | Can there be a pain or a harm that doesn't happen to anyone? | "No, every pain is somebody's" answers the question about feelings. A forest might still be worth something with nobody around.
 15 22 | What would still be so of a world with nobody in it? | "The stones would be there" says what would be left. It doesn't say whether that world would be good or bad.
-16 18 | Besides the many, is there also a one that they belong to? | "No, only the many, joined up" is easy to accept about a club. When the many are my own experiences, it seems to leave me out.
+16 18 | When many things go together, is there also one thing that they all belong to? | "No, only the many, joined up" is easy to accept about a club. When the many are my own experiences, it seems to leave me out.
 17 20 | When many parts make one, what is there besides the parts? | "The way they're put together" makes one clock out of many wheels. It doesn't say which way of being joined makes one someone.
 23 25 | Is a hurt bad just because of how it feels? | "Yes" would mean that someone who hurts and doesn't mind is as badly off as someone who does. They say they aren't, so either the feeling has changed or feeling isn't all that counts.
