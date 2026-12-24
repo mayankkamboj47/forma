@@ -28,16 +28,17 @@ count = {g: sum(x[5] == g for x in links) for g in (2, 1, 0)}
 cross = [x[:2] for x in links if x[5] == 2 and (x[0] in VALUE) != (x[1] in VALUE)]
 assert len({x[:2] for x in links}) == len(links) and set(SHORT) == set(P)
 strong, weak = ([x[:2] for x in links if x[5] == g] for g in (2, 1))
-SIZE = {"wide": (1240, 1640, 850), "tall": (720, 2760, 1960)}  # width, height, where the two sides meet
-wide = layout(SHORT, VALUE, strong, weak, *SIZE["wide"], False)
-tall = layout(SHORT, VALUE, strong, weak, *SIZE["tall"], True)
-fell = {w: {r["from"]: r for r in jsonl(f"round2/{w}_fell.jsonl")} for w in "AB"}
+SIZE = ((1240, 1500), (720, 2560))  # wide and tall: width, height
+wide = layout(SHORT, set(), strong, weak, *SIZE[0], SIZE[0][0] + 8, False)
+tall = layout(SHORT, set(), strong, weak, *SIZE[1], SIZE[1][1] + 8, True)
+when = lambda s: s if s.startswith("when") else "when " + s
+leaps = [[r["from"], r["other"], r["same"], when(r["until"]), r["here"], r["there"]] for r in jsonl("leaps/kept.jsonl")]
 data = {
     "p": [[n, P[n]["q"], SHORT[n], int(n in VALUE), P[n]["hard"], wide[n], tall[n]] for n in P],
     "l": [list(x) if x[5] else [x[0], x[1], "", "", "", 0] for x in links],  # of the ones neither judge accepts, only that I tried them
     "no": [[*ids(r[0]), r[1]] for r in rows("failures.txt")],
-    "size": [SIZE["wide"], SIZE["tall"]],
-    "fell": [[n] + [[fell[w][n][k] for k in ("other", "same", "until", "here", "there")] for w in "AB"] for n in fell["A"]],
+    "size": SIZE,
+    "leaps": leaps, "first": next(i for i, r in enumerate(leaps) if r[0] == 27),
 }
 up = []
 for level in (2, 3):
@@ -48,5 +49,5 @@ for level in (2, 3):
     up.append([level, [[n, q[n]] for n in q], [[*p, *text[p]] for p in sorted(got[0] & got[1])]])
 data |= {"six": [[*p, n] for p, n in SIX.items()], "up": up}
 text = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-open("map/index.html", "w").write(open("map/page.html").read().replace("__DATA__", text))
+open("map/index.html", "w").write(open("map/page.html").read().replace("__N__", str(len(P))).replace("__FAIR__", str(count[1])).replace("__FOUND__", open("map/found.html").read()).replace("__DATA__", text))
 print(len(text), "bytes of data;", len(P), "problems,", len(VALUE), "about what matters;", count, "of the strong ones", len(cross), "cross")

@@ -16,9 +16,9 @@ def layout(short, value, strong, weak, W, tallness, cut, tall, seed=4, steps=120
 
     def clamp():
         if tall:
-            pos[:, 0] = np.clip(pos[:, 0], w / 2 + 10, W - w / 2 - 10); pos[:, 1] = np.clip(pos[:, 1], lo + H / 2 + 50, hi - H / 2)
+            pos[:, 0] = np.clip(pos[:, 0], w / 2 + 10, W - w / 2 - 10); pos[:, 1] = np.clip(pos[:, 1], lo + H / 2 + 14, hi - H / 2)
         else:
-            pos[:, 0] = np.clip(pos[:, 0], lo + w / 2, hi - w / 2); pos[:, 1] = np.clip(pos[:, 1], H / 2 + 60, tallness - H / 2 - 10)
+            pos[:, 0] = np.clip(pos[:, 0], lo + w / 2, hi - w / 2); pos[:, 1] = np.clip(pos[:, 1], H / 2 + 22, tallness - H / 2 - 10)
 
     pull = np.zeros((len(ids), len(ids)))
     for pairs, k in ((strong, 0.018), (weak, 0.002)):
