@@ -13,9 +13,9 @@ The 48 collapses that both judges accepted at level 3, sorted into different pro
 
 - **None of the 45 is new.** Every one is the same as a level 3 question, or close to one. As a check on the readers, six decoys from level 1 were mixed in, and both called five of them new.
 - **About half are the same** (24 by one reader, 23 by the other). The others are close.
-- **The close ones are mostly wider.** They have lost the feeling. "Does noticing a feeling find it, or make it?" has become "When you see something a certain way, do you find it that way or make it that way?" "Can what is inside me be other than I find it?" has become "Can things be different from how they seem to you?"
+- **Of the 22 that aren't plain matches, 8 have grown wider by losing the feeling.** "Does noticing a feeling find it, or make it?" has become "When you see something a certain way, do you find it that way or make it that way?" "Can what is inside me be other than I find it?" has become "Can things be different from how they seem to you?" The other 14 are narrower than their neighbour, or ask something slightly different.
 
-So a fifth level wouldn't bring anything new. It would say the same things about more and more, and lose what made them hard. What the climb loses each time is recorded in *where they part*.
+I'm stopping here. Nothing new came up at this level, and I'd expect a fifth to say the same things again, though I haven't tried it. What each step up loses is recorded in *where they part*.
 
 ## The first sorting (24)
 

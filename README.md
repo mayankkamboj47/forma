@@ -58,6 +58,23 @@ How pain comes in after that isn't settled. One of those two walks reaches it as
 
 **Judges agree on which pairs are closest, not on where to stop.** Of the 80 pairs the strict judge accepted, the more generous one accepted 78.
 
+## Collapsing the collapses
+
+The collapses that both judges accept are problems too. So they were sorted into different problems, linked again in the same way, and judged again by two fresh judges. ([level2](level2/README.md), [level3](level3/README.md), [level4](level4/README.md))
+
+| | Problems | Pairs both judges link |
+|---|---|---|
+| Level 1 | 64 | 78 of 2,016 (4%) |
+| Level 2 | 43 | 78 of 903 (9%) |
+| Level 3 | 25 | 48 of 300 (16%) |
+| Level 4 | 24 or 21 | not linked |
+
+**It doesn't come down to one question.** It settles at twenty-odd. At level 4 two outsiders did the sorting, and two readers found nothing in either list that wasn't at least close to a level 3 problem.
+
+**How many problems there are depends on who sorts.** Level 3 has 25 problems by my sorting and 33 by someone else's.
+
+**Links get easier to make on the way up.** Three level 3 pairs were named in advance as sounding alike with nothing agreed beneath them. Both judges accepted all three. That could be loose wording, or a likeness that the narrower questions hid. The merged problems aren't empty, though: shown one and 25 candidates, two guessers picked out both of its parents 46 times out of 52 at level 1, 40 at level 2 and 43 at level 3. ([hinge](hinge/README.md))
+
 ### Dropped along the way
 
 - *Consciousness has no clear edge.* Induction, free will and where reasons stop were the first reader's detours. They belong nearer to 2.
@@ -79,6 +96,8 @@ How pain comes in after that isn't settled. One of those two walks reaches it as
 | [ladder.md](ladder.md) | the same nine questions asked of 21 "What is x?" problems, to see where any two part |
 | [clusters.md](clusters.md) | groups computed from the links, and collapses that keep coming back |
 | `problems.jsonl`, `added.jsonl`, `walk.jsonl`, `pairs.txt`, `breaks.txt`, `failures.txt`, `blank_sample.txt`, `ladder.txt`, `ladder_again.txt` | the data; edit these |
+| [level2/](level2/README.md), [level3/](level3/README.md), [level4/](level4/README.md) | the collapses linked and judged again, level by level (`levels.py`, `sorting.py`) |
+| [hinge/](hinge/README.md) | tests meant to break the claim about minding pain |
 | [judges/](judges/README.md) | what the judges accepted, pair by pair |
 | `build.py`, `ladder.py`, `walks/compare.py` | check the data and write the pages (`pip install networkx`) |
 
