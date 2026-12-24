@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Philosophy problem map</title>
+<meta name="claude:search" content="An interactive map of 64 problems in philosophy, with a line wherever two of them collapse into a single problem. Pick any two to see the problem they share and where they part. Lilac and tomato fields, labelled network diagram, then short sections on what 2 and consciousness have in common and which findings held up. Also: concept map, knowledge graph.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#150d1e);--ink:light-dark(#1c1026,#f6f0fb);--soft:light-dark(#5b4d68,#bfb1cc);--mind:light-dark(#c9b8ff,#3d2c78);--care:light-dark(#ff7a5c,#8e2c19);--pill:light-dark(#fff,#150d1e);--line:light-dark(#d9d0e2,#3a2d48)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,60px) max(16px,calc((100vw - 1240px)/2),4vw)}
+h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:19px;margin:0 0 8px;line-height:1.25}
+p{margin:0 0 12px;max-width:68ch}small{font-size:14px;color:var(--soft)}
+header.band{padding-bottom:20px}
+.scroll{overflow-x:auto}
+#map{display:block;width:100%;min-width:680px;height:auto}
+#map text{font:600 14px "Schibsted Grotesk",system-ui,sans-serif;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+#map .side{font-weight:800;font-size:22px}
+#map rect.n{fill:var(--pill)}#map g.p{cursor:pointer}#map g.p:focus{outline:0}
+#map g.p:hover rect,#map g.p:focus-visible rect{stroke:var(--ink);stroke-width:2.5}
+#map g.b rect,#map g.on rect{fill:var(--ink)}#map g.b text,#map g.on text{fill:var(--bg)}
+#map.pick g.p{opacity:.3}#map.pick g.near,#map.pick g.on{opacity:1}
+#map line{stroke:var(--ink);stroke-width:1.4;opacity:.38}
+#map line.x{stroke-width:4;opacity:1}#map line.f{stroke-width:1;opacity:.22;stroke-dasharray:3 4}
+#map.pick line{opacity:.07}#map.pick line.near{opacity:.95;stroke-width:2.6}
+.pick2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
+label{font-weight:600;font-size:15px;display:block}
+select{display:block;width:100%;margin-top:5px;font:inherit;font-size:16px;min-height:48px;padding:8px 12px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink);text-overflow:ellipsis}
+button{font:600 16px/1.3 inherit;font-family:inherit;min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:8px;background:none;color:var(--ink);cursor:pointer}
+:focus-visible{outline:3px solid var(--care);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.row label{display:flex;gap:9px;align-items:center;min-height:44px;cursor:pointer}input[type=checkbox]{width:20px;height:20px;accent-color:var(--ink)}
+#out{margin-top:22px}.one{font-weight:800;font-size:clamp(25px,3.4vw,38px);line-height:1.12;letter-spacing:-.015em;margin:4px 0 20px;max-width:26ch;text-wrap:balance}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 40px}
+#out ul{list-style:none;margin:0;padding:0}#out li{border-top:1px solid var(--line)}
+#out li button{border:0;border-radius:0;padding:14px 0;width:100%;text-align:start;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px;font-weight:400}
+#out li b{font-weight:600}#out li button:hover{text-decoration:underline;text-underline-offset:3px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.fields>div{padding:16px clamp(16px,3vw,36px)}.fields .q{grid-column:1/-1;font-weight:800;font-size:clamp(20px,2.4vw,27px);line-height:1.2;padding-top:26px}
+.num{background:var(--mind)}.con{background:var(--care);color:light-dark(#1c1026,#fff)}
+.hang{list-style:none;margin:0;padding:0}.hang li{padding:12px 0;border-top:1px solid currentColor;font-weight:600;line-height:1.35}.hang span{font-weight:400;font-size:15px;display:block}
+.bar{display:flex;height:52px;margin:6px 0 22px}.bar i{font-style:normal;font-weight:800;font-size:20px;display:grid;place-items:center;overflow:hidden}
+.felt{background:var(--care)}.un{background:var(--mind)}.op{background:var(--line)}
+.key span{display:inline-flex;align-items:center;gap:8px;margin-right:22px;font-size:15px}.key i{width:16px;height:16px}
+.held p{margin-bottom:20px}
+@media(max-width:600px){.pick2,#out li button{grid-template-columns:minmax(0,1fr)}.fields>div{padding:12px 16px}}
+</style></head><body>
+<header class="band">
+<h1>Minds and what matters barely touch</h1>
+<p>Here are 64 problems, with a line wherever two of them collapse into one. Both judges had to agree, without knowing which pairs I had linked. Of the 78 lines, only four cross between the two sides. The way over to the main group is a single question: could someone feel pain and not mind it?</p>
+</header>
+<div class="scroll" id="wrap"><svg id="map" role="group" aria-label="Map of 64 problems. The same links can be read with the two menus below."></svg></div>
+
+<section class="band">
+<h2>Collapse any two</h2>
+<p>Tap a problem on the map to see everything it's linked to, then tap a second. Or choose them here.</p>
+<div class="pick2">
+<label for="a">First problem<select id="a"></select></label>
+<label for="b">Second problem<select id="b"></select></label>
+</div>
+<div class="row"><button id="rand" type="button">Show me a random pair</button><button id="clear" type="button">Clear</button><label for="fair"><input type="checkbox" id="fair">Also draw the 129 links only one judge accepted</label></div>
+<div id="out" aria-live="polite"></div>
+</section>
+
+<section>
+<div class="band" style="padding-bottom:26px"><h2>Where 2 and consciousness part</h2>
+<p>This is the pair you started with. Take the answers that work for 2 and try them on consciousness. Four carry over.</p>
+<p><b>“We needed a word for it.” “We could have sorted things differently.” “There's no extra thing, only the cases.” “We can't settle it by agreeing.”</b></p>
+<p>Then three break, and only the last one costs anybody anything.</p></div>
+<div class="fields" id="breaks"></div>
+<div class="band"><p>Pain isn't what makes consciousness a different problem from 2. It already was one. Pain is what makes the difference matter: someone can be hurting and nobody else know.</p></div>
+</section>
+
+<section>
+<div class="band" style="padding-bottom:26px"><h2>They split at “what hangs on the answer?”</h2>
+<p>Nine readers each started from one side and kept asking the next question, without choosing a topic. This was the first point where the two sides went different ways, every time.</p></div>
+<div class="fields">
+<div class="num"><h3>From 2, three of three ask about sums</h3><ul class="hang"><li>Would 2 and 2 still make 4 if nobody had ever counted?<span>two readers</span></li><li>Why do sums done on paper tell us what will happen to a bridge?<span>one reader</span></li></ul></div>
+<div class="con"><h3>From consciousness, six of six ask who matters</h3><ul class="hang"><li>Does something have to be conscious for it to matter how we treat it?<span>four readers, one of them in slightly different words</span></li><li>Do we owe something to a being just because it is conscious?<span>one reader</span></li><li>Which beings do we have to care about?<span>one reader</span></li></ul></div>
+</div>
+</section>
+
+<section class="band">
+<h2>From 2, nobody arrives at pain</h2>
+<p>These are all the questions about harm that the nine readers came to, sorted by whether the one harmed would feel it. I did the sorting.</p>
+<div id="harm"></div>
+<p class="key"><span><i class="felt"></i>Felt, like suffering</span><span><i class="un"></i>Not felt, like never finding out</span><span><i class="op"></i>Could be either</span></p>
+<p>The top row is tilted, because pain was already among its starting questions. The middle row is the fair comparison with 2, and it is much less clear-cut.</p>
+</section>
+
+<section class="band" style="background:var(--mind)">
+<h2>What survived, and what didn't</h2>
+<div class="two held">
+<div><h3>Still standing</h3>
+<p>2 and consciousness split at the first “what hangs on the answer?”.</p>
+<p>Minding pain is the only way to the main group of questions about what matters, on the links both judges accept.</p>
+<p>The judges agree on which pairs are closest. Of the 80 pairs the strict one accepted, the more generous one accepted 78.</p></div>
+<div><h3>Taken back</h3>
+<p>“Consciousness has no clear edge.” Those detours were mine. Other readers didn't take them.</p>
+<p>“Pain comes in as the reason anyone matters.” I saw that in one walk, and the next one got there by a different route.</p>
+<p>“From 2 you reach the one who does harm.” True of one walk, false of the next.</p>
+<p>My own linking was too loose. Neither judge accepted 193 of the 400 links.</p></div>
+<div><h3>Not known yet</h3>
+<p>Every reader and judge is a version of Claude. What they all find may belong to the problems, or to what they have all read.</p>
+<p>They could see your remark about 2 and pain, and some said it may have steered them.</p>
+<p>The bridge rests on very few links. If links that only one judge accepts are let in, other ways across open up.</p></div>
+</div>
+</section>
+<script type="application/json" id="data">__DATA__</script>
+<script>{
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const P=new Map(D.p.map(p=>[p[0],{q:p[1],s:p[2],v:p[3],hard:p[4],pos:[p[5],p[6]]}])),L=D.l,map=$('map'),mq=matchMedia('(max-width:1000px)');
+let A=12,B=39;
+const link=(a,b)=>L.find(l=>l[0]===Math.min(a,b)&&l[1]===Math.max(a,b)),of=n=>L.filter(l=>l[0]===n||l[1]===n).sort((x,y)=>y[5]-x[5]),other=(l,n)=>l[0]===n?l[1]:l[0];
+const grade=['Neither judge accepted this one','One judge of two accepted it','Both judges accepted it'];
+function draw(){
+  const t=mq.matches?1:0,W=t?720:1240,H=t?1120:700,cut=t?790:850,at=n=>P.get(n).pos[t],fair=$('fair').checked;
+  map.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  const shown=L.filter(l=>l[5]===2||(fair&&l[5]===1)||(A&&(B?l[0]===Math.min(A,B)&&l[1]===Math.max(A,B):0)));
+  const hot=l=>A&&(B?(l[0]===Math.min(A,B)&&l[1]===Math.max(A,B)):(l[0]===A||l[1]===A)),near=new Set();
+  if(A&&!B)shown.filter(hot).forEach(l=>near.add(other(l,A)));
+  map.setAttribute('class',A&&!B?'pick':'');
+  map.innerHTML=(t?`<rect width="${W}" height="${cut}" fill="var(--mind)"/><rect y="${cut}" width="${W}" height="${H-cut}" fill="var(--care)"/>`:`<rect width="${cut}" height="${H}" fill="var(--mind)"/><rect x="${cut}" width="${W-cut}" height="${H}" fill="var(--care)"/>`)
+  +shown.map(l=>{const a=at(l[0]),b=at(l[1]),x=l[5]===2&&P.get(l[0]).v!==P.get(l[1]).v;return`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" class="${l[5]===2?'':'f'}${x?' x':''}${hot(l)?' near':''}"/>`}).join('')
+  +[...P].map(([n,p])=>{const[x,y,w]=at(n);return`<g class="p${n===39?' b':''}${n===A||n===B?' on':''}${near.has(n)?' near':''}" data-n="${n}" tabindex="0" role="button" aria-label="${esc(p.q)}"><title>${esc(p.q)}</title><rect class="n" x="${x-w/2}" y="${y-14}" width="${w}" height="28" rx="14"/><text x="${x}" y="${y}">${esc(p.s)}</text></g>`}).join('');
+}
+function chain(a,b){const from=new Map([[a,null]]),q=[a];while(q.length){const n=q.shift();if(n===b)break;for(const l of of(n))if(l[5]){const m=other(l,n);if(!from.has(m)){from.set(m,l);q.push(m)}}}
+  if(!from.has(b))return[];const r=[];for(let n=b;from.get(n);){const l=from.get(n),m=other(l,n);r.unshift([m,n,l]);n=m}return r}
+function tell(){
+  const o=$('out');
+  if(!A){o.innerHTML='';return}
+  if(!B){const ls=of(A);o.innerHTML=`<p class="one">${esc(P.get(A).q)}</p><p>${esc(P.get(A).hard)}</p><ul>${ls.map(l=>`<li><button type="button" data-n="${other(l,A)}"><b>${esc(P.get(other(l,A)).q)}</b><span>${esc(l[2])}<br><small>${grade[l[5]]}</small></span></button></li>`).join('')}</ul>`;return}
+  const l=link(A,B);
+  if(l){o.innerHTML=`<small>${grade[l[5]]}. The single problem:</small><p class="one">${esc(l[2])}</p><div class="two"><div><h3>Where they part</h3><p>${esc(l[3])}</p></div>${l[4]?`<div><h3>What the collapse costs</h3><p>${esc(l[4])}</p></div>`:''}</div>`;return}
+  const no=D.no.find(f=>f[0]===Math.min(A,B)&&f[1]===Math.max(A,B)),c=chain(A,B);
+  o.innerHTML=`<p class="one">These two don't collapse</p>${no?`<p>${esc(no[2])}</p>`:''}<p>${c.length?'The shortest way from one to the other, using links at least one judge accepted:':''}</p><ul>${c.map(([m,n,l])=>`<li><button type="button" data-m="${m}" data-n="${n}"><b>${esc(P.get(m).q)}<br>${esc(P.get(n).q)}</b><span>${esc(l[2])}</span></button></li>`).join('')}</ul>`;
+}
+function show(){$('a').value=A||'';$('b').value=B||'';draw();tell()}
+const opts=t=>`<option value="">${t}</option>`+[...P].map(([n,p])=>`<option value="${n}">${esc(p.q)}</option>`).join('');
+$('a').innerHTML=opts('Choose a problem');$('b').innerHTML=opts('Any: list all its links');
+$('a').onchange=e=>{A=+e.target.value;if(!A||A===B)B=0;show()};
+$('b').onchange=e=>{B=+e.target.value;if(B&&!A){A=B;B=0}if(A===B)B=0;show()};
+const tap=n=>{if(!A||B){A=n;B=0}else if(n===A)A=0;else B=n;show()};
+map.onclick=e=>{const g=e.target.closest('g.p');if(g)tap(+g.dataset.n)};
+map.onkeydown=e=>{const g=e.target.closest('g.p');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();const n=g.dataset.n;tap(+n);map.querySelector(`g[data-n="${n}"]`).focus()}};
+$('out').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.m)A=+b.dataset.m;B=+b.dataset.n;show()};
+$('rand').onclick=()=>{const g=L.filter(l=>l[5]);[A,B]=g[Math.floor(Math.random()*g.length)];show()};
+$('clear').onclick=()=>{A=B=0;show()};$('fair').onchange=draw;mq.addEventListener('change',draw);
+$('breaks').innerHTML=[["“It's only how we take things.”","2: you can say this. People argue over it, but it isn't absurd.","Consciousness: it trips over itself. A way of taking things is what we were asking about."],["“Anyone can check.”","2: anyone can count the shoes.","Consciousness: only one can check whether this hurts."],["“If we got it wrong, nothing is lost.”","2: sort the numbers strangely and no number minds.","Consciousness: sort the hurting strangely and someone goes on hurting, uncounted."]].map(r=>`<div class="q">${r[0]}</div><div class="num">${r[1]}</div><div class="con">${r[2]}</div>`).join('');
+$('harm').innerHTML=[['Started from four questions, pain among them (four readers)',24,8,13],['Started from “What is consciousness?” (two readers)',4,1,10],['Started from “What is 2?” (three readers)',0,7,3]].map(([t,a,b,c])=>`<h3>${t}</h3><div class="bar">${[[a,'felt'],[b,'un'],[c,'op']].filter(x=>x[0]).map(x=>`<i class="${x[1]}" style="width:${x[0]/(a+b+c)*100}%">${x[0]}</i>`).join('')}</div>`).join('');
+const start=d=>{if(d&&'A'in d){A=d.A;B=d.B;$('fair').checked=d.f}show();const w=$('wrap');w.scrollLeft=(w.scrollWidth-w.clientWidth)/2},hot=window.claude?.hot;
+hot?.snapshot?.(()=>({A,B,f:$('fair').checked}));hot?.ready?hot.ready(start):start(hot?.data);
+}</script>
+</body></html>
