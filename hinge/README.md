@@ -33,3 +33,30 @@ This test has a soft spot. A merged problem can be easy to trace because it quie
 One guesser assumed that no pair was used twice, which makes the higher levels easier. The other didn't, and got both right 22, 21 and 21 times out of 26. So the levels come out about the same either way.
 
 **One judge's own warnings** (the backwards one on my map, written down before the other judge was in): 79 of 828 passed. The bar was loosest in the middle of the list. Passes came in families, because the same question keeps coming back in new pairs. One control pair, on memory and the future, wasn't blind: the judge could see the user's message about it.
+
+## Result: the bridge claim is broken
+
+**The old crossings hold.** All five that both earlier judges accepted were accepted by both new ones: 10–31, 12–39, 17–49, 39–63 and 55–56.
+
+**But there are other ways to the main group.** "An agreed crossing into the main group that has nothing to do with hurting and minding" is what I said would break the claim. The new judges agree on 38 crossings, and 13 of them lead into the main group. Without question 39, everything in that group can still be reached.
+
+These judges were more generous than the earlier ones. Of 20 pairs that both earlier judges refused, each of them accepted 7. So here is the count over all four judges:
+
+| Accepted by | Crossings | Ways into the main group | Still reachable without 39? |
+|---|---|---|---|
+| all four | 5 | 12–39, 39–63 | no |
+| three or more | 14 | those, and 13–38, 19–29, 27–38, 29–33 | yes, all of it |
+| two or more | 38 | 13 of them | yes, all of it |
+
+So minding pain is the *surest* way across, not the only one. With three judges out of four there are two more:
+
+- **Whose is it?** (13–38, 27–38) "Would a perfect copy of me be me?" and "Does it matter whose pain it is?" both ask whether being mine adds anything when all else is the same. **Where they part:** "The one tied to this body over time is me" says that the copy isn't me. It doesn't say why that tie should make my pain count for more than yours.
+- **Is it there without anyone?** (19–29, 29–33) "Is a tomato still red when nobody is looking?" and "Does anything matter apart from mattering to someone?" both ask whether a thing has something by itself or only through someone. **Where they part:** "It's red because it would look red to us if we looked" keeps the tomato red in the dark. That we *would* care about something doesn't show that it matters now, when nobody does.
+
+**Other walks cross without any of this.** Walks G and H don't contain the question about pain you don't mind. Both judges accept 8 crossings of 418 in G and 10 of 468 in H. I had said that several would mean my map only made this bridge look special. None of the 18 is about how pain feels. They cross at when someone starts or stops being there (a new life, a body kept alive), at whether a group can be to blame, and at whether we find things or make them.
+
+The same warnings apply as before. The judges had looser patches, their passes came in families, and the two who read the walks accepted 12 and 16 of the 20 pairs that both earlier judges had refused.
+
+## One more test: do the two sides really touch less?
+
+I also said that minds and what matters "barely touch", because 4 of 78 links cross. The new judges saw only crossings and a few controls, so their 38 can't be compared with anything. Two more judges now get 600 pairs in one shuffled list: the 50 crossings that either of the last two accepted, 150 of the other 718, and 400 pairs at random that stay on one side. The claim holds if pairs that stay on one side are linked at least twice as often as pairs that cross.
