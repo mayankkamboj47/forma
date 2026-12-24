@@ -18,7 +18,7 @@
 {"id": 18, "q": "Is a group a thing in its own right, or just the people in it?", "hard": "It does things none of them does, and there's nothing there but them.", "from": [[26, 29]]}
 {"id": 19, "q": "If two things are exactly alike, what makes them two different things?", "hard": "A list of features never says which one has them.", "from": [[24, 25], [24, 27], [25, 27]]}
 {"id": 20, "q": "What makes all the parts of my body, and all the days of my life, belong to one person?", "hard": "Every tie we can name could also hold between two.", "from": [[27, 28], [28, 29]]}
-{"id": 21, "q": "Can a belief give its own reason, or a thought be about itself?", "hard": "Holding up seems to take two, the one that holds and the one that is held.", "from": [[35, 37]]}
+{"id": 21, "q": "Can a belief be its own proof, with nothing else to back it up? And can a thought be about itself?", "hard": "Holding up seems to take two, the one that holds and the one that is held.", "from": [[35, 37]]}
 {"id": 22, "q": "Can something be good or bad if it isn't good or bad for anyone?", "hard": "We can only ask as someones, so we always bring one along.", "from": [[38, 40], [39, 40]]}
 {"id": 23, "q": "Is anything good apart from feeling good, or bad apart from feeling bad?", "hard": "Nearly every clear case is felt, and a few that aren't won't go away.", "from": [[38, 39], [38, 42]]}
 {"id": 24, "q": "Are things bad only because someone minds them?", "hard": "Whatever is bad we mind, so it's hard to see which comes first.", "from": [[38, 41], [40, 41]]}

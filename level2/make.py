@@ -25,22 +25,22 @@ Can I feel something without noticing it? | Whoever could tell us is the one who
 Who has the last word on what I feel? | I'm the only one there, and I'm sometimes wrong. | 14-44 44-62
 Could I not be conscious, and not know it? | Somebody who wasn't conscious would say no, exactly as I do. | 7-62 50-62
 Does every feeling have to belong to someone? | We only ever meet feelings that are somebody's, and never meet the somebody apart from them. | 9-13
-Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings? | Take away everything it has, and there's nothing left to point to. | 13-40
+Is a stone just hardness, greyness and so on, or is there also a thing that is hard and grey? And am I just my thoughts and feelings, or someone who has them? | Take away everything it has, and there's nothing left to point to. | 13-40
 If I read a complete list of facts about everyone, would I still have to find out which one is me? | A full list of facts never seems to say which one is me. | 13-27
 Could there be two things with no difference between them at all? | If nothing tells them apart, nothing seems left to make them two. | 27-40
 Is a table anything more than everything it's made of? | Yes seems to add something from nowhere, and no seems to lose the thing. | 40-53
 I've changed a lot since I was five. What makes that child and me one and the same person? | Everything about them can change, and more than one can carry it on. | 27-35
 How do you tell whether you are dealing with one mind or several? | We count minds by bodies, and bodies can be split or joined. | 21-55
-Can a group be somebody in its own right, as well as its members? | It decides and acts, but there's nowhere for it to be going on for the group itself. | 55-56
-Can there be pain that nobody feels, or a look of red that nobody sees? | Take away the seeming and it's unclear what is left to go on. | 9-33
+Can a whole group count as a person itself, on top of the people in it? | It decides and acts, but there's nowhere for it to be going on for the group itself. | 55-56
+Can there be pain with nobody feeling it, or the sight of red with nobody seeing it? | Take away the seeming and it's unclear what is left to go on. | 9-33
 When nobody sees, hears or touches a thing, is it still there, and is it still the way it looked? | Any way of finding out is a way of experiencing. | 18-33 19-33
 All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it? | Every check I could make is more of my own experience. | 6-18 18-23 18-48 23-48
 How can I tell how good or bad something would be to go through if I've never been through it? | What I'd need in order to judge only comes with living it. | 17-49
-Does consciousness begin all at once or bit by bit, in a growing baby or in the history of life? | Being half conscious makes no sense, and a first moment looks arbitrary. | 5-22
+Does consciousness begin all at once or bit by bit? I mean both as a baby grows and as life developed on Earth. | Being half conscious makes no sense, and a first moment looks arbitrary. | 5-22
 Can a thought be about itself? Can I notice that I'm noticing, in one and the same act? | It would have to be on both ends at once. | 15-46
-What makes a thought or a line of computer code about one thing and not another, if it isn't just that someone reads it that way? | Anything can be read as standing for almost anything. | 36-42
+A thought, or a line of computer code, can be about Paris. What ties it to Paris, if it's more than someone reading it that way? | Anything can be read as standing for almost anything. | 36-42
 If I keep asking "why?" about anything I believe, must I reach a point where there is no further reason? | Stopping looks arbitrary, and never stopping leaves nothing standing. | 43-45
-Can something be good or bad for you apart from how it makes you feel? | Every clear case of bad is felt, except a few that won't go away. | 8-12 8-30 12-30
+Can something make your life better or worse without ever changing how you feel? | Every clear case of bad is felt, except a few that won't go away. | 8-12 8-30 12-30
 Can something be bad for someone who never knows about it, or who has died? | There's a loss, and at no time anyone who is worse off. | 30-57 30-58 57-58
 Can something matter if there is nobody it matters to? | We can only ask as someones, so we always bring one along. | 8-29 29-38
 Is pain bad because it hurts, or because we mind it? | The two nearly always come together, and either alone looks like enough. | 12-39 39-63 12-63

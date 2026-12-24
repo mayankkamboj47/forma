@@ -20,22 +20,22 @@
 {"id": 20, "q": "Who has the last word on what I feel?", "hard": "I'm the only one there, and I'm sometimes wrong.", "from": [[14, 44], [44, 62]]}
 {"id": 21, "q": "Could I not be conscious, and not know it?", "hard": "Somebody who wasn't conscious would say no, exactly as I do.", "from": [[7, 62], [50, 62]]}
 {"id": 22, "q": "Does every feeling have to belong to someone?", "hard": "We only ever meet feelings that are somebody's, and never meet the somebody apart from them.", "from": [[9, 13]]}
-{"id": 23, "q": "Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?", "hard": "Take away everything it has, and there's nothing left to point to.", "from": [[13, 40]]}
+{"id": 23, "q": "Is a stone just hardness, greyness and so on, or is there also a thing that is hard and grey? And am I just my thoughts and feelings, or someone who has them?", "hard": "Take away everything it has, and there's nothing left to point to.", "from": [[13, 40]]}
 {"id": 24, "q": "If I read a complete list of facts about everyone, would I still have to find out which one is me?", "hard": "A full list of facts never seems to say which one is me.", "from": [[13, 27]]}
 {"id": 25, "q": "Could there be two things with no difference between them at all?", "hard": "If nothing tells them apart, nothing seems left to make them two.", "from": [[27, 40]]}
 {"id": 26, "q": "Is a table anything more than everything it's made of?", "hard": "Yes seems to add something from nowhere, and no seems to lose the thing.", "from": [[40, 53]]}
 {"id": 27, "q": "I've changed a lot since I was five. What makes that child and me one and the same person?", "hard": "Everything about them can change, and more than one can carry it on.", "from": [[27, 35]]}
 {"id": 28, "q": "How do you tell whether you are dealing with one mind or several?", "hard": "We count minds by bodies, and bodies can be split or joined.", "from": [[21, 55]]}
-{"id": 29, "q": "Can a group be somebody in its own right, as well as its members?", "hard": "It decides and acts, but there's nowhere for it to be going on for the group itself.", "from": [[55, 56]]}
-{"id": 30, "q": "Can there be pain that nobody feels, or a look of red that nobody sees?", "hard": "Take away the seeming and it's unclear what is left to go on.", "from": [[9, 33]]}
+{"id": 29, "q": "Can a whole group count as a person itself, on top of the people in it?", "hard": "It decides and acts, but there's nowhere for it to be going on for the group itself.", "from": [[55, 56]]}
+{"id": 30, "q": "Can there be pain with nobody feeling it, or the sight of red with nobody seeing it?", "hard": "Take away the seeming and it's unclear what is left to go on.", "from": [[9, 33]]}
 {"id": 31, "q": "When nobody sees, hears or touches a thing, is it still there, and is it still the way it looked?", "hard": "Any way of finding out is a way of experiencing.", "from": [[18, 33], [19, 33]]}
 {"id": 32, "q": "All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it?", "hard": "Every check I could make is more of my own experience.", "from": [[6, 18], [18, 23], [18, 48], [23, 48]]}
 {"id": 33, "q": "How can I tell how good or bad something would be to go through if I've never been through it?", "hard": "What I'd need in order to judge only comes with living it.", "from": [[17, 49]]}
-{"id": 34, "q": "Does consciousness begin all at once or bit by bit, in a growing baby or in the history of life?", "hard": "Being half conscious makes no sense, and a first moment looks arbitrary.", "from": [[5, 22]]}
+{"id": 34, "q": "Does consciousness begin all at once or bit by bit? I mean both as a baby grows and as life developed on Earth.", "hard": "Being half conscious makes no sense, and a first moment looks arbitrary.", "from": [[5, 22]]}
 {"id": 35, "q": "Can a thought be about itself? Can I notice that I'm noticing, in one and the same act?", "hard": "It would have to be on both ends at once.", "from": [[15, 46]]}
-{"id": 36, "q": "What makes a thought or a line of computer code about one thing and not another, if it isn't just that someone reads it that way?", "hard": "Anything can be read as standing for almost anything.", "from": [[36, 42]]}
+{"id": 36, "q": "A thought, or a line of computer code, can be about Paris. What ties it to Paris, if it's more than someone reading it that way?", "hard": "Anything can be read as standing for almost anything.", "from": [[36, 42]]}
 {"id": 37, "q": "If I keep asking \"why?\" about anything I believe, must I reach a point where there is no further reason?", "hard": "Stopping looks arbitrary, and never stopping leaves nothing standing.", "from": [[43, 45]]}
-{"id": 38, "q": "Can something be good or bad for you apart from how it makes you feel?", "hard": "Every clear case of bad is felt, except a few that won't go away.", "from": [[8, 12], [8, 30], [12, 30]]}
+{"id": 38, "q": "Can something make your life better or worse without ever changing how you feel?", "hard": "Every clear case of bad is felt, except a few that won't go away.", "from": [[8, 12], [8, 30], [12, 30]]}
 {"id": 39, "q": "Can something be bad for someone who never knows about it, or who has died?", "hard": "There's a loss, and at no time anyone who is worse off.", "from": [[30, 57], [30, 58], [57, 58]]}
 {"id": 40, "q": "Can something matter if there is nobody it matters to?", "hard": "We can only ask as someones, so we always bring one along.", "from": [[8, 29], [29, 38]]}
 {"id": 41, "q": "Is pain bad because it hurts, or because we mind it?", "hard": "The two nearly always come together, and either alone looks like enough.", "from": [[12, 39], [39, 63], [12, 63]]}

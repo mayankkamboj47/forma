@@ -87,7 +87,7 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 - Can I feel something without noticing it?
 - Who has the last word on what I feel?
 - Could I not be conscious, and not know it?
-- Can there be pain that nobody feels, or a look of red that nobody sees?
+- Can there be pain with nobody feeling it, or the sight of red with nobody seeing it?
 
 **12. Can anyone else know better than I do what I'm feeling?** I'm the only one there, and I'm sometimes wrong.
 
@@ -105,24 +105,24 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 - Can I feel something without noticing it?
 - Does every feeling have to belong to someone?
-- Can there be pain that nobody feels, or a look of red that nobody sees?
+- Can there be pain with nobody feeling it, or the sight of red with nobody seeing it?
 
 **15. If nobody could see, hear or feel, what would objects still be like?** Any way of finding out puts somebody there.
 
-- Can there be pain that nobody feels, or a look of red that nobody sees?
+- Can there be pain with nobody feeling it, or the sight of red with nobody seeing it?
 - When nobody sees, hears or touches a thing, is it still there, and is it still the way it looked?
 
 **16. Am I someone who has my experiences, or am I just the experiences themselves?** I never meet the someone apart from the experiences.
 
 - Does every feeling have to belong to someone?
-- Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
+- Is a stone just hardness, greyness and so on, or is there also a thing that is hard and grey? And am I just my thoughts and feelings, or someone who has them?
 - If I read a complete list of facts about everyone, would I still have to find out which one is me?
 - I've changed a lot since I was five. What makes that child and me one and the same person?
 - How do you tell whether you are dealing with one mind or several?
 
 **17. Is a thing, such as a clock, anything more than what goes into it?** Yes seems to add something from nowhere, and no seems to lose the thing.
 
-- Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
+- Is a stone just hardness, greyness and so on, or is there also a thing that is hard and grey? And am I just my thoughts and feelings, or someone who has them?
 - If I read a complete list of facts about everyone, would I still have to find out which one is me?
 - Could there be two things with no difference between them at all?
 - Is a table anything more than everything it's made of?
@@ -131,7 +131,7 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 **18. Is a group a thing in its own right, or just the people in it?** It does things none of them does, and there's nothing there but them.
 
 - Is a table anything more than everything it's made of?
-- Can a group be somebody in its own right, as well as its members?
+- Can a whole group count as a person itself, on top of the people in it?
 
 **19. If two things are exactly alike, what makes them two different things?** A list of features never says which one has them.
 
@@ -143,28 +143,28 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 - I've changed a lot since I was five. What makes that child and me one and the same person?
 - How do you tell whether you are dealing with one mind or several?
-- Can a group be somebody in its own right, as well as its members?
+- Can a whole group count as a person itself, on top of the people in it?
 
-**21. Can a belief give its own reason, or a thought be about itself?** Holding up seems to take two, the one that holds and the one that is held.
+**21. Can a belief be its own proof, with nothing else to back it up? And can a thought be about itself?** Holding up seems to take two, the one that holds and the one that is held.
 
 - Can a thought be about itself? Can I notice that I'm noticing, in one and the same act?
 - If I keep asking "why?" about anything I believe, must I reach a point where there is no further reason?
 
 **22. Can something be good or bad if it isn't good or bad for anyone?** We can only ask as someones, so we always bring one along.
 
-- Can something be good or bad for you apart from how it makes you feel?
+- Can something make your life better or worse without ever changing how you feel?
 - Can something be bad for someone who never knows about it, or who has died?
 - Can something matter if there is nobody it matters to?
 
 **23. Is anything good apart from feeling good, or bad apart from feeling bad?** Nearly every clear case is felt, and a few that aren't won't go away.
 
-- Can something be good or bad for you apart from how it makes you feel?
+- Can something make your life better or worse without ever changing how you feel?
 - Can something be bad for someone who never knows about it, or who has died?
 - Is there anything good about pain?
 
 **24. Are things bad only because someone minds them?** Whatever is bad we mind, so it's hard to see which comes first.
 
-- Can something be good or bad for you apart from how it makes you feel?
+- Can something make your life better or worse without ever changing how you feel?
 - Can something matter if there is nobody it matters to?
 - Is pain bad because it hurts, or because we mind it?
 
@@ -331,7 +331,7 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 - 14. Could there be a feeling that wasn't anyone's?
 - *Where they part:* "I can take an itch for a pain" shows that I can be wrong about a feeling. I'm still feeling it, so it doesn't show a feeling that nobody feels. *(I had missed this one.)*
 
-**Are things some way in themselves, whatever they seem like to anyone?**
+**Is there a way things really are, however they seem to anyone?**
 
 - 11. Can my own feelings be different from how they seem to me?
 - 15. If nobody could see, hear or feel, what would objects still be like?
@@ -385,23 +385,23 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 - 22. Can something be good or bad if it isn't good or bad for anyone?
 - *Where they part:* "The stones would be there" says what would be left. It doesn't say whether that world would be good or bad. *(I had missed this one.)*
 
-**A ball is round and red. Is the ball anything apart from being round, red and so on?**
+**A ball is round, red and so on. Is the ball just all those features together, or is there also a thing that has them?**
 
 - 16. Am I someone who has my experiences, or am I just the experiences themselves?
 - 17. Is a thing, such as a clock, anything more than what goes into it?
-- *Where they part:* "Yes, the way its parts are put together" can make a table more than its parts. It doesn't show that there's somebody who has my experiences.
+- *Where they part:* "There's also the way its parts are put together" can make a table more than its parts. It doesn't show that there's somebody who has my experiences.
 
-**When many people make a club, or many experiences make a life, is there also one thing apart from the many?**
+**When many people make a club, or many experiences make a life, is the club or the life something extra, or is it just the people or the experiences together?**
 
 - 16. Am I someone who has my experiences, or am I just the experiences themselves?
 - 18. Is a group a thing in its own right, or just the people in it?
-- *Where they part:* "No, only the many, joined up" is easy to accept about a club. When the many are my own experiences, it seems to leave me out. *(I had missed this one.)*
+- *Where they part:* "Only the many, joined up" is easy to accept about a club. When the many are my own experiences, it seems to leave me out. *(I had missed this one.)*
 
-**Lots of things are true about me. Am I something apart from all those things?**
+**I'm tall, I'm kind, I was born in May, and so on. Am I just all of that added together, or is there also a me that it's all true of?**
 
 - 16. Am I someone who has my experiences, or am I just the experiences themselves?
 - 19. If two things are exactly alike, what makes them two different things?
-- *Where they part:* "Yes, a bare someone who has it all" gives an owner. A bare someone would be the same in everybody, so it can't say which one is me.
+- *Where they part:* "There's also a bare someone who has it all" gives an owner. A bare someone would be the same in everybody, so it can't say which one is me.
 
 **What makes all my experiences mine: that one person has them all, or just the way they link up with each other, through memory for example?**
 

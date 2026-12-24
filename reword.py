@@ -6,9 +6,11 @@ PAIRS = {1: ["pairs.txt"], 2: ["level2/pairs.txt", "level2/missed.txt"], 3: ["le
 PROSE = ["README.md", "hinge/README.md", "level4/README.md", "map/page.html"]
 INTRO = """# Reworded questions
 
-The user read *Does anything matter apart from mattering to someone?* as asking what else is important in life besides mattering to someone. It was meant to ask whether something can matter when it matters to nobody. So every question was gone over, and then a reader who didn't know what was meant looked for ways to misread each one. That reader was told to flag too many rather than too few, and flagged 219 of 285.
+The user read *Does anything matter apart from mattering to someone?* as asking what else is important in life besides mattering to someone. It was meant to ask whether something can matter when it matters to nobody. So every question was gone over, and then a reader who didn't know what was meant looked for ways to misread each one. That reader was told to flag too many rather than too few, and flagged 219 of 285. After those were dealt with, a second reader flagged only what one ordinary reader in five would get wrong. That was 26 of 272, and those were changed too.
 
 **The judges read the old wording**, so their verdicts belong to it. For questions 29, 30 and 13 I checked how they had taken it, and each merge they wrote uses the meaning that was intended. I haven't checked the others that way.
+
+The merges that only one judge accepted were reworded last, and no reader has checked those.
 
 """
 new = {}

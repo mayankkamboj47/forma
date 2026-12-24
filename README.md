@@ -104,6 +104,7 @@ The collapses that both judges accept are problems too. So they were sorted into
 | [clusters.md](clusters.md) | groups computed from the links, and collapses that keep coming back |
 | `problems.jsonl`, `added.jsonl`, `walk.jsonl`, `pairs.txt`, `breaks.txt`, `failures.txt`, `blank_sample.txt`, `ladder.txt`, `ladder_again.txt` | the data; edit these |
 | [level2/](level2/README.md), [level3/](level3/README.md), [level4/](level4/README.md) | the collapses linked and judged again, level by level (`levels.py`, `sorting.py`) |
+| [wording.md](wording.md) | questions put more plainly after the judging, with what the judges read. Edit `wording.txt`, then run `reword.py` |
 | [hinge/](hinge/README.md) | tests meant to break the claims about how minds and what matters connect |
 | [judges/](judges/README.md) | what the judges accepted, pair by pair |
 | `build.py`, `ladder.py`, `walks/compare.py` | check the data and write the pages (`pip install networkx`) |

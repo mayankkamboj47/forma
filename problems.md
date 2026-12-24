@@ -104,7 +104,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Whatever I build the picture from is experience I already have.
 - **Found from 4** by *nudge*: Change the bat to me, later.
 
-## 18. How do I know there is a world outside my own experience?
+## 18. How do I know the world is real, and not all in my mind?
 
 - **Assumes:** My experience comes to me first, and the world only through it.
 - **Why it's hard:** Every check I could run is more experience.
@@ -116,7 +116,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Leaving out the point of view is what makes it objective, and may also be what it's missing.
 - **Found from 4** by *stake*: If it can't be told, no telling is complete.
 
-## 20. Some men are neither clearly bald nor clearly not. Is it only the word "bald" that is loose, or is there really no fact about it?
+## 20. Some men are neither clearly bald nor clearly not. Is that only because we never settled exactly what "bald" means, or is the world itself blurry there?
 
 - **Assumes:** Words and world can be told apart at the edges.
 - **Why it's hard:** Any sharp line looks invented, and without one small steps lead to absurdity.
@@ -212,7 +212,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** No single swap seems to matter, but all of them together seem to.
 - **Found from 11** by *nudge*: Change 'another creature' to 'me, after the stuff is swapped'.
 
-## 36. What decides which program a computer is running: the machine itself, or how we choose to describe it?
+## 36. Is it a plain fact that a computer is running one program and not another, or does it depend on how we choose to describe what the machine is doing?
 
 - **Assumes:** The pattern is in the process, not in our reading of it.
 - **Why it's hard:** With a loose enough reading, almost any process fits almost any pattern.
@@ -248,7 +248,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Trace a choice back and it comes from things I didn't choose; cut the trail and it looks like chance.
 - **Found from 13** by *turn*: Suppose there is nobody: then who decides?
 
-## 42. I'm thinking of Paris. What makes this thought about that city and not another place?
+## 42. I'm thinking of Paris. How can something going on in my head be about that city, and not about some other place?
 
 - **Assumes:** Thoughts point at things.
 - **Why it's hard:** Causes and resemblances link a thought to many things, and nothing in them picks out one.
@@ -344,7 +344,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Breaking a promise to the dead seems wrong, but there is nobody left for it to happen to.
 - **Found by other walks:** A, B
 
-## 58. Is it wrong to kill someone who feels nothing and never knows it?
+## 58. Is it wrong to kill someone if they feel no pain and never know it is happening?
 
 - **Assumes:** The wrong of killing could be something other than the hurt.
 - **Why it's hard:** It seems among the worst things we can do, yet there's no moment at which it's bad for them.

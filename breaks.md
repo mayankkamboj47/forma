@@ -18,7 +18,7 @@ I can leave the copy that feels nothing as a puzzle for another day. If x is an 
 
 If x feels a different pain from mine, x still needs help. If x feels no pain at all, it doesn't.
 
-**5. Can one kind of creature be more conscious than another, or is it all or nothing?** / **20. Some men are neither clearly bald nor clearly not. Is it only the word "bald" that is loose, or is there really no fact about it?**
+**5. Can one kind of creature be more conscious than another, or is it all or nothing?** / **20. Some men are neither clearly bald nor clearly not. Is that only because we never settled exactly what "bald" means, or is the world itself blurry there?**
 
 It makes no difference to a pile of sand whether we call it a heap. If a creature is on the edge of being conscious, it may make a difference to the creature.
 
@@ -26,7 +26,7 @@ It makes no difference to a pile of sand whether we call it a heap. If a creatur
 
 If your pain feels different from mine, I should still help you. If you feel nothing at all, there's nobody to help.
 
-**6. How do I know that anyone but me is conscious?** / **18. How do I know there is a world outside my own experience?**
+**6. How do I know that anyone but me is conscious?** / **18. How do I know the world is real, and not all in my mind?**
 
 If I wrongly doubt that the table is real, the table loses nothing. If I wrongly doubt that you feel, you can be hurt by it.
 
@@ -50,7 +50,7 @@ Your pain and mine may be bad for exactly the same reason, and still only mine m
 
 Suppose there are no owners, only pains. The pains still hurt, and I can no longer ignore one by saying that it isn't mine.
 
-**20. Some men are neither clearly bald nor clearly not. Is it only the word "bald" that is loose, or is there really no fact about it?** / **35. If my parts were replaced one by one, when would I stop being me?**
+**20. Some men are neither clearly bald nor clearly not. Is that only because we never settled exactly what "bald" means, or is the world itself blurry there?** / **35. If my parts were replaced one by one, when would I stop being me?**
 
 Take a heap of sand away grain by grain and it makes no difference to the heap when we stop calling it one. If I'm the one being replaced part by part, it makes a difference to me when I stop being there.
 
@@ -138,11 +138,11 @@ If I wonder what skydiving will be like, I can jump and find out. I can never fi
 
 If I expect the sun to rise, tomorrow will show whether I was right. If I think that you feel pain, no day will come that shows me your pain.
 
-**18. How do I know there is a world outside my own experience?** / **34. If a difference could never show in any way, is it really a difference?**
+**18. How do I know the world is real, and not all in my mind?** / **34. If a difference could never show in any way, is it really a difference?**
 
 If I'm living in a dream, I could wake up tomorrow, so that difference might still show. A difference that can never show up anywhere won't.
 
-**18. How do I know there is a world outside my own experience?** / **48. The sun has always risen. What good reason does that give me to think it will rise tomorrow?**
+**18. How do I know the world is real, and not all in my mind?** / **48. The sun has always risen. What good reason does that give me to think it will rise tomorrow?**
 
 If I expect the sun to rise tomorrow, tomorrow will show whether I was right. No day will ever come that shows me the world from outside my own experience.
 
@@ -202,7 +202,7 @@ I could be right about every feeling I stop to think about, and still have pains
 
 A thought about itself can lead to a contradiction, as in "this very thought is false". A feeling that notices itself doesn't.
 
-**36. What decides which program a computer is running: the machine itself, or how we choose to describe it?** / **42. I'm thinking of Paris. What makes this thought about that city and not another place?**
+**36. Is it a plain fact that a computer is running one program and not another, or does it depend on how we choose to describe what the machine is doing?** / **42. I'm thinking of Paris. How can something going on in my head be about that city, and not about some other place?**
 
 My thought that it's raining can be wrong all by itself. A machine is only running the wrong program if someone wanted a different one.
 

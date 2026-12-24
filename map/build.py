@@ -84,7 +84,7 @@ def layout(W, H, cut, tall):
 wide, tall = layout(1240, 780, 850, False), layout(720, 1240, 850, True)
 data = {
     "p": [[n, P[n]["q"], SHORT[n], int(n in VALUE), P[n]["hard"], wide[n], tall[n]] for n in P],
-    "l": [list(x) if x[5] else [x[0], x[1], x[2], "", "", 0] for x in links],  # the ones neither judge accepted go without notes
+    "l": [list(x) if x[5] else [x[0], x[1], "", "", "", 0] for x in links],  # of the ones neither judge accepts, only that I tried them
     "no": [[*ids(r[0]), r[1]] for r in rows("failures.txt")],
 }
 up = []

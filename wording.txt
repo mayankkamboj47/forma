@@ -10,9 +10,9 @@
 1 | 13 | Am I someone who has my experiences, or am I just the experiences themselves?
 1 | 15 | If I only really feel something when I notice it, do I also have to notice the noticing, and so on for ever?
 1 | 16 | Suppose I had never seen colour but knew all the science about it. Would I learn anything new when I first saw something red?
-1 | 18 | How do I know there is a world outside my own experience?
+1 | 18 | How do I know the world is real, and not all in my mind?
 1 | 19 | If you described the world without saying how it looks or feels to anyone, could you still cover everything that is real?
-1 | 20 | Some men are neither clearly bald nor clearly not. Is it only the word "bald" that is loose, or is there really no fact about it?
+1 | 20 | Some men are neither clearly bald nor clearly not. Is that only because we never settled exactly what "bald" means, or is the world itself blurry there?
 1 | 21 | How many minds can one brain hold?
 1 | 22 | Once, nothing in the world could feel anything. How could feeling ever have started?
 1 | 24 | How can the word "pain" mean the same for you and me if neither of us can feel the other's?
@@ -24,12 +24,12 @@
 1 | 31 | Is there any way to tell whether one creature is suffering more than another?
 1 | 32 | What makes a feeling count as pain: how it feels, or what causes it and what it makes us do?
 1 | 34 | If a difference could never show in any way, is it really a difference?
-1 | 36 | What decides which program a computer is running: the machine itself, or how we choose to describe it?
+1 | 36 | Is it a plain fact that a computer is running one program and not another, or does it depend on how we choose to describe what the machine is doing?
 1 | 37 | How can facts about how things are tell us how they should be?
 1 | 38 | If two pains are equally bad, does it matter whose they are?
 1 | 40 | If you take away a thing's colour, shape, weight and every other feature, is there anything left?
 1 | 41 | Do I choose freely, or is what I do already settled by what came before?
-1 | 42 | I'm thinking of Paris. What makes this thought about that city and not another place?
+1 | 42 | I'm thinking of Paris. How can something going on in my head be about that city, and not about some other place?
 1 | 44 | If I say I'm not in pain and a brain scan says I am, which should we believe?
 1 | 45 | If every reason needs another reason behind it, where does it end?
 1 | 47 | When I find out what pain feels like, do I learn a fact, or do I only become able to recognise and imagine pain?
@@ -39,7 +39,7 @@
 1 | 53 | When do parts, put together, make something more than just those parts?
 1 | 54 | Is consciousness one thing, or several different things with the same name?
 1 | 55 | Can a group of people have a mind of its own, as well as each member's mind?
-1 | 58 | Is it wrong to kill someone who feels nothing and never knows it?
+1 | 58 | Is it wrong to kill someone if they feel no pain and never know it is happening?
 1 | 60 | If one creature can feel pain and pleasure more strongly than another, does that creature matter more?
 1 | 63 | Is being in pain always bad in itself, even when it does you good later?
 1 | 1 4 | Does x feel anything, and if so, what is it like?
@@ -51,18 +51,18 @@
 1 | 4 16 | Are there things about pain, or about seeing, that you can only learn by going through them yourself?
 1 | 4 17 | Can I imagine what something feels like if I've never felt anything like it?
 1 | 4 19 | If a description leaves out how things look and feel to anyone, what does it lose?
-1 | 5 22 | Does consciousness begin all at once or bit by bit, in a growing baby or in the history of life?
+1 | 5 22 | Does consciousness begin all at once or bit by bit? I mean both as a baby grows and as life developed on Earth.
 1 | 6 7 | Could everyone else look and act just as they do without feeling anything?
 1 | 6 10 | How much can I find out about what someone else feels by watching, testing and asking them?
 1 | 6 18 | All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it?
 1 | 6 50 | You act as if you have feelings. How do I know you really have any? | "You are built as I am, so you very likely feel things too" is enough for believing that you are conscious. It doesn't show that something could never act like you and feel nothing.
-1 | 7 11 | Could the same kind of body feel something different, or a different kind of body feel the same?
+1 | 7 11 | Could two creatures whose bodies work the same way have different feelings, or two whose bodies work differently have the same feeling?
 1 | 7 16 | If you knew everything that happens in someone's body and brain, could you still be missing how things feel to them?
 1 | 7 22 | If you built an exact copy of my body, atom by atom, would it have to be conscious?
 1 | 7 28 | If someone's body worked in exactly the same way but they felt nothing, would they do anything differently?
 1 | 7 32 | Could a creature have something with all the causes and effects of pain, and yet not be hurting?
 1 | 7 50 | Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all?
-1 | 7 53 | Once all the parts and the way they fit together are settled, is everything about the whole settled? | "Yes" seems right for a clock, because its parts let us work out everything it does. Nobody can work out from my parts that I'm conscious.
+1 | 7 53 | If you knew all the parts of a thing and how they fit together, would you know everything about it? | "Yes" seems right for a clock, because its parts let us work out everything it does. Nobody can work out from my parts that I'm conscious.
 1 | 7 62 | Suppose there were an exact copy of me that acted like me but felt nothing. How do I know I'm not that copy?
 1 | 8 12 | When we decide how to treat a creature, why should it matter whether it can feel?
 1 | 8 29 | Can anything matter if there is nobody for it to matter to?
@@ -73,17 +73,17 @@
 1 | 9 14 | Can what I feel be different from what I think I feel?
 1 | 9 15 | If I don't notice a feeling, am I still really feeling it?
 1 | 9 32 | What could a pain lose and still be a pain? Could it stop being unpleasant, for example?
-1 | 9 33 | Can there be pain that nobody feels, or a look of red that nobody sees?
+1 | 9 33 | Can there be pain with nobody feeling it, or the sight of red with nobody seeing it?
 1 | 10 11 | What has to be true for you and me to be having the same kind of feeling?
 1 | 10 24 | Suppose red looks different to you and to me but neither of us can ever tell. Would that make any difference to how we talk about red?
 1 | 10 31 | Can we compare what one creature feels with what another feels?
 1 | 10 32 | Could two feelings have the same causes and effects but feel different?
-1 | 11 32 | Does what you feel depend on what your body does, on what your body is made of, or on neither?
+1 | 11 32 | Do your feelings depend on how your body works inside, on what it is made of, or on neither?
 1 | 12 30 | Can something be bad for you even if it never makes you feel bad in any way?
 1 | 12 39 | Is pain bad because of the feeling, or because we mind it?
 1 | 12 63 | Is the way pain feels the only thing that makes it bad?
 1 | 13 27 | If I read a complete list of facts about everyone, would I still have to find out which one is me?
-1 | 13 40 | Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
+1 | 13 40 | Is a stone just hardness, greyness and so on, or is there also a thing that is hard and grey? And am I just my thoughts and feelings, or someone who has them?
 1 | 14 62 | How wrong can I be about what I'm seeing and feeling right now?
 1 | 14 64 | Can I be wrong about my own mind?
 1 | 15 46 | Can a thought be about itself? Can I notice that I'm noticing, in one and the same act?
@@ -92,31 +92,31 @@
 1 | 16 47 | When I first see red, what do I gain: a new fact, a new ability, or only the experience?
 1 | 17 47 | Can you know what a pain or a colour is like if you've never felt or seen it?
 1 | 17 49 | How can I tell how good or bad something would be to go through if I've never been through it?
-1 | 18 23 | How can I check that something can be trusted, such as my memory, when every check already trusts it?
+1 | 18 23 | How can I check that something like my memory is reliable, when any way of checking has to rely on it?
 1 | 18 33 | When nobody sees, hears or touches a thing, is it still there, and is it still the way it looked?
-1 | 18 48 | How can I check that something can be trusted, such as my memory, when every check already trusts it?
+1 | 18 48 | How can I check that something like my memory is reliable, when any way of checking has to rely on it?
 1 | 19 33 | Which things about the world, such as shape or colour, would still be so if nobody could see or feel anything?
 1 | 19 47 | Is there anything you can know but could never put into words?
 1 | 21 55 | How do you tell whether you are dealing with one mind or several?
-1 | 23 48 | How can I check that something can be trusted, such as my memory, when every check already trusts it?
+1 | 23 48 | How can I check that something like my memory is reliable, when any way of checking has to rely on it?
 1 | 27 35 | I've changed a lot since I was five. What makes that child and me one and the same person?
 1 | 27 40 | Could there be two things with no difference between them at all?
 1 | 28 32 | Is a feeling nothing more than the changes it makes to how we act and think?
 1 | 28 50 | If people felt nothing at all, would they act any differently?
-1 | 29 38 | When something matters, does it just matter, or does it only ever matter to this or that person?
+1 | 29 38 | Can something simply matter, or does it always have to matter to someone?
 1 | 30 57 | Can something be bad for me if it happens after I'm dead?
-1 | 30 58 | Can something be bad for me if I'm dead before I could feel it?
+1 | 30 58 | If something kills me before I can feel it, is it bad for me?
 1 | 31 60 | Can one creature's pain matter more than another's?
 1 | 32 39 | What could a pain lose and still be a pain? Could it stop being unpleasant, for example?
 1 | 32 50 | If something in me has the same causes and effects as pain, does that mean I'm in pain?
 1 | 34 50 | If two things do exactly the same, can one of them feel and the other not? | "No, a difference that never shows is no difference" would mean that nothing could act just like us and feel nothing. But the two could be built quite differently, and that would show if we looked.
-1 | 36 42 | What makes a thought or a line of computer code about one thing and not another, if it isn't just that someone reads it that way?
+1 | 36 42 | A thought, or a line of computer code, can be about Paris. What ties it to Paris, if it's more than someone reading it that way?
 1 | 39 63 | If you feel a pain but it doesn't bother you, is there still anything bad about it?
 1 | 40 53 | Is a table anything more than everything it's made of?
 1 | 43 45 | If I keep asking "why?" about anything I believe, must I reach a point where there is no further reason?
 1 | 44 62 | Could a brain scan or other test ever show that I'm wrong about what is in my own mind?
 1 | 50 62 | Could it be that I only act as if I have feelings, and really feel nothing? | "No, I can tell that I feel things" settles my own case. Anything that only acted would say that too, so it doesn't show that nobody is like that.
-1 | 55 56 | Can a group be somebody in its own right, as well as its members? | "Yes, because it decides and acts as one" may be enough to blame a group. It doesn't show that the group has a mind that feels anything.
+1 | 55 56 | Can a whole group count as a person itself, on top of the people in it? | "Yes, because it decides and acts as one" may be enough to blame a group. It doesn't show that the group has a mind that feels anything.
 1 | 57 58 | Can you harm someone if the bad effects only come after they have died?
 2 | 1 | Does x feel or experience anything at all?
 2 | 2 | What good reason do I have to think that anyone but me is conscious?
@@ -137,22 +137,22 @@
 2 | 19 | Can I feel something without noticing it?
 2 | 21 | Could I not be conscious, and not know it?
 2 | 22 | Does every feeling have to belong to someone?
-2 | 23 | Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
+2 | 23 | Is a stone just hardness, greyness and so on, or is there also a thing that is hard and grey? And am I just my thoughts and feelings, or someone who has them?
 2 | 24 | If I read a complete list of facts about everyone, would I still have to find out which one is me?
 2 | 25 | Could there be two things with no difference between them at all?
 2 | 26 | Is a table anything more than everything it's made of?
 2 | 27 | I've changed a lot since I was five. What makes that child and me one and the same person?
 2 | 28 | How do you tell whether you are dealing with one mind or several?
-2 | 29 | Can a group be somebody in its own right, as well as its members?
-2 | 30 | Can there be pain that nobody feels, or a look of red that nobody sees?
+2 | 29 | Can a whole group count as a person itself, on top of the people in it?
+2 | 30 | Can there be pain with nobody feeling it, or the sight of red with nobody seeing it?
 2 | 31 | When nobody sees, hears or touches a thing, is it still there, and is it still the way it looked?
 2 | 32 | All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it?
 2 | 33 | How can I tell how good or bad something would be to go through if I've never been through it?
-2 | 34 | Does consciousness begin all at once or bit by bit, in a growing baby or in the history of life?
+2 | 34 | Does consciousness begin all at once or bit by bit? I mean both as a baby grows and as life developed on Earth.
 2 | 35 | Can a thought be about itself? Can I notice that I'm noticing, in one and the same act?
-2 | 36 | What makes a thought or a line of computer code about one thing and not another, if it isn't just that someone reads it that way?
+2 | 36 | A thought, or a line of computer code, can be about Paris. What ties it to Paris, if it's more than someone reading it that way?
 2 | 37 | If I keep asking "why?" about anything I believe, must I reach a point where there is no further reason?
-2 | 38 | Can something be good or bad for you apart from how it makes you feel?
+2 | 38 | Can something make your life better or worse without ever changing how you feel?
 2 | 39 | Can something be bad for someone who never knows about it, or who has died?
 2 | 40 | Can something matter if there is nobody it matters to?
 2 | 41 | Is pain bad because it hurts, or because we mind it?
@@ -191,11 +191,11 @@
 2 | 11 14 | Is a feeling something extra, or just part of what goes on in the body?
 2 | 11 21 | Could I say and do everything I do without being conscious?
 2 | 12 13 | Pain makes us pull away and take care. Could our bodies do all that without the pain hurting?
-2 | 12 14 | Is there more to fear than what sets it off and what it makes us do?
+2 | 12 14 | Is the feeling of fear anything more than what sets it off and what it makes us do?
 2 | 12 15 | Is fear fear because of what it makes us do, or because of how it feels?
 2 | 12 16 | What does a feeling have to be like for us to call it pain?
 2 | 13 14 | Is a feeling something more than what it makes us do?
-2 | 14 15 | Is there more to fear than what sets it off and what it makes us do?
+2 | 14 15 | Is the feeling of fear anything more than what sets it off and what it makes us do?
 2 | 14 16 | Is a pain anything more than the changes it makes to how we act and think?
 2 | 15 16 | What makes one feeling a pain and another an itch?
 2 | 16 41 | Some people say they feel pain but it doesn't bother them. What does ordinary pain have that theirs doesn't?
@@ -206,7 +206,7 @@
 2 | 17 30 | Can a feeling be any different from how it seems to me?
 2 | 18 19 | When I notice a feeling, was it already there, or does the noticing make it?
 2 | 18 21 | When I try to work out what I'm feeling, can I trust the answer I come up with?
-2 | 19 30 | Can there be a feeling that nobody notices, or a colour that nobody sees?
+2 | 19 30 | Can a feeling be there when nobody notices it, or a colour be there when nobody is looking?
 2 | 22 23 | When I feel something, am I something apart from the feeling, or is there just the feeling?
 2 | 22 30 | Could there be a feeling that wasn't anyone's?
 2 | 23 24 | I have a body, thoughts and feelings. Am I something apart from all of them?
@@ -216,16 +216,16 @@
 2 | 23 28 | What makes all my experiences mine: that one person has them all, or just the way they link up with each other, through memory for example?
 2 | 24 25 | If two things could match in every way, would a full description tell you which one it was about?
 2 | 24 26 | If you list all the parts of a thing and how they fit together, have you left anything out?
-2 | 24 27 | Of all the people in the world, one is me. What makes that one me?
+2 | 24 27 | Of all the people in the world, why am I this one and not one of the others?
 2 | 25 26 | Is a thing, such as a clock, anything more than what goes into it?
 2 | 25 27 | If two things are exactly alike, what makes them two different things?
-2 | 26 27 | Is a ship just its parts, or a pattern that the parts keep up?
+2 | 26 27 | Is a ship just its planks and nails, or is it the way they're put together, which can stay the same when the planks are changed?
 2 | 26 29 | Is a group a thing in its own right, or just the people in it?
 2 | 27 28 | What makes all the parts of my body, and all the days of my life, belong to one person?
-2 | 28 29 | What makes many cells and many thoughts belong to one person, and not to a crowd?
+2 | 28 29 | I'm made of many cells and I have many thoughts. What makes all that one person, and not a crowd of separate things?
 2 | 30 31 | If nobody could see, hear or feel, what would objects still be like?
 2 | 31 32 | Can I know what the world is like where nobody is seeing or feeling it?
-2 | 35 37 | Can a belief give its own reason, or a thought be about itself?
+2 | 35 37 | Can a belief be its own proof, with nothing else to back it up? And can a thought be about itself?
 2 | 38 39 | Can something be bad for me if it never changes how my life feels?
 2 | 38 40 | For something to be good or bad, does it have to be good or bad for someone?
 2 | 38 41 | What is it about the way pain feels that makes it bad?
@@ -251,7 +251,7 @@
 3 | 18 | Is a group a thing in its own right, or just the people in it?
 3 | 19 | If two things are exactly alike, what makes them two different things?
 3 | 20 | What makes all the parts of my body, and all the days of my life, belong to one person?
-3 | 21 | Can a belief give its own reason, or a thought be about itself?
+3 | 21 | Can a belief be its own proof, with nothing else to back it up? And can a thought be about itself?
 3 | 22 | Can something be good or bad if it isn't good or bad for anyone?
 3 | 23 | Is anything good apart from feeling good, or bad apart from feeling bad?
 3 | 24 | Are things bad only because someone minds them?
@@ -282,7 +282,7 @@
 3 | 11 12 | Can I be wrong about what I feel, and if so, could anyone else know better?
 3 | 11 13 | When I try to work out what I'm feeling, can I trust the answer I come up with?
 3 | 11 14 | Is a feeling only how it feels, or can it have a side I don't feel?
-3 | 11 15 | Are things some way in themselves, whatever they seem like to anyone?
+3 | 11 15 | Is there a way things really are, however they seem to anyone?
 3 | 13 14 | Do I already have a feeling before I notice it?
 3 | 13 15 | Was the moon, or the ache in my foot, already there before I noticed it?
 3 | 13 24 | When something seems bad to me, was it already bad, or is it bad only because it seems so to me?
@@ -290,9 +290,9 @@
 3 | 14 16 | Must every feeling be somebody's feeling?
 3 | 14 22 | Can there be a pain that isn't anyone's, or a harm that harms nobody?
 3 | 15 22 | If there were nobody in the world, what would still be true about it?
-3 | 16 17 | A ball is round and red. Is the ball anything apart from being round, red and so on?
-3 | 16 18 | When many people make a club, or many experiences make a life, is there also one thing apart from the many?
-3 | 16 19 | Lots of things are true about me. Am I something apart from all those things?
+3 | 16 17 | A ball is round, red and so on. Is the ball just all those features together, or is there also a thing that has them?
+3 | 16 18 | When many people make a club, or many experiences make a life, is the club or the life something extra, or is it just the people or the experiences together?
+3 | 16 19 | I'm tall, I'm kind, I was born in May, and so on. Am I just all of that added together, or is there also a me that it's all true of?
 3 | 16 20 | What makes all my experiences mine: that one person has them all, or just the way they link up with each other, through memory for example?
 3 | 17 18 | Is a clock or a club anything more than its parts?
 3 | 17 20 | When many parts make one thing, what is there besides the parts?
@@ -302,3 +302,105 @@
 3 | 23 24 | What makes things bad for us: how they feel, or that we mind them?
 3 | 23 25 | Is the way pain feels the only thing that makes it bad?
 3 | 24 25 | Is it the feeling of a pain that is bad, or only how much we mind it?
+1 | 1 5 | How conscious is x, if it is conscious at all?
+1 | 1 7 | Does everything we can see about a creature settle whether it is conscious?
+1 | 1 22 | When matter is put together, when is the result conscious, and why then?
+1 | 1 44 | What counts as evidence that something is conscious or feels something?
+1 | 2 32 | What must be true of what is going on in a creature for it to count as pain?
+1 | 3 14 | If I have a feeling, do I always know that I have it?
+1 | 3 15 | When I notice a pain, what does the noticing add to it?
+1 | 4 7 | If you knew every fact about a creature's body, would that settle what it feels?
+1 | 4 47 | If I know all about an experience but have never had it, what is missing?
+1 | 5 20 | When something is a borderline case, is there a fact about which side it is on?
+1 | 6 24 | I only know my own feelings. What connects them to yours?
+1 | 6 44 | Can anything confirm that someone has a feeling, besides their own word?
+1 | 6 48 | What lets me go from the cases I have met to the ones I haven't?
+1 | 7 19 | Could a complete description of the physical world still leave something out?
+1 | 7 26 | If a story doesn't contradict itself, does that show that it could be true?
+1 | 7 27 | If two things are exactly alike, can anything about them still differ?
+1 | 7 34 | Can two things be different if nothing could ever show it?
+1 | 9 39 | What could a pain lose and still be a pain?
+1 | 10 34 | If a difference could never show, is it a real difference?
+1 | 11 22 | What must a body be like for there to be feeling in it?
+1 | 12 29 | Is a thing bad in itself, or only because of what it is to someone?
+1 | 12 37 | How can a fact about how things are give me a reason to change them?
+1 | 12 38 | Pain gives us a reason to stop it. Is that a reason for everyone, or only for the one in pain?
+1 | 13 15 | Does an experience need someone to notice it, and does that noticing need noticing too?
+1 | 13 21 | What makes a lot of experiences belong to one and the same person?
+1 | 13 35 | Am I anything more than my parts and my experiences?
+1 | 13 38 | What makes a pain mine, and does being mine make it count for more?
+1 | 14 43 | Is there anything where, if it seems so to me, it must be so?
+1 | 15 22 | How can something come to be conscious because of things that aren't?
+1 | 15 45 | If each link in a chain needs the one before it, where does the chain start?
+1 | 18 34 | Could the world be quite different without my ever being able to tell?
+1 | 18 43 | If I give up every belief that could be mistaken, what is left?
+1 | 18 45 | If all my beliefs rest on one of them, what does that one rest on?
+1 | 23 45 | If all my beliefs rest on one of them, what does that one rest on?
+1 | 19 29 | If you leave out everyone's point of view, what is left of the world?
+1 | 20 35 | If no small step makes a difference, how can many small steps make one?
+1 | 21 35 | What makes someone one person, at one moment or over many years?
+1 | 24 32 | Is pain the part that only I feel, or the part that everyone can see?
+1 | 24 34 | Does something count if it can never show in what anyone says or does?
+1 | 24 42 | What settles which thing a word or a thought is about?
+1 | 25 49 | How should I choose when I can't find out in time what I'd need to know?
+1 | 27 34 | Is there a fact about which one is me, if nothing could show it?
+1 | 27 38 | Should I care more about myself than about someone exactly like me?
+1 | 28 41 | Do my feelings and choices make anything happen, or do they only go along with it?
+1 | 29 30 | Can something be bad, or worth something, without anyone ever noticing?
+1 | 29 33 | Is it in the thing itself, or only in how we respond to the thing?
+1 | 29 37 | Are there things in the world that ought to be so, whatever anyone wants?
+1 | 31 38 | How should the pains of different people be counted against each other?
+1 | 35 40 | Is there anything to a thing besides its parts and its features?
+1 | 37 48 | How can I get from what I know to a conclusion that goes beyond it?
+1 | 42 46 | What does it take for a thought to be about something, even if that something is the thought itself?
+1 | 45 48 | If I back up my beliefs in a certain way, what backs up that way of doing it?
+1 | 6 11 | Which creatures are enough like me for me to think that they feel things too?
+1 | 6 34 | Is there really a difference if I could never find it out?
+1 | 9 44 | If the body shows pain and the person says there is none, is there a pain?
+1 | 13 30 | Does there have to be someone there for things to go badly for them?
+1 | 14 18 | Can the way things seem to me mislead me, about myself as well as about the world?
+1 | 14 23 | How well do I know what I felt, once it's over?
+1 | 14 24 | Could I be using a word such as "pain" wrongly for my own feeling?
+1 | 16 22 | If I knew exactly how a brain is put together, would I know what it feels?
+1 | 16 33 | When I first see red, do I learn something about the tomato or about myself?
+1 | 19 22 | Could a description that leaves out how things feel explain how feeling began?
+1 | 19 40 | When everything that can be said about a thing has been said, is anything left?
+1 | 28 34 | If something makes no difference to anything, is it there at all?
+1 | 32 33 | Is something a pain, or red, because of what causes it or because of how it feels or looks?
+1 | 32 34 | Is there more to a feeling than the difference it makes?
+1 | 34 40 | Could a thing have something about it that none of its features shows?
+1 | 12 31 | What is it about a pain that makes it count, and how much does it count?
+1 | 1 50 | If x acts as if it feels things, does that show that it is conscious?
+1 | 1 55 | What does something need in order to have a mind, whatever it is made of?
+1 | 2 50 | If x acts as if it hurts, does that show that it is in pain?
+1 | 3 61 | When something happens to x, does x know that it is happening to x?
+1 | 3 64 | Can something be going on in my mind without my knowing about it?
+1 | 5 54 | Can everything conscious be put on one scale, from less to more?
+1 | 8 60 | Does a creature matter more, the more it can feel?
+1 | 9 59 | Was a feeling already there, just as it is, before anyone noticed it?
+1 | 9 62 | Can I have an experience without seeming to have one, or seem to have one without having it?
+1 | 9 64 | Do I have to feel or know about something for it to be in my mind?
+1 | 11 50 | If something works just as I do inside, does it feel what I feel?
+1 | 12 51 | Is suffering bad only because it hurts, or also because of what we think about it?
+1 | 13 53 | Am I more than all my experiences put together?
+1 | 13 55 | What would make a lot of thoughts belong to one mind?
+1 | 13 61 | When something is aware of itself, what is it aware of?
+1 | 15 59 | When I notice a feeling, do I find it as it is, or does noticing change what it is?
+1 | 15 64 | Do I notice everything that goes on in my mind, even my own noticing?
+1 | 22 50 | Besides doing the right things, what does something need in order to feel?
+1 | 22 55 | Can putting things together make a mind where there was none before?
+1 | 28 52 | If our bodies did everything pain makes us do, but without the hurting, would anything be lost?
+1 | 30 51 | Is something less bad for me if I don't know about it?
+1 | 33 59 | When I look and find something, was it there, just as I find it, before I looked?
+1 | 33 64 | Does somebody have to notice a thing for it to be there at all?
+1 | 35 53 | Is a thing anything more than the parts it has right now?
+1 | 38 60 | Can it make a pain count for more or less who it is that has it?
+1 | 39 59 | If I stop minding a feeling, is it still the same feeling?
+1 | 41 56 | When is something I do really my own doing?
+1 | 44 64 | Could a brain scan show something in my mind that I don't know about?
+1 | 46 61 | Can the one who is thinking also be what the thought is about?
+1 | 51 59 | When I become aware of a feeling, what does that do to it?
+1 | 51 60 | If a creature understands more of what happens to it, does what happens to it matter more?
+1 | 53 55 | Can many minds together make something that has what none of them has alone?
+1 | 59 64 | Was what I find in my mind already there before I noticed it?
+1 | 62 64 | How much of my own mind can I be unaware of?

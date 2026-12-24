@@ -165,11 +165,11 @@ function chain(a,b){const from=new Map([[a,null]]),q=[a];while(q.length){const n
 function tell(){
   const o=$('out');
   if(!A){o.innerHTML='';return}
-  if(!B){const ls=of(A);o.innerHTML=`<p class="one">${esc(P.get(A).q)}</p><p>${esc(P.get(A).hard)}</p><ul>${ls.map(l=>`<li><button type="button" data-n="${other(l,A)}"><b>${esc(P.get(other(l,A)).q)}</b><span>${esc(l[2])}<br><small>${says(l)}</small></span></button></li>`).join('')}</ul>`;return}
+  if(!B){const ls=of(A).filter(l=>l[5]);o.innerHTML=`<p class="one">${esc(P.get(A).q)}</p><p>${esc(P.get(A).hard)}</p><ul>${ls.map(l=>`<li><button type="button" data-n="${other(l,A)}"><b>${esc(P.get(other(l,A)).q)}</b><span>${esc(l[2])}<br><small>${says(l)}</small></span></button></li>`).join('')}</ul>`;return}
   const l=link(A,B);
-  if(l){o.innerHTML=`<small>${says(l)}. The single problem:</small><p class="one">${esc(l[2])}</p><div class="two">${l[3]?`<div><h3>Where they part</h3><p>${esc(l[3])}</p></div>`:'<p>I linked these two, and neither judge agreed.</p>'}${l[4]?`<div><h3>What the collapse costs</h3><p>${esc(l[4])}</p></div>`:''}</div>`;return}
+  if(l&&l[5]){o.innerHTML=`<small>${says(l)}. The single problem:</small><p class="one">${esc(l[2])}</p><div class="two"><div><h3>Where they part</h3><p>${esc(l[3])}</p></div>${l[4]?`<div><h3>What the collapse costs</h3><p>${esc(l[4])}</p></div>`:''}</div>`;return}
   const no=D.no.find(f=>f[0]===Math.min(A,B)&&f[1]===Math.max(A,B)),c=chain(A,B);
-  o.innerHTML=`<p class="one">These two don't collapse</p>${no?`<p>${esc(no[2])}</p>`:''}<p>${c.length?'The shortest way from one to the other, using links at least one judge accepted:':''}</p><ul>${c.map(([m,n,l])=>`<li><button type="button" data-m="${m}" data-n="${n}"><b>${esc(P.get(m).q)}<br>${esc(P.get(n).q)}</b><span>${esc(l[2])}</span></button></li>`).join('')}</ul>`;
+  o.innerHTML=`<p class="one">These two don't collapse</p>${no?`<p>${esc(no[2])}</p>`:l?'<p>I thought they did, and neither judge agreed.</p>':''}<p>${c.length?'The shortest way from one to the other, using links at least one judge accepted:':''}</p><ul>${c.map(([m,n,l])=>`<li><button type="button" data-m="${m}" data-n="${n}"><b>${esc(P.get(m).q)}<br>${esc(P.get(n).q)}</b><span>${esc(l[2])}</span></button></li>`).join('')}</ul>`;
 }
 function show(){$('a').value=A||'';$('b').value=B||'';draw();tell()}
 const opts=t=>`<option value="">${t}</option>`+[...P].map(([n,p])=>`<option value="${n}">${esc(p.q)}</option>`).join('');

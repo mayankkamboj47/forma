@@ -23,7 +23,7 @@ Is a thing, such as a clock, anything more than what goes into it? | Yes seems t
 Is a group a thing in its own right, or just the people in it? | It does things none of them does, and there's nothing there but them. | 26-29
 If two things are exactly alike, what makes them two different things? | A list of features never says which one has them. | 24-25 24-27 25-27
 What makes all the parts of my body, and all the days of my life, belong to one person? | Every tie we can name could also hold between two. | 27-28 28-29
-Can a belief give its own reason, or a thought be about itself? | Holding up seems to take two, the one that holds and the one that is held. | 35-37
+Can a belief be its own proof, with nothing else to back it up? And can a thought be about itself? | Holding up seems to take two, the one that holds and the one that is held. | 35-37
 Can something be good or bad if it isn't good or bad for anyone? | We can only ask as someones, so we always bring one along. | 38-40 39-40
 Is anything good apart from feeling good, or bad apart from feeling bad? | Nearly every clear case is felt, and a few that aren't won't go away. | 38-39 38-42
 Are things bad only because someone minds them? | Whatever is bad we mind, so it's hard to see which comes first. | 38-41 40-41

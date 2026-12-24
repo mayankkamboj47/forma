@@ -12,7 +12,7 @@ Computed from the links in `pairs.txt`, with no topic labels. These are the grou
 - 39. Could someone feel pain and not mind it?
 - 52. Would a world without pain be better?
 - 57. Can you wrong someone who is dead?
-- 58. Is it wrong to kill someone who feels nothing and never knows it?
+- 58. Is it wrong to kill someone if they feel no pain and never know it is happening?
 - 63. Is being in pain always bad in itself, even when it does you good later?
 
 ## Cluster 2
@@ -64,7 +64,7 @@ Computed from the links in `pairs.txt`, with no topic labels. These are the grou
 
 ## Cluster 8
 
-- 18. How do I know there is a world outside my own experience?
+- 18. How do I know the world is real, and not all in my mind?
 - 23. How do I know my memories are of things that happened?
 - 48. The sun has always risen. What good reason does that give me to think it will rise tomorrow?
 
@@ -86,8 +86,8 @@ Computed from the links in `pairs.txt`, with no topic labels. These are the grou
 
 ## Cluster 12
 
-- 36. What decides which program a computer is running: the machine itself, or how we choose to describe it?
-- 42. I'm thinking of Paris. What makes this thought about that city and not another place?
+- 36. Is it a plain fact that a computer is running one program and not another, or does it depend on how we choose to describe what the machine is doing?
+- 42. I'm thinking of Paris. How can something going on in my head be about that city, and not about some other place?
 
 ## Cluster 13
 
@@ -97,7 +97,7 @@ Computed from the links in `pairs.txt`, with no topic labels. These are the grou
 ## In no stable cluster
 
 - 1. Is x conscious?
-- 20. Some men are neither clearly bald nor clearly not. Is it only the word "bald" that is loose, or is there really no fact about it?
+- 20. Some men are neither clearly bald nor clearly not. Is that only because we never settled exactly what "bald" means, or is the world itself blurry there?
 - 25. How should I treat something when I can't tell whether it feels anything?
 - 26. If I can imagine something without contradicting myself, does that show that it could be real?
 - 34. If a difference could never show in any way, is it really a difference?
@@ -110,9 +110,9 @@ Computed from the links in `pairs.txt`, with no topic labels. These are the grou
 
 # Collapses that came up more than once
 
-**How can I check that something can be trusted, such as my memory, when every check already trusts it?** (3 pairs)
+**How can I check that something like my memory is reliable, when any way of checking has to rely on it?** (3 pairs)
 
-- 18. How do I know there is a world outside my own experience?
+- 18. How do I know the world is real, and not all in my mind?
 - 23. How do I know my memories are of things that happened?
 - 48. The sun has always risen. What good reason does that give me to think it will rise tomorrow?
 
@@ -122,8 +122,8 @@ Computed from the links in `pairs.txt`, with no topic labels. These are the grou
 - 32. What makes a feeling count as pain: how it feels, or what causes it and what it makes us do?
 - 39. Could someone feel pain and not mind it?
 
-**What supports the belief that all my other support rests on?** (2 pairs)
+**If all my beliefs rest on one of them, what does that one rest on?** (2 pairs)
 
-- 18. How do I know there is a world outside my own experience?
+- 18. How do I know the world is real, and not all in my mind?
 - 23. How do I know my memories are of things that happened?
 - 45. If every reason needs another reason behind it, where does it end?
