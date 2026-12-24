@@ -51,3 +51,23 @@ The user's idea: while going down the rabbit hole, mark the topics that looked t
 Written before they start: if the idea works, the two readers should often name the same topic, or at least the same spot, for the same problem. If they hardly ever do, then what falls away belongs to the reader and not to the problem.
 
 Both readers found something for all 49. Reading them, I think I see one kind of spot more than any other: the two part when somebody goes to check, and the everyday one gets settled while ours doesn't. Two outsiders now sort all 98 spots without knowing which question was ours. Written before they start: I'm wrong if fewer than half of the 98 have ours still open and the other one settled.
+
+**What the outsiders found.** One reader compared the two walkers, with mismatched pairs mixed in to show what chance looks like:
+
+| | Same problem | Mismatched |
+|---|---|---|
+| Same look-alike | 34 of 49 | 0 of 49 |
+| Same spot | 17 of 49 | 1 of 49 |
+
+(Two of the answers were given away by examples in my instructions.) So what comes along belongs mostly to the problem. Where it falls away belongs partly to the problem and partly to the reader.
+
+Two others sorted all 98 spots without knowing which question was ours:
+
+| | Look-alike settled, ours open | Ours settled, look-alike open | Both settled | Neither |
+|---|---|---|---|---|
+| First sorter | 62 | 5 | 18 | 13 |
+| Second sorter | 67 | 5 | 13 | 13 |
+
+They gave the same answer for 89 of the 98. **My guess held:** more than half have ours still open. Each made up their own kinds of spot, and the biggest were the same: somebody looks or tries (23 and 24), something is taken away (13 and 20), and everything has been found out (11 and 10).
+
+**A dull explanation to rule out.** Perhaps whichever question you start from looks like the open one. So another walker now starts from the everyday look-alikes. Written before they start: if the question they start from stays open in more than half of the cases, my finding comes from the method and I take it back. If theirs is the settled one more often than the open one, it belongs to the problems.
