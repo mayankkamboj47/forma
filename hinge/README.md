@@ -31,3 +31,5 @@ In every one of the 156 guesses at least one of the two was right. So the merged
 This test has a soft spot. A merged problem can be easy to trace because it quietly names both halves ("a hurt or a harm that is nobody's"). That makes it traceable without making it one problem.
 
 One guesser assumed that no pair was used twice, which makes the higher levels easier. The other didn't, and got both right 22, 21 and 21 times out of 26. So the levels come out about the same either way.
+
+**One judge's own warnings** (the backwards one on my map, written down before the other judge was in): 79 of 828 passed. The bar was loosest in the middle of the list. Passes came in families, because the same question keeps coming back in new pairs. One control pair, on memory and the future, wasn't blind: the judge could see the user's message about it.
