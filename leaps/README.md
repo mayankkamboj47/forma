@@ -9,3 +9,9 @@ The user's rule: roam freely from the core, without keeping to "minds" or "what 
 - **Stop:** after a round in which both judges accept no new leap.
 
 Round 0 is the 98 that two walkers marked when going back over the first 49 problems (`../round2/A_fell.jsonl` and `B_fell.jsonl`).
+
+## Round 1
+
+Two walkers roamed the whole core separately and made 111 leaps (`L1a.jsonl`) and 83 (`L1b.jsonl`). The user asked me to finish this run and then stop, so this is the last round for now, whatever it brings.
+
+Written before the judges start: if either judge calls more than 2 of my 12 dull leaps interesting, that judge's bar is too low to mean anything. I expect them to find more of round 1 interesting than of round 0, because those walkers were free to go anywhere and were asked for spots that show something.
