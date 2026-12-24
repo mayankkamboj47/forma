@@ -70,7 +70,7 @@ I also said that minds and what matters "barely touch", because 4 of 78 links cr
 
 Neither accepted any of the 150 crossings that the last two judges had both refused. (`even.py`)
 
-**All six judges together** (the last two saw 200 of the 768 crossings, including every one that had a chance). At the top:
+**All six judges together** (the last two saw 200 of the 768 crossings, including all 50 that either judge before them had accepted). At the top:
 
 - **Six of six:** the same five as before (10–31, 12–39, 17–49, 39–63, 55–56). Only the ones through 39 reach the main group.
 - **Five of six:** 13–38, 29–33, 37–48, 51–59 and 53–56. The first two lead into the main group, by *whose is it?* and *is it there without anyone?*

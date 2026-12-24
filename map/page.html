@@ -23,7 +23,7 @@ header.band{padding-bottom:20px}
 #map g.b rect,#map g.on rect{fill:var(--ink)}#map g.b text,#map g.on text{fill:var(--bg)}
 #map.pick g.p{opacity:.3}#map.pick g.near,#map.pick g.on{opacity:1}
 #map line{stroke:var(--ink);stroke-width:1.4;opacity:.38}
-#map line.x{stroke-width:4;opacity:1}#map line.f{stroke-width:1;opacity:.22;stroke-dasharray:3 4}
+#map line.x{stroke-width:4;opacity:1}#map line.d{stroke-width:3.4;opacity:1;stroke-dasharray:9 7}#map line.f{stroke-width:1;opacity:.22;stroke-dasharray:3 4}
 #map.pick line{opacity:.07}#map.pick line.near{opacity:.95;stroke-width:2.6}
 .pick2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
 label{font-weight:600;font-size:15px;display:block}
@@ -36,7 +36,8 @@ button{font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 1
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px 40px}
 #out ul{list-style:none;margin:0;padding:0}#out li{border-top:1px solid var(--line)}
 #out li button{border:0;border-radius:0;padding:14px 0;width:100%;text-align:start;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 28px;font-weight:400}
-#out li b{font-weight:600}#out li button:hover{text-decoration:underline;text-underline-offset:3px}
+#out li b{font-weight:600}#upout ul{list-style:none;margin:0;padding:0}#upout li{border-top:1px solid var(--line);padding:16px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:6px 28px}#upout b{display:block;font-weight:600}
+#out li button:hover{text-decoration:underline;text-underline-offset:3px}
 .fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
 .fields>div{padding:16px clamp(16px,3vw,36px)}.fields .q{grid-column:1/-1;font-weight:800;font-size:clamp(20px,2.4vw,27px);line-height:1.2;padding-top:26px}
 .num{background:var(--mind)}.con{background:var(--care);color:light-dark(#1c1026,#fff)}
@@ -49,7 +50,7 @@ button{font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 1
 </style></head><body>
 <header class="band">
 <h1>Minds and what matters barely touch</h1>
-<p>Here are 64 problems, with a line wherever two of them collapse into one. Both judges had to agree, without knowing which pairs I had linked. Of the 78 lines, only four cross between the two sides. The way over to the main group is a single question: could someone feel pain and not mind it?</p>
+<p>Here are 64 problems, with a line wherever two of them collapse into one. Both judges had to agree, without knowing which pairs I had linked. Of the 78 lines, only five cross between the two sides, and all six judges who have now read those five accept them. The five dashed ones are accepted by five of the six.</p>
 </header>
 <div class="scroll" id="wrap"><svg id="map" role="group" aria-label="Map of 64 problems. The same links can be read with the two menus below."></svg></div>
 
@@ -62,6 +63,34 @@ button{font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 1
 </div>
 <div class="row"><button id="rand" type="button">Show me a random pair</button><button id="clear" type="button">Clear</button><label for="fair"><input type="checkbox" id="fair">Also draw the 129 links only one judge accepted</label></div>
 <div id="out" aria-live="polite"></div>
+</section>
+
+<section>
+<div class="band" style="padding-bottom:26px"><h2>Three ways across</h2>
+<p>I had said that minding pain was the only way from minds to the main group of questions about what matters. I set out to break that, and it broke. There are two more, and each one gives way at its own spot.</p></div>
+<div class="fields">
+<div class="q">Is the bad part the feeling, or the minding?</div>
+<div class="num"><h3>Could someone feel pain and not mind it?</h3><p>“Yes, it still hurts, but it has stopped bothering them” is a full answer here.</p></div>
+<div class="con"><h3>What makes pain bad?</h3><p>The same answer leaves you asking whether anything bad is left in a pain that nobody minds.</p></div>
+<div class="q">Does being mine add anything, when all else is the same?</div>
+<div class="num"><h3>Is there someone who has my experiences, or only the experiences?</h3><p>“There are only the experiences” is an answer you could live with.</p></div>
+<div class="con"><h3>Does it matter whose pain it is?</h3><p>The same answer doesn't say whether I may still care more about the pains in my own life.</p></div>
+<div class="q">Is it there by itself, or only through someone?</div>
+<div class="num"><h3>Is a tomato still red when nobody is looking?</h3><p>“Yes, because it would look red to us if we looked” keeps it red in the dark.</p></div>
+<div class="con"><h3>Does anything matter apart from mattering to someone?</h3><p>That we would care about something doesn't show that it matters now, when nobody does.</p></div>
+</div>
+<div class="band"><p>All six judges accept the first way. Five of the six accept the other two.</p></div>
+</section>
+
+<section class="band">
+<h2>Collapse the collapses</h2>
+<p>Each collapse is a problem too. So I sorted them into different problems, linked those in the same way, and gave them to two new judges. Then I did it again.</p>
+<div class="pick2">
+<label for="lv">Level<select id="lv"><option value="0">Level 2: 43 problems</option><option value="1" selected>Level 3: 25 problems</option></select></label>
+<label for="up">Problem<select id="up"></select></label>
+</div>
+<div id="upout" aria-live="polite"></div>
+<p style="margin-top:26px">It doesn't come down to one question. Two outsiders sorted the level 3 collapses and got 24 problems and 21, and none of them was new.</p>
 </section>
 
 <section>
@@ -95,9 +124,11 @@ button{font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 1
 <div class="two held">
 <div><h3>Still standing</h3>
 <p>2 and consciousness split at the first “what hangs on the answer?”.</p>
-<p>Minding pain is the only way to the main group of questions about what matters, on the links both judges accept.</p>
+<p>Minds and what matters barely touch. Two judges read 600 pairs in one shuffled list, and pairs on the same side were linked about five times as often as pairs that cross.</p>
+<p>Minding pain is the surest way across. All six judges accept it.</p>
 <p>The judges agree on which pairs are closest. Of the 80 pairs the strict one accepted, the more generous one accepted 78.</p></div>
 <div><h3>Taken back</h3>
+<p>“Minding pain is the only way across.” There are at least two others.</p>
 <p>“Consciousness has no clear edge.” Those detours were mine. Other readers didn't take them.</p>
 <p>“Pain comes in as the reason anyone matters.” I saw that in one walk, and the next one got there by a different route.</p>
 <p>“From 2 you reach the one who does harm.” True of one walk, false of the next.</p>
@@ -105,7 +136,8 @@ button{font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 1
 <div><h3>Not known yet</h3>
 <p>Every reader and judge is a version of Claude. What they all find may belong to the problems, or to what they have all read.</p>
 <p>They could see your remark about 2 and pain, and some said it may have steered them.</p>
-<p>The bridge rests on very few links. If links that only one judge accepts are let in, other ways across open up.</p></div>
+<p>How many links there are. It changes with the judge, and with what else is in the list the judge is reading.</p>
+<p>How many problems there are. At level 3 I count 25, and someone else sorting the same collapses counted 33.</p></div>
 </div>
 </section>
 <script type="application/json" id="data">__DATA__</script>
@@ -114,17 +146,18 @@ const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.ge
 const P=new Map(D.p.map(p=>[p[0],{q:p[1],s:p[2],v:p[3],hard:p[4],pos:[p[5],p[6]]}])),L=D.l,map=$('map'),mq=matchMedia('(max-width:1000px)');
 let A=12,B=39;
 const link=(a,b)=>L.find(l=>l[0]===Math.min(a,b)&&l[1]===Math.max(a,b)),of=n=>L.filter(l=>l[0]===n||l[1]===n).sort((x,y)=>y[5]-x[5]),other=(l,n)=>l[0]===n?l[1]:l[0];
+const six=(a,b)=>(D.six.find(s=>s[0]===Math.min(a,b)&&s[1]===Math.max(a,b))||[])[2],says=l=>six(l[0],l[1])?(six(l[0],l[1])===6?'All six judges accepted it':'Five judges of six accepted it'):grade[l[5]];
 const grade=['Neither judge accepted this one','One judge of two accepted it','Both judges accepted it'];
 function draw(){
   const t=mq.matches?1:0,W=t?720:1240,H=t?1240:780,cut=850,at=n=>P.get(n).pos[t],fair=$('fair').checked;
   map.setAttribute('viewBox',`0 0 ${W} ${H}`);
-  const shown=L.filter(l=>l[5]===2||(fair&&l[5]===1)||(A&&(B?l[0]===Math.min(A,B)&&l[1]===Math.max(A,B):0)));
+  const shown=L.filter(l=>l[5]===2||six(l[0],l[1])||(fair&&l[5]===1)||(A&&(B?l[0]===Math.min(A,B)&&l[1]===Math.max(A,B):0)));
   const hot=l=>A&&(B?(l[0]===Math.min(A,B)&&l[1]===Math.max(A,B)):(l[0]===A||l[1]===A)),near=new Set();
   if(A&&!B)shown.filter(hot).forEach(l=>near.add(other(l,A)));
   map.setAttribute('class',A&&!B?'pick':'');
   map.innerHTML=(t?`<rect width="${W}" height="${cut}" fill="var(--mind)"/><rect y="${cut}" width="${W}" height="${H-cut}" fill="var(--care)"/>`:`<rect width="${cut}" height="${H}" fill="var(--mind)"/><rect x="${cut}" width="${W-cut}" height="${H}" fill="var(--care)"/>`)
   +`<text class="side" style="text-anchor:start" x="20" y="34">About minds and things</text><text class="side" style="text-anchor:start" x="${t?20:cut+18}" y="${t?cut+34:34}">About what matters</text>`
-  +shown.map(l=>{const a=at(l[0]),b=at(l[1]),x=l[5]===2&&P.get(l[0]).v!==P.get(l[1]).v;return`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" class="${l[5]===2?'':'f'}${x?' x':''}${hot(l)?' near':''}"/>`}).join('')
+  +shown.map(l=>{const a=at(l[0]),b=at(l[1]),x=l[5]===2&&P.get(l[0]).v!==P.get(l[1]).v;return`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" class="${l[5]===2?'':six(l[0],l[1])?'d':'f'}${x?' x':''}${hot(l)?' near':''}"/>`}).join('')
   +[...P].map(([n,p])=>{const[x,y,w]=at(n);return`<g class="p${n===39?' b':''}${n===A||n===B?' on':''}${near.has(n)?' near':''}" data-n="${n}" tabindex="0" role="button" aria-label="${esc(p.q)}"><title>${esc(p.q)}</title><rect class="n" x="${x-w/2}" y="${y-14}" width="${w}" height="28" rx="14"/><text x="${x}" y="${y}">${esc(p.s)}</text></g>`}).join('');
 }
 function chain(a,b){const from=new Map([[a,null]]),q=[a];while(q.length){const n=q.shift();if(n===b)break;for(const l of of(n))if(l[5]){const m=other(l,n);if(!from.has(m)){from.set(m,l);q.push(m)}}}
@@ -132,9 +165,9 @@ function chain(a,b){const from=new Map([[a,null]]),q=[a];while(q.length){const n
 function tell(){
   const o=$('out');
   if(!A){o.innerHTML='';return}
-  if(!B){const ls=of(A);o.innerHTML=`<p class="one">${esc(P.get(A).q)}</p><p>${esc(P.get(A).hard)}</p><ul>${ls.map(l=>`<li><button type="button" data-n="${other(l,A)}"><b>${esc(P.get(other(l,A)).q)}</b><span>${esc(l[2])}<br><small>${grade[l[5]]}</small></span></button></li>`).join('')}</ul>`;return}
+  if(!B){const ls=of(A);o.innerHTML=`<p class="one">${esc(P.get(A).q)}</p><p>${esc(P.get(A).hard)}</p><ul>${ls.map(l=>`<li><button type="button" data-n="${other(l,A)}"><b>${esc(P.get(other(l,A)).q)}</b><span>${esc(l[2])}<br><small>${says(l)}</small></span></button></li>`).join('')}</ul>`;return}
   const l=link(A,B);
-  if(l){o.innerHTML=`<small>${grade[l[5]]}. The single problem:</small><p class="one">${esc(l[2])}</p><div class="two">${l[3]?`<div><h3>Where they part</h3><p>${esc(l[3])}</p></div>`:'<p>I linked these two, and neither judge agreed.</p>'}${l[4]?`<div><h3>What the collapse costs</h3><p>${esc(l[4])}</p></div>`:''}</div>`;return}
+  if(l){o.innerHTML=`<small>${says(l)}. The single problem:</small><p class="one">${esc(l[2])}</p><div class="two">${l[3]?`<div><h3>Where they part</h3><p>${esc(l[3])}</p></div>`:'<p>I linked these two, and neither judge agreed.</p>'}${l[4]?`<div><h3>What the collapse costs</h3><p>${esc(l[4])}</p></div>`:''}</div>`;return}
   const no=D.no.find(f=>f[0]===Math.min(A,B)&&f[1]===Math.max(A,B)),c=chain(A,B);
   o.innerHTML=`<p class="one">These two don't collapse</p>${no?`<p>${esc(no[2])}</p>`:''}<p>${c.length?'The shortest way from one to the other, using links at least one judge accepted:':''}</p><ul>${c.map(([m,n,l])=>`<li><button type="button" data-m="${m}" data-n="${n}"><b>${esc(P.get(m).q)}<br>${esc(P.get(n).q)}</b><span>${esc(l[2])}</span></button></li>`).join('')}</ul>`;
 }
@@ -149,6 +182,10 @@ map.onkeydown=e=>{const g=e.target.closest('g.p');if(g&&(e.key==='Enter'||e.key=
 $('out').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.m)A=+b.dataset.m;B=+b.dataset.n;show()};
 $('rand').onclick=()=>{const g=L.filter(l=>l[5]);[A,B]=g[Math.floor(Math.random()*g.length)];show()};
 $('clear').onclick=()=>{A=B=0;show()};$('fair').onchange=draw;mq.addEventListener('change',draw);
+const U=D.up,upq=(v,n)=>U[v][1].find(p=>p[0]===n)[1];
+function lift(){const v=+$('lv').value,n=+$('up').value;$('upout').innerHTML=`<ul>${U[v][2].filter(l=>l[0]===n||l[1]===n).map(l=>`<li><div><small>collapses with</small><b>${esc(upq(v,l[0]===n?l[1]:l[0]))}</b></div><div><small>into</small><b>${esc(l[2])}</b></div><div><small>they part here</small><div>${esc(l[3])}</div></div></li>`).join('')||'<li>No other problem on this level collapses with it.</li>'}</ul>`}
+function fill(n){const v=+$('lv').value;$('up').innerHTML=U[v][1].map(p=>`<option value="${p[0]}">${esc(p[1])}</option>`).join('');if(n)$('up').value=n;lift()}
+$('lv').onchange=()=>fill();$('up').onchange=lift;fill(24);
 $('breaks').innerHTML=[["“It's only how we take things.”","2: you can say this. People argue over it, but it isn't absurd.","Consciousness: it trips over itself. A way of taking things is what we were asking about."],["“Anyone can check.”","2: anyone can count the shoes.","Consciousness: only one can check whether this hurts."],["“If we got it wrong, nothing is lost.”","2: sort the numbers strangely and no number minds.","Consciousness: sort the hurting strangely and someone goes on hurting, uncounted."]].map(r=>`<div class="q">${r[0]}</div><div class="num">${r[1]}</div><div class="con">${r[2]}</div>`).join('');
 $('harm').innerHTML=[['Started from four questions, pain among them (four readers)',24,8,13],['Started from “What is consciousness?” (two readers)',4,1,10],['Started from “What is 2?” (three readers)',0,7,3]].map(([t,a,b,c])=>`<h3>${t}</h3><div class="bar">${[[a,'felt'],[b,'un'],[c,'op']].filter(x=>x[0]).map(x=>`<i class="${x[1]}" style="width:${x[0]/(a+b+c)*100}%">${x[0]}</i>`).join('')}</div>`).join('');
 const start=d=>{if(d&&'A'in d){A=d.A;B=d.B;$('fair').checked=d.f}show();const w=$('wrap');w.scrollLeft=(w.scrollWidth-w.clientWidth)/2},hot=window.claude?.hot;

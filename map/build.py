@@ -2,8 +2,9 @@
 import json, math, random
 
 SHORT = dict(enumerate("""Is x conscious?|Does x feel pain?|Aware of its pain?|Being a bat|Degrees of consciousness|Other minds|A copy with nothing inside|Must it have an inside to matter?|A pain nobody feels|Is my pain like yours?|Same feeling, other stuff|What makes pain bad?|Someone having it all?|Wrong about my feeling?|Noticing the noticing|Seeing red for the first time|Knowing before having|Anything outside me?|The view from nowhere|Blurry edges|Minds per brain|The first experience|Are my memories true?|Meaning the same by "pain"|How to treat it?|Imaginable, so possible?|Is my copy me?|Do feelings do anything?|Mattering to no one|Bad if I never find out?|Weighing sufferings|Is pain how it feels?|Red with nobody looking|A difference that never shows|Replaced part by part|Which pattern is it running?|From is to ought|Whose pain is it?|Pain you don't mind|A thing and its features|Are my choices mine?|What a thought is about|Anything I can't get wrong?|Me against the instruments|Where do reasons stop?|A thought about itself|Fact or knack?|Will the future be like the past?|Choosing the unknown|Acts as if it felt|Worse if you know it?|A world without pain|Whole and parts|One thing or several?|A group with a mind|Blaming a group|Wronging the dead|Painless killing|Does noticing change it?|Feels more, matters more?|Aware of itself?|Wrong that I'm conscious?|Is pain always bad?|Hidden in my own mind""".split("|"), 1))
-VALUE = {8, 12, 25, 29, 30, 31, 37, 38, 51, 52, 56, 57, 58, 60, 63}  # questions about what matters; the rest are about minds and things
+VALUE = {8, 12, 25, 29, 30, 31, 37, 38, 49, 51, 52, 56, 57, 58, 60, 63}  # questions about what matters, as two outsiders sorted them; the rest are about minds and things
 BRIDGE = 39
+SIX = {(10, 31): 6, (12, 39): 6, (17, 49): 6, (39, 63): 6, (55, 56): 6, (13, 38): 5, (29, 33): 5, (37, 48): 5, (51, 59): 5, (53, 56): 5}  # how many of six judges accept the crossings, from hinge/
 
 jsonl = lambda f: [json.loads(line) for line in open(f)]
 rows = lambda f: [[x.strip() for x in line.split("|")] for line in open(f) if line.strip() and not line.startswith("#")]
@@ -17,7 +18,7 @@ links += [(r["a"], r["b"], (r.get("B") or r["C"])["one"], (r.get("B") or r["C"])
 links = [(*x, sum(x[:2] in passed[w] for w in "BC")) for x in links]
 count = {g: sum(x[5] == g for x in links) for g in (2, 1, 0)}
 cross = [x[:2] for x in links if x[5] == 2 and (x[0] in VALUE) != (x[1] in VALUE)]
-assert count == {2: 78, 1: 129, 0: 193} and len(cross) == 4 and len(SHORT) == 64
+assert count == {2: 78, 1: 129, 0: 193} and sorted(cross) == [p for p, n in SIX.items() if n == 6] and len(SHORT) == 64
 
 
 def layout(W, H, cut, tall):
@@ -83,6 +84,14 @@ data = {
     "l": [list(x) if x[5] else [x[0], x[1], x[2], "", "", 0] for x in links],  # the ones neither judge accepted go without notes
     "no": [[*ids(r[0]), r[1]] for r in rows("failures.txt")],
 }
+up = []
+for level in (2, 3):
+    q = {p["id"]: p["q"] for p in jsonl(f"level{level}/problems.jsonl")}
+    key = json.load(open(f"level{level}/judge_key.json"))
+    got = [{tuple(key[r["n"] - 1][1:]) for r in jsonl(f"level{level}/{w}.jsonl") if key[r["n"] - 1][0] == "new"} for w in "JK"]
+    text = {ids(r[0]): r[1:3] for f in ("pairs", "missed") for r in rows(f"level{level}/{f}.txt")}
+    up.append([level, [[n, q[n]] for n in q], [[*p, *text[p]] for p in sorted(got[0] & got[1])]])
+data |= {"six": [[*p, n] for p, n in SIX.items()], "up": up}
 text = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 open("map/index.html", "w").write(open("map/page.html").read().replace("__DATA__", text))
 print(len(text), "bytes of data;", count)
