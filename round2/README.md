@@ -37,3 +37,15 @@ The first walk stopped in the middle of problem 17, with 32 problems found and n
 **Test 3 failed, by one pair.** Of 25 old links that both first judges accepted, J kept 21 and K kept 19, and I had said that fewer than 20 would mean trouble. Of 25 that one judge had accepted they kept 18 and 11, and of 25 near misses 1 and 0.
 
 But the test was badly made. I never asked how many a new judge would lose with the *old* wording. So before going on I'm running that: the same 575 pairs in the same order, with the old problems as the first judges read them, and two more judges. **Written before they start:** if they keep 23 or more of the 25 on average, the rewording is what lost the others, and the old verdicts have to be judged again. If they keep 21 or fewer, new judges lose that many anyway. In between, I can't tell.
+
+**The control settles it: the rewording is not to blame.** With the old wording the two new judges kept 20 and 19 of the 25, against 21 and 19 with the new. That's under the 21 I'd set, so new judges lose about a fifth of the old links whichever way they're put. Three were lost by all four judges and should be treated as doubtful: 8–12, 5–22 and 31–60.
+
+## My links for the new problems
+
+256 links (`pairs.txt`), mixed with 144 random pairs. Both judges accepted 166 (65%), one accepted 48 and neither 42. Of the random pairs both accepted 3. In the first round both accepted only about a fifth of what I proposed.
+
+## Topics that fell away
+
+The user's idea: while going down the rabbit hole, mark the topics that looked the same for a while and then fell away, the way *What is 2?* did from *What is consciousness?* Each one is a link to somewhere else that comes for free, already with the spot where the two part. My walks had only kept what they landed on. So two readers go back over the 49 opened problems, separately, and write down what fell away and where.
+
+Written before they start: if the idea works, the two readers should often name the same topic, or at least the same spot, for the same problem. If they hardly ever do, then what falls away belongs to the reader and not to the problem.
