@@ -5,7 +5,8 @@ from layout import layout
 
 SHORT = dict(enumerate("""Is x conscious?|Does x feel pain?|Aware of its pain?|Being a bat|Degrees of consciousness|Other minds|A copy that isn't conscious|Must it be conscious to matter?|A pain nobody feels|Is my pain like yours?|Same feeling, other stuff|What makes pain bad?|A me, or just experiences?|Wrong about my feeling?|Noticing the noticing|Seeing red for the first time|Knowing before having|Anything outside me?|The view from nowhere|Blurry edges|Minds per brain|The first experience|Are my memories true?|Meaning the same by "pain"|How to treat it if unsure?|Imaginable, so possible?|Is my copy me?|Do feelings do anything?|Mattering to no one|Bad if I never find out?|Weighing sufferings|Is pain how it feels?|Red with nobody looking|A difference that never shows|Replaced part by part|Which program is it running?|From 'is' to 'should'|Whose pain is it?|Pain you don't mind|A thing and its features|Are my choices mine?|What a thought is about|Anything I can't get wrong?|My word against a scan|Where do reasons stop?|A thought about itself|Fact or knack?|Will the future be like the past?|Choosing the unknown|Acts as if it felt|Worse if you know it?|A world without pain|Whole and parts|One thing or several?|A group with a mind|Blaming a group|Wronging the dead|Painless killing|Does noticing change it?|Feels more, matters more?|Aware of itself?|Wrong that I'm conscious?|Is pain always bad?|Hidden in my own mind""".split("|"), 1))
 BELIEVE = {44, 48, 88, 112, 140, 142, 144, 151}  # about what to believe: the sorters put these with what matters, and I don't count them there
-SIX = {(10, 31): 6, (12, 39): 6, (17, 49): 6, (39, 63): 6, (55, 56): 6, (13, 38): 5, (29, 33): 5, (37, 48): 5, (51, 59): 5, (53, 56): 5}  # how many of six judges accept the crossings, from hinge/
+SIX = {(10, 31): 6, (12, 39): 6, (17, 49): 6, (39, 63): 6, (55, 56): 6, (13, 38): 5, (29, 33): 5, (37, 48): 5, (51, 59): 5, (53, 56): 5,
+       (5, 22): 2, (8, 12): 2, (31, 60): 2}  # how many of six judges accept these: hinge/ for the first ten, round2/ for the three that four new judges all turned down
 
 jsonl = lambda f: [json.loads(line) for line in open(f)]
 rows = lambda f: [[x.strip() for x in line.split("|")] for line in open(f) if line.strip() and not line.startswith("#")]
@@ -23,6 +24,7 @@ for r in added:
     j = r.get("B") or r["C"]
     links.append((r["a"], r["b"], *(said.get((r["a"], r["b"]), []) + [j["one"], j["part"]][len(said.get((r["a"], r["b"]), [])):]), ""))
 links = [(*x, sum(x[:2] in passed[w] for w in "BC")) for x in links]
+links = [(*x[:5], 1) if SIX.get(x[:2]) == 2 else x for x in links]
 links += [(r["a"], r["b"], r["one"], r["part"], "", r["grade"]) for r in jsonl("round2/links.jsonl")]
 count = {g: sum(x[5] == g for x in links) for g in (2, 1, 0)}
 cross = [x[:2] for x in links if x[5] == 2 and (x[0] in VALUE) != (x[1] in VALUE)]

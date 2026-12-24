@@ -106,7 +106,7 @@ const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.ge
 const P=new Map(D.p.map(p=>[p[0],{q:p[1],s:p[2],v:p[3],hard:p[4],pos:[p[5],p[6]]}])),L=D.l,map=$('map'),mq=matchMedia('(max-width:1000px)');
 let A=27,B=0;
 const link=(a,b)=>L.find(l=>l[0]===Math.min(a,b)&&l[1]===Math.max(a,b)),of=n=>L.filter(l=>l[0]===n||l[1]===n).sort((x,y)=>y[5]-x[5]),other=(l,n)=>l[0]===n?l[1]:l[0];
-const six=(a,b)=>(D.six.find(s=>s[0]===Math.min(a,b)&&s[1]===Math.max(a,b))||[])[2],says=l=>six(l[0],l[1])?(six(l[0],l[1])===6?'All six judges accepted it':'Five judges of six accepted it'):grade[l[5]];
+const six=(a,b)=>(D.six.find(s=>s[0]===Math.min(a,b)&&s[1]===Math.max(a,b))||[])[2],says=l=>({6:'All six judges accepted it',5:'Five judges of six accepted it',2:'Only two judges of six accepted it'})[six(l[0],l[1])]||grade[l[5]];
 const grade=['Neither judge accepted this one','One judge of two accepted it','Both judges accepted it'];
 function draw(){
   const t=mq.matches?1:0,[W,H]=D.size[t],at=n=>P.get(n).pos[t],fair=$('fair').checked;
