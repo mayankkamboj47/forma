@@ -1,9 +1,9 @@
 """Every judged link that has a new problem in it, with both judges' verdicts -> round2/links.jsonl. Run from the repo root."""
-import json, re, sys
+import json, os, re, sys
 sys.path.insert(0, "round2")
 from sample import P
 jl = lambda f: [json.loads(line) for line in open(f) if line.strip()]
-exec(open("map/build.py").read().split("\nVALUE")[0].split("import json, math, random")[1])  # SHORT, the labels of the first 64
+exec(next(line for line in open("map/build.py") if line.startswith("SHORT = ")))  # the labels of the first 64
 SHORT |= {p["id"]: p["short"] for p in jl("round2/new.jsonl")}
 text = {}
 for w in "12":
@@ -19,6 +19,8 @@ for line in open("round2/notes.txt"):  # judges' own finds, and anything reworde
         k, one, part = line.rstrip("\n").split(" | "); said[tuple(sorted(map(int, k.split())))] = (one, part)
 out = {}
 for name in ("sample", "links", "found"):
+    if not os.path.exists(f"round2/K_{name}2.jsonl"):
+        print("not judged yet:", name); continue
     got = [{r["n"]: r["one"] for r in jl(f"round2/{w}_{name}2.jsonl")} for w in "JK"]
     for n, (g, a, b) in enumerate(json.load(open(f"round2/{name}_key.json")), 1):
         if b > 64:
