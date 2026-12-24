@@ -17,3 +17,26 @@ Two walkers roamed the whole core separately and made 108 leaps (`L1a.jsonl`) an
 Written before the judges start: if either judge calls more than 2 of my 12 dull leaps interesting, that judge's bar is too low to mean anything. I expect them to find more of round 1 interesting than of round 0, because those walkers were free to go anywhere and were asked for spots that show something.
 
 How I'll decide, also written before the judges report (`score.py`): a leap stays if both judges find it interesting. If one of them says that another leap shows the same thing better, and that other one stays, this one goes.
+
+### What came out
+
+| | Leaps | Judge J | Judge K | Both | Both, and not a repeat |
+|---|---|---|---|---|---|
+| Round 0, first walker | 49 | 29 | 36 | 26 | 14 |
+| Round 0, second walker | 49 | 34 | 40 | 33 | 23 |
+| Round 1, first walker | 108 | 91 | 92 | 87 | 67 |
+| Round 1, second walker | 83 | 75 | 75 | 73 | 60 |
+| Dull ones | 12 | 0 | 0 | 0 | 0 |
+
+They gave the same verdict on 267 of the 301. Both predictions held: no dull leap got through, and more of round 1 was interesting (160 of 191) than of round 0 (59 of 98).
+
+**The rule didn't end the search.** 127 leaps were interesting and new. The user asked for a stop after this round.
+
+**What to be careful about**
+- Free roaming may not be what made round 1 better. Those walkers were also asked for spots that show something, and round 0's walkers only for the first thing that came along.
+- Both judges thought that they had been a bit generous. One said a stricter reader might pass about 200 where they passed 229.
+- The dull ones were easy to spot, and may have made the middling ones look better.
+- I told the judges to expect 304 leaps. There were 301, because a walker cut three before reporting. Both noticed and made nothing up.
+- No fresh reader has checked the wording of these leaps. I read all 164 and corrected three facts after the judging (`FIX` in `score.py`).
+
+**To go on:** put round 2's walks in `L2a.jsonl` and `L2b.jsonl`, show the walkers `kept.jsonl` as already made, then run `lists.py 2`. `score.py` writes only its own round to `kept.jsonl`, so add the earlier ones back.

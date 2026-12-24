@@ -20,7 +20,7 @@ Every problem was then opened in the order it was found, with the same four move
 - **turn**: suppose an answer, or run it backwards; what is puzzling now?
 - **stake**: what hangs on the answer?
 
-A move leads to a new problem or lands on one already found. The walk stopped at 49 problems, in the middle of opening number 17, so 32 have been found but not opened.
+A move leads to a new problem or lands on one already found. The first walk stopped at 49 problems, in the middle of opening number 17. Walks from "What is 2?" added 15, and opening the 32 that were left gave 90 more, so there are now 154. ([round2](round2/README.md))
 
 ## What counts as a collapse
 
@@ -40,7 +40,22 @@ Two problems can look the same all the way up to one spot, and the spot is the i
 
 So every collapse also records where it breaks. The way to find the spot is to take an answer that works for one problem, carry it to the other, and see where it first fails.
 
+## Leaps
+
+Start from a problem, let your mind wander, and other questions come along. For a while they are the very same question, and then they part. Those fallen-away questions are links to other topics that come for free, and the spot where they part is what they show.
+
+For example, "Would I rather have a terrible pain behind me or a small one to come?" leaps to "A big bill I have already paid, or a small one still to pay?" Preferring the big paid bill is silly, because the money is still missing today. So being over isn't what makes a past pain count for less. It must be that the pain leaves nothing behind.
+
+The rule: roam from the 154 problems with no categories, stop on reaching a new topic, mark it, and go back. Two judges say which leaps are interesting, and the search ends when a round brings none that is both interesting and new. ([leaps](leaps/README.md))
+
+- **164 leaps stay**, from 125 of the 154 problems. Both judges found 219 of 289 interesting, and 55 of those repeat a better one. Neither judge let through any of the 12 dull ones that were mixed in.
+- **The search hasn't ended.** The last round brought 127 that were interesting and new. It stopped because the user asked for a stop, not because the leaps ran out.
+- **What comes along belongs to the problem.** Two walkers leapt to the same thing, or nearly, for 34 of 49 problems. They parted at the same spot for only 17.
+- **The other question usually gets settled and ours doesn't.** That is so for about two leaps in three, and it flips when the walk starts from the everyday question. This may only mean that people stop calling a question philosophy once it can be settled.
+
 ## What has turned up so far
+
+This part is about the first 64 problems, except where it says otherwise.
 
 Nine walks have been made: six from consciousness and three from "What is 2?". Predictions were written down before the later ones came in, and some failed. ([walks.md](walks.md), [walks/predictions.md](walks/predictions.md))
 
@@ -52,7 +67,7 @@ How pain comes in after that isn't settled. One of those two walks reaches it as
 
 **Pain sits where the two sides meet.** The most widely shared question about harm is "Can something be bad for me if I never find out?" Both judges link it to "What makes pain bad?", and that to "Could someone feel pain and not mind it?". From the side of 2 comes badness that may not hurt. From the side of consciousness comes hurting that may not be bad. In pain the two look like one thing.
 
-**Minds and what matters barely touch.** Pairs of questions on the same side are linked about five times as often as pairs with one on each side. Two judges found that separately, on one shuffled list. ([hinge](hinge/README.md))
+**Minds and what matters are linked less often, and that turned out to be a poor way to look.** Pairs of questions on the same side are linked about five times as often as pairs with one on each side, and three to five times as often among all 154. ([hinge](hinge/README.md), [round2](round2/README.md)) But keeping to the two sides hid the better jumps, so the map no longer shows them.
 
 **Minding pain is the surest way across, but not the only one.** I had said it was the only way to the main group of questions about what matters, the one around "What makes pain bad?". Then I tried to break that, and it broke. Of six judges, all six accept five links that cross, and only the ones through "Could someone feel pain and not mind it?" reach the main group. Five of the six accept two more ways in:
 
@@ -63,7 +78,7 @@ Two walks that never came to the question about minding pain also cross, 18 time
 
 **Very few things can be wronged by being left out.** Two readers separately answered the same nine questions about 21 things. They agree on only three where the one wronged can be the very case we left out: a person, pain and consciousness. ([ladder.md](ladder.md))
 
-**Judges agree on which pairs are closest, not on where to stop.** Of the 80 pairs the strict judge accepted, the more generous one accepted 78.
+**Judges agree on which pairs are closest, not on where to stop.** Of the 80 pairs the strict judge accepted, the more generous one accepted 78. Shown 25 of the solid links again, two new judges kept 21 and 19.
 
 ## Collapsing the collapses
 
@@ -94,8 +109,10 @@ The collapses that both judges accept are problems too. So they were sorted into
 
 | File | What it is |
 |---|---|
-| `map/index.html` | a clickable map: pick any two problems and see what they share and where they part. Built by `map/build.py` from `map/page.html` |
-| [problems.md](problems.md) | the 64 problems, what each assumes, why it's hard, how it was found |
+| `map/index.html` | a clickable map: go through the leaps, or pick any two problems and see what they share and where they part. Built by `map/build.py` from `map/page.html` |
+| [leaps/](leaps/README.md) | the leaps, who judged them and how; the ones that stay are in `kept.jsonl` |
+| [round2/](round2/README.md) | problems 65 to 154, all their links, the topics that fell away, and the walk from the other end |
+| [problems.md](problems.md) | the first 64 problems, what each assumes, why it's hard, how it was found |
 | [pairs.md](pairs.md) | every collapse with its grade, where the two part, its price, and some collapses that fail |
 | [breaks.md](breaks.md) | the kinds of break that kept coming back |
 | [walks.md](walks.md) | what nine walks found, and where the two sides meet |

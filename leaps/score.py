@@ -27,8 +27,12 @@ src = {}
 for g in size:
     f = "leaps/dull.jsonl" if g == "dull" else f"round2/{g[1]}_fell.jsonl" if g[0] == "0" else f"leaps/L{g}.jsonl"
     for r in jl(f): src[g, r["from"], r["other"]] = r
+# facts I put right after the judging; the judges saw the walkers' wording
+FIX = {"I get only about three cups, and I learn that the sugar finds room between the tiny bits of water.": "I get only about three cups, and I learn that a cup of dry sugar is partly air.",
+       "The very first metre stick could not be wrong about a metre, but only because people had agreed to call the length of that stick a metre.": "For a long time one metal bar in Paris could not be wrong about a metre, but only because people had agreed to call the length of that bar a metre.",
+       "Many different germs can give me the same runny nose, so doctors say that a cold is many illnesses with one name.": "Many different viruses can give me the same runny nose, and a test can tell them apart."}
 with open("leaps/kept.jsonl", "w") as f:
     for i in sorted(stay, key=lambda i: (key[i - 1][1], i)):
         if key[i - 1][0] == "dull": continue
         r = src[tuple(key[i - 1])]
-        f.write(json.dumps({k: r[k] for k in ("from", "other", "same", "until", "here", "there")} | {"shows": r.get("shows") or J["J"][i]["shows"], "found": key[i - 1][0]}, ensure_ascii=False) + "\n")
+        f.write(json.dumps({k: r[k] for k in ("from", "other", "same", "until", "here")} | {"there": FIX.get(r["there"], r["there"])} | {"shows": r.get("shows") or J["J"][i]["shows"], "found": key[i - 1][0]}, ensure_ascii=False) + "\n")
