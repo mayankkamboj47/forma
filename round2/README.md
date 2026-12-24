@@ -49,3 +49,5 @@ But the test was badly made. I never asked how many a new judge would lose with 
 The user's idea: while going down the rabbit hole, mark the topics that looked the same for a while and then fell away, the way *What is 2?* did from *What is consciousness?* Each one is a link to somewhere else that comes for free, already with the spot where the two part. My walks had only kept what they landed on. So two readers go back over the 49 opened problems, separately, and write down what fell away and where.
 
 Written before they start: if the idea works, the two readers should often name the same topic, or at least the same spot, for the same problem. If they hardly ever do, then what falls away belongs to the reader and not to the problem.
+
+Both readers found something for all 49. Reading them, I think I see one kind of spot more than any other: the two part when somebody goes to check, and the everyday one gets settled while ours doesn't. Two outsiders now sort all 98 spots without knowing which question was ours. Written before they start: I'm wrong if fewer than half of the 98 have ours still open and the other one settled.
