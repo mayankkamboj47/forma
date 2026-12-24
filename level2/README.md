@@ -6,103 +6,103 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 ## The 43 problems
 
-**1. Does it feel like anything to be x?** Nothing you can see in x from outside is the thing asked about.
+**1. Does x feel or experience anything at all?** Nothing you can see in x from outside is the thing asked about.
 
 - Is x conscious?
 - Does x feel pain?
 - What is it like to be a bat?
 
-**2. What gives me the right to say that anyone but me is conscious?** The only consciousness I have ever met is my own.
+**2. What good reason do I have to think that anyone but me is conscious?** The only consciousness I have ever met is my own.
 
 - Is x conscious?
 - How do I know that anyone but me is conscious?
 - Could something act exactly as if it had feelings, and feel nothing?
 
-**3. How much of what someone else feels can I find out from the outside?** What I can see is never the feeling, only what goes with it.
+**3. How much can I find out about what someone else feels by watching, testing and asking them?** What I can see is never the feeling, only what goes with it.
 
 - Does x feel pain?
 - What is it like to be a bat?
 - How do I know that anyone but me is conscious?
-- When you and I are both in pain, do we feel the same thing?
+- If you and I had exactly the same injury, would it feel the same to you as it does to me?
 
 **4. Can one creature's feelings be compared with another's?** Nobody ever has both of them, side by side.
 
 - What is it like to be a bat?
-- When you and I are both in pain, do we feel the same thing?
-- Can one creature's suffering be weighed against another's?
+- If you and I had exactly the same injury, would it feel the same to you as it does to me?
+- Is there any way to tell whether one creature is suffering more than another?
 
-**5. What counts as evidence that something hurts?** What it says and what is measured in it can disagree, and nothing stands above both.
+**5. What counts as evidence that a creature is in pain?** What it says and what is measured in it can disagree, and nothing stands above both.
 
 - Does x feel pain?
 - If I say I'm not in pain and a brain scan says I am, which should we believe?
 
-**6. If our feelings differed and nothing ever showed it, would we still mean the same by our words for them?** The words work perfectly well either way.
+**6. Suppose red looks to you the way green looks to me, and nobody could ever tell. Would we still mean the same thing by "red"?** The words work perfectly well either way.
 
-- When you and I are both in pain, do we feel the same thing?
+- If you and I had exactly the same injury, would it feel the same to you as it does to me?
 - How can the word "pain" mean the same for you and me if neither of us can feel the other's?
 
 **7. Can you know what an experience is like without having had it?** Facts can be passed on, and this seems to stay behind.
 
 - What is it like to be a bat?
-- If I knew every physical fact about colour, would I learn anything by seeing red?
+- Suppose I had never seen colour but knew all the science about it. Would I learn anything new when I first saw something red?
 - Can I know what an experience will be like before I have it?
-- When I know how something feels, do I know a fact, or have I gained an ability?
+- When I find out what pain feels like, do I learn a fact, or do I only become able to recognise and imagine pain?
 
-**8. What do I gain when I have an experience for the first time?** It feels like learning something, yet it's hard to say what was learned.
+**8. When I first see red, what do I gain: a new fact, a new ability, or only the experience?** It feels like learning something, yet it's hard to say what was learned.
 
-- If I knew every physical fact about colour, would I learn anything by seeing red?
-- When I know how something feels, do I know a fact, or have I gained an ability?
+- Suppose I had never seen colour but knew all the science about it. Would I learn anything new when I first saw something red?
+- When I find out what pain feels like, do I learn a fact, or do I only become able to recognise and imagine pain?
 
-**9. Does a full description of the world leave out how things feel?** A description is for anyone, and a feeling is had by someone.
+**9. If science described everything in the world, would it have left out what pain feels like?** A description is for anyone, and a feeling is had by someone.
 
 - What is it like to be a bat?
-- If I knew every physical fact about colour, would I learn anything by seeing red?
-- Could a description from nobody's point of view take in everything that is real?
-- When I know how something feels, do I know a fact, or have I gained an ability?
+- Suppose I had never seen colour but knew all the science about it. Would I learn anything new when I first saw something red?
+- If you described the world without saying how it looks or feels to anyone, could you still cover everything that is real?
+- When I find out what pain feels like, do I learn a fact, or do I only become able to recognise and imagine pain?
 
-**10. If all the physical facts are fixed, does that fix how things feel too?** However much we know about the stuff, the feeling never follows from it plainly.
+**10. If two people's bodies and brains were exactly the same, would they have to feel the same things?** However much we know about the stuff, the feeling never follows from it plainly.
 
 - Could there be an exact physical copy of me that isn't conscious at all?
 - Can creatures made of completely different stuff have the same feeling?
-- If I knew every physical fact about colour, would I learn anything by seeing red?
-- How could the first experience ever come from things that don't experience anything?
+- Suppose I had never seen colour but knew all the science about it. Would I learn anything new when I first saw something red?
+- Once, nothing in the world could feel anything. How could feeling ever have started?
 
-**11. Could someone's feelings be missing while everything else about them stayed the same?** It seems imaginable, and nothing could ever show that it had happened.
+**11. Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all?** It seems imaginable, and nothing could ever show that it had happened.
 
 - How do I know that anyone but me is conscious?
 - Could there be an exact physical copy of me that isn't conscious at all?
 - Could something act exactly as if it had feelings, and feel nothing?
 
-**12. If something does everything that pain does, is that enough for it to hurt?** Whatever job we give the pain, we can ask whether it could be done without hurting.
+**12. If something in a creature has the same causes and effects as pain, must the creature be hurting?** Whatever job we give the pain, we can ask whether it could be done without hurting.
 
 - Could there be an exact physical copy of me that isn't conscious at all?
-- What makes something a pain: how it feels, or what it does to us?
+- What makes a feeling count as pain: how it feels, or what causes it and what it makes us do?
 - Could something act exactly as if it had feelings, and feel nothing?
 
-**13. If our feelings were taken away, would anything happen differently?** The body seems to have causes enough of its own, yet we surely flinch because it hurts.
+**13. If we stopped feeling anything but our brains went on working just as before, would we act any differently?** The body seems to have causes enough of its own, yet we surely flinch because it hurts.
 
 - Could there be an exact physical copy of me that isn't conscious at all?
-- When I pull my hand from a flame, does the pain do anything, or does my body do it all?
+- When I'm in pain and act on it, is it the hurting that makes me act, or only what goes on in my nerves?
 - Could something act exactly as if it had feelings, and feel nothing?
 
-**14. Is a feeling nothing more than what it does to us?** How it feels and what it does always come together, so nothing pulls them apart for us to see.
+**14. Is a feeling nothing more than the changes it makes to how we act and think?** How it feels and what it does always come together, so nothing pulls them apart for us to see.
 
-- When I pull my hand from a flame, does the pain do anything, or does my body do it all?
-- What makes something a pain: how it feels, or what it does to us?
+- When I'm in pain and act on it, is it the hurting that makes me act, or only what goes on in my nerves?
+- What makes a feeling count as pain: how it feels, or what causes it and what it makes us do?
 
-**15. What makes a feeling in your body the same feeling as one in mine?** How it feels, what it does and what it's made of can all give different answers.
+**15. What has to be true for you and me to be having the same kind of feeling?** How it feels, what it does and what it's made of can all give different answers.
 
-- When you and I are both in pain, do we feel the same thing?
+- If you and I had exactly the same injury, would it feel the same to you as it does to me?
 - Can creatures made of completely different stuff have the same feeling?
-- What makes something a pain: how it feels, or what it does to us?
+- What makes a feeling count as pain: how it feels, or what causes it and what it makes us do?
 
-**16. What could you take away from a pain and still have a pain?** It has several parts that nearly always come together.
+**16. What could a pain lose and still be a pain? Could it stop being unpleasant, for example?** It has several parts that nearly always come together.
 
 - Can there be a pain that nobody feels?
-- What makes something a pain: how it feels, or what it does to us?
+- What makes a feeling count as pain: how it feels, or what causes it and what it makes us do?
 - Could someone feel pain and not mind it?
 
-**17. How wrong can I be about my own experience?** Any check I make on it is one more bit of the same experience.
+**17. How wrong can I be about what I'm seeing and feeling right now?** Any check I make on it is one more bit of the same experience.
 
 - Can there be a pain that nobody feels?
 - Can I be wrong about what I am feeling right now?
@@ -116,9 +116,9 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 **19. Can I feel something without noticing it?** Whoever could tell us is the one who didn't notice.
 
-- Is x aware that it is in pain?
+- When x is in pain, does x know that it is?
 - Can there be a pain that nobody feels?
-- If a feeling is conscious because I notice it, what makes the noticing conscious?
+- If I only really feel something when I notice it, do I also have to notice the noticing, and so on for ever?
 
 **20. Who has the last word on what I feel?** I'm the only one there, and I'm sometimes wrong.
 
@@ -126,7 +126,7 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 - If I say I'm not in pain and a brain scan says I am, which should we believe?
 - Could I be wrong that I'm conscious at all?
 
-**21. Could it be me who isn't conscious, without my knowing it?** Somebody who wasn't conscious would say no, exactly as I do.
+**21. Could I not be conscious, and not know it?** Somebody who wasn't conscious would say no, exactly as I do.
 
 - Could there be an exact physical copy of me that isn't conscious at all?
 - Could something act exactly as if it had feelings, and feel nothing?
@@ -135,408 +135,408 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 **22. Does every feeling have to belong to someone?** We only ever meet feelings that are somebody's, and never meet the somebody apart from them.
 
 - Can there be a pain that nobody feels?
-- Is there a me who has my experiences, or are there only the experiences?
+- Am I someone who has my experiences, or am I just the experiences themselves?
 
-**23. A stone has features and I have experiences. Is there also an owner, besides what is owned?** Take away everything it has, and there's nothing left to point to.
+**23. Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?** Take away everything it has, and there's nothing left to point to.
 
-- Is there a me who has my experiences, or are there only the experiences?
-- Is there more to a thing than all its features put together?
+- Am I someone who has my experiences, or am I just the experiences themselves?
+- If you take away a thing's colour, shape, weight and every other feature, is there anything left?
 
-**24. Is there more to being me than all the facts about me?** A full list of facts never seems to say which one is me.
+**24. If I read a complete list of facts about everyone, would I still have to find out which one is me?** A full list of facts never seems to say which one is me.
 
-- Is there a me who has my experiences, or are there only the experiences?
+- Am I someone who has my experiences, or am I just the experiences themselves?
 - Would a perfect copy of me be me?
 
-**25. Can two things have all the same features and still be two things?** If nothing tells them apart, nothing seems left to make them two.
+**25. Could there be two things with no difference between them at all?** If nothing tells them apart, nothing seems left to make them two.
 
 - Would a perfect copy of me be me?
-- Is there more to a thing than all its features put together?
+- If you take away a thing's colour, shape, weight and every other feature, is there anything left?
 
-**26. Is there more to a thing than everything that makes it up?** Yes seems to add something from nowhere, and no seems to lose the thing.
+**26. Is a table anything more than everything it's made of?** Yes seems to add something from nowhere, and no seems to lose the thing.
 
-- Is there more to a thing than all its features put together?
-- When is a whole something more than all its parts together?
+- If you take away a thing's colour, shape, weight and every other feature, is there anything left?
+- When do parts, put together, make something more than just those parts?
 
-**27. What makes someone the same person over time?** Everything about them can change, and more than one can carry it on.
+**27. I've changed a lot since I was five. What makes that child and me one and the same person?** Everything about them can change, and more than one can carry it on.
 
 - Would a perfect copy of me be me?
 - If my parts were replaced one by one, when would I stop being me?
 
-**28. What makes something one mind and not several?** We count minds by bodies, and bodies can be split or joined.
+**28. How do you tell whether you are dealing with one mind or several?** We count minds by bodies, and bodies can be split or joined.
 
 - How many minds can one brain hold?
-- Can a group of people have one mind, besides the minds of its members?
+- Can a group of people have a mind of its own, as well as each member's mind?
 
-**29. Can a group be a someone in its own right, besides its members?** It decides and acts, but there's nowhere for it to be going on for the group itself.
+**29. Can a group be somebody in its own right, as well as its members?** It decides and acts, but there's nowhere for it to be going on for the group itself.
 
-- Can a group of people have one mind, besides the minds of its members?
+- Can a group of people have a mind of its own, as well as each member's mind?
 - Can a group be to blame when none of its members is?
 
-**30. Can something that is all about how it seems to someone, like pain or red, be there with nobody it seems that way to?** Take away the seeming and it's unclear what is left to go on.
+**30. Can there be pain that nobody feels, or a look of red that nobody sees?** Take away the seeming and it's unclear what is left to go on.
 
 - Can there be a pain that nobody feels?
 - Is a tomato still red when nobody is looking?
 
-**31. What are things like when nobody is experiencing them?** Any way of finding out is a way of experiencing.
+**31. When nobody sees, hears or touches a thing, is it still there, and is it still the way it looked?** Any way of finding out is a way of experiencing.
 
 - How do I know there is a world outside my own experience?
-- Could a description from nobody's point of view take in everything that is real?
+- If you described the world without saying how it looks or feels to anyone, could you still cover everything that is real?
 - Is a tomato still red when nobody is looking?
 
-**32. How can I know about anything beyond my own experience?** Every check I could make is more of my own experience.
+**32. All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it?** Every check I could make is more of my own experience.
 
 - How do I know that anyone but me is conscious?
 - How do I know there is a world outside my own experience?
 - How do I know my memories are of things that happened?
-- Why expect the future to be like the past?
+- The sun has always risen. What good reason does that give me to think it will rise tomorrow?
 
-**33. How can I judge an experience I haven't lived through?** What I'd need in order to judge only comes with living it.
+**33. How can I tell how good or bad something would be to go through if I've never been through it?** What I'd need in order to judge only comes with living it.
 
 - Can I know what an experience will be like before I have it?
 - How can I choose something, like having a child, when I can't know what it's worth until I've chosen it?
 
-**34. Does consciousness begin all at once or bit by bit?** Being half conscious makes no sense, and a first moment looks arbitrary.
+**34. Does consciousness begin all at once or bit by bit, in a growing baby or in the history of life?** Being half conscious makes no sense, and a first moment looks arbitrary.
 
-- Does being conscious come in degrees?
-- How could the first experience ever come from things that don't experience anything?
+- Can one kind of creature be more conscious than another, or is it all or nothing?
+- Once, nothing in the world could feel anything. How could feeling ever have started?
 
-**35. Can a thought be about itself, or a noticing notice itself?** It would have to be on both ends at once.
+**35. Can a thought be about itself? Can I notice that I'm noticing, in one and the same act?** It would have to be on both ends at once.
 
-- If a feeling is conscious because I notice it, what makes the noticing conscious?
+- If I only really feel something when I notice it, do I also have to notice the noticing, and so on for ever?
 - Can a thought be about itself?
 
-**36. What makes a thought or a program stand for one thing, if it isn't just that someone takes it that way?** Anything can be read as standing for almost anything.
+**36. What makes a thought or a line of computer code about one thing and not another, if it isn't just that someone reads it that way?** Anything can be read as standing for almost anything.
 
-- What makes it true that a brain or a machine is running one program and not another?
-- When I think of Paris, what makes my thought about Paris and not about something else?
+- What decides which program a computer is running: the machine itself, or how we choose to describe it?
+- I'm thinking of Paris. What makes this thought about that city and not another place?
 
-**37. When every reason needs another, or every claim can be doubted, is there a place where that has to stop?** Stopping looks arbitrary, and never stopping leaves nothing standing.
+**37. If I keep asking "why?" about anything I believe, must I reach a point where there is no further reason?** Stopping looks arbitrary, and never stopping leaves nothing standing.
 
 - Is there anything I can't be wrong about?
 - If every reason needs another reason behind it, where does it end?
 
-**38. Is how things feel the only thing that can make them good or bad for someone?** Every clear case of bad is felt, except a few that won't go away.
+**38. Can something be good or bad for you apart from how it makes you feel?** Every clear case of bad is felt, except a few that won't go away.
 
 - Does something have to be conscious for it to matter how we treat it?
 - What makes pain bad?
-- Can something be bad for me if I never feel it or find out about it?
+- Can something be bad for me if I never hear of it and it never changes how my life feels?
 
-**39. Can something be bad for someone who never feels it, or isn't there any more?** There's a loss, and at no time anyone who is worse off.
+**39. Can something be bad for someone who never knows about it, or who has died?** There's a loss, and at no time anyone who is worse off.
 
-- Can something be bad for me if I never feel it or find out about it?
+- Can something be bad for me if I never hear of it and it never changes how my life feels?
 - Can you wrong someone who is dead?
-- Is it wrong to kill someone painlessly?
+- Is it wrong to kill someone who feels nothing and never knows it?
 
 **40. Can something matter if there is nobody it matters to?** We can only ask as someones, so we always bring one along.
 
 - Does something have to be conscious for it to matter how we treat it?
 - Can something matter even if it doesn't matter to anyone?
-- Does it matter whose pain it is?
+- If two pains are equally bad, does it matter whose they are?
 
 **41. Is pain bad because it hurts, or because we mind it?** The two nearly always come together, and either alone looks like enough.
 
 - What makes pain bad?
 - Could someone feel pain and not mind it?
-- Is pain always bad for whoever feels it?
+- Is being in pain always bad in itself, even when it does you good later?
 
 **42. Is there anything good about pain?** It's bad to have and useful to be able to have.
 
 - Would a world without pain be better?
-- Is pain always bad for whoever feels it?
+- Is being in pain always bad in itself, even when it does you good later?
 
-**43. Can what one creature feels count for more than what another feels?** It takes a scale that stands outside both.
+**43. Can one creature's pain matter more than another's?** It takes a scale that stands outside both.
 
-- Can one creature's suffering be weighed against another's?
-- If one creature can feel more than another, does that creature matter more?
+- Is there any way to tell whether one creature is suffering more than another?
+- If one creature can feel pain and pleasure more strongly than another, does that creature matter more?
 
 ## The 78 collapses both judges accepted
 
 **How can I tell whether anything other than me is conscious?**
 
-- 1. Does it feel like anything to be x?
-- 2. What gives me the right to say that anyone but me is conscious?
+- 1. Does x feel or experience anything at all?
+- 2. What good reason do I have to think that anyone but me is conscious?
 - *Where they part:* "It's built like me" is a good answer about a neighbour. For x it may be no help at all: x could be a squid or a machine.
 
-**How much can I tell from the outside about what x feels, if it feels anything?**
+**By watching and testing x, how much can I tell about what it feels, if it feels anything?**
 
-- 1. Does it feel like anything to be x?
-- 3. How much of what someone else feels can I find out from the outside?
+- 1. Does x feel or experience anything at all?
+- 3. How much can I find out about what someone else feels by watching, testing and asking them?
 - *Where they part:* "It has eyes and nerves, so there must be something" says that it's like something to be x. It doesn't say what being x is like. *(I had missed this one.)*
 
-**What could I see from the outside that would show that x feels something?**
+**What could x do that would show me it feels something?**
 
-- 1. Does it feel like anything to be x?
-- 5. What counts as evidence that something hurts?
+- 1. Does x feel or experience anything at all?
+- 5. What counts as evidence that a creature is in pain?
 - *Where they part:* "It never guards a wound" is evidence that x doesn't hurt. x might still see and taste, so there may be something it is like to be x. *(I had missed this one.)*
 
-**How can I get from what I see of someone to what they feel?**
+**I can only see how people look and act. How can that tell me what they feel?**
 
-- 2. What gives me the right to say that anyone but me is conscious?
-- 3. How much of what someone else feels can I find out from the outside?
+- 2. What good reason do I have to think that anyone but me is conscious?
+- 3. How much can I find out about what someone else feels by watching, testing and asking them?
 - *Where they part:* "They're made the way I am" is a reason to think that they feel something. It doesn't tell me what.
 
-**What can I see from the outside that counts as a sign of feeling?**
+**What can I see in a creature that is a sign that it feels something?**
 
-- 2. What gives me the right to say that anyone but me is conscious?
-- 5. What counts as evidence that something hurts?
+- 2. What good reason do I have to think that anyone but me is conscious?
+- 5. What counts as evidence that a creature is in pain?
 - *Where they part:* "It cries and flinches" is evidence of pain once I grant that it feels at all. It can't make me grant that.
 
-**How can my own experience tell me about anything that isn't part of it?**
+**All I ever have is what I see, hear and feel. How can that tell me about anyone else, or about a world outside my mind?**
 
-- 2. What gives me the right to say that anyone but me is conscious?
-- 32. How can I know about anything beyond my own experience?
+- 2. What good reason do I have to think that anyone but me is conscious?
+- 32. All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it?
 - *Where they part:* "Things push back" gives me stones and doors. Your feelings never push back at me like that.
 
 **How much can I ever know about what another person's experience is like?**
 
-- 3. How much of what someone else feels can I find out from the outside?
+- 3. How much can I find out about what someone else feels by watching, testing and asking them?
 - 4. Can one creature's feelings be compared with another's?
 - *Where they part:* "Their face shows that it hurts" gets some of it across, and still doesn't put it next to mine.
 
-**What can I see of someone that tells me what they feel?**
+**Can how someone looks and acts really tell me what they feel, and if so, which signs do?**
 
-- 3. How much of what someone else feels can I find out from the outside?
-- 5. What counts as evidence that something hurts?
+- 3. How much can I find out about what someone else feels by watching, testing and asking them?
+- 5. What counts as evidence that a creature is in pain?
 - *Where they part:* "What they say and what we measure, together" may show that it hurts, and not how.
 
 **Can I know what an experience is like in any way other than having it?**
 
-- 3. How much of what someone else feels can I find out from the outside?
+- 3. How much can I find out about what someone else feels by watching, testing and asking them?
 - 7. Can you know what an experience is like without having had it?
 - *Where they part:* "Yes, by imagining from something like it" may work for a sea I've never seen. For a creature nothing like me there's nothing to start from.
 
-**What does having an experience give you that looking on from outside can't?**
+**What do you know about pain from being in pain that you couldn't learn by studying people in pain?**
 
-- 3. How much of what someone else feels can I find out from the outside?
-- 8. What do I gain when I have an experience for the first time?
+- 3. How much can I find out about what someone else feels by watching, testing and asking them?
+- 8. When I first see red, what do I gain: a new fact, a new ability, or only the experience?
 - *Where they part:* "You learn to picture it and know it again" says what I gain from having it. It doesn't say how much of your experience I can reach without having it. *(I had missed this one.)*
 
-**Can someone who looks on from the outside ever find out how it feels?**
+**Can someone who watches a person in pain ever find out how that pain feels?**
 
-- 3. How much of what someone else feels can I find out from the outside?
-- 9. Does a full description of the world leave out how things feel?
+- 3. How much can I find out about what someone else feels by watching, testing and asking them?
+- 9. If science described everything in the world, would it have left out what pain feels like?
 - *Where they part:* "I can feel my way into a friend" gets me some of what my friend feels. It puts none of it into a description of the world. *(I had missed this one.)*
 
-**Can anyone outside ever get close enough to what I feel to set me right about it?**
+**Could someone else ever know my feelings well enough to correct me about them?**
 
-- 3. How much of what someone else feels can I find out from the outside?
+- 3. How much can I find out about what someone else feels by watching, testing and asking them?
 - 20. Who has the last word on what I feel?
 - *Where they part:* "They can learn a lot from my face and voice" says how much others can get. It doesn't say who is right when what they find and what I say disagree. *(I had missed this one.)*
 
-**How far can I get into an experience I haven't had?**
+**How well can I know what something feels like if I've never felt it?**
 
-- 3. How much of what someone else feels can I find out from the outside?
-- 33. How can I judge an experience I haven't lived through?
+- 3. How much can I find out about what someone else feels by watching, testing and asking them?
+- 33. How can I tell how good or bad something would be to go through if I've never been through it?
 - *Where they part:* "Go and live it yourself" would let me judge a life I haven't tried. It wouldn't tell me what living it is like for you. *(I had missed this one.)*
 
-**What would it take for your feeling and mine to be the same?**
+**What has to be true for you and me to be having the same kind of feeling?**
 
 - 4. Can one creature's feelings be compared with another's?
-- 15. What makes a feeling in your body the same feeling as one in mine?
+- 15. What has to be true for you and me to be having the same kind of feeling?
 - *Where they part:* "They do the same job in us" could make them the same feeling, and not tell us which of us has it worse.
 
-**How can I weigh two experiences when I can't have had both?**
+**How can I compare two experiences when I can't go through both of them?**
 
 - 4. Can one creature's feelings be compared with another's?
-- 33. How can I judge an experience I haven't lived through?
+- 33. How can I tell how good or bad something would be to go through if I've never been through it?
 - *Where they part:* "Ask someone who has been through both" helps me judge a job I've never done. Nobody has lived two people's lives, so it can't compare their feelings. *(I had missed this one.)*
 
-**Is there one scale for what is felt in two lives?**
+**Can we measure one person's feelings against another's?**
 
 - 4. Can one creature's feelings be compared with another's?
-- 43. Can what one creature feels count for more than what another feels?
+- 43. Can one creature's pain matter more than another's?
 - *Where they part:* "Yes, and this one hurts more" compares them. It doesn't show that this one counts for more.
 
-**Do feelings themselves make any difference to what we say and do?**
+**If our feelings were different but our brains worked just the same, would we say or do anything differently?**
 
-- 6. If our feelings differed and nothing ever showed it, would we still mean the same by our words for them?
-- 13. If our feelings were taken away, would anything happen differently?
+- 6. Suppose red looks to you the way green looks to me, and nobody could ever tell. Would we still mean the same thing by "red"?
+- 13. If we stopped feeling anything but our brains went on working just as before, would we act any differently?
 - *Where they part:* "Words mean what we use them for" says that we'd still mean the same if our feelings differed. It doesn't say whether I'd still pull my hand from the fire if I felt nothing. *(I had missed this one.)*
 
-**What would make your feeling and mine the same?**
+**What has to be true for you and me to be having the same kind of feeling?**
 
-- 6. If our feelings differed and nothing ever showed it, would we still mean the same by our words for them?
-- 15. What makes a feeling in your body the same feeling as one in mine?
+- 6. Suppose red looks to you the way green looks to me, and nobody could ever tell. Would we still mean the same thing by "red"?
+- 15. What has to be true for you and me to be having the same kind of feeling?
 - *Where they part:* "We use the word alike" can make the words mean the same, and leaves the feelings free to differ.
 
-**What does having an experience give that nothing else does?**
+**What do you get from feeling something yourself that you can't get any other way?**
 
 - 7. Can you know what an experience is like without having had it?
-- 8. What do I gain when I have an experience for the first time?
+- 8. When I first see red, what do I gain: a new fact, a new ability, or only the experience?
 - *Where they part:* "A knack, not a fact" says what you gain. It leaves open whether you could get the knack some other way.
 
-**Can how something feels be given to someone who hasn't felt it?**
+**Can you get someone to know what a feeling is like if they have never had it?**
 
 - 7. Can you know what an experience is like without having had it?
-- 9. Does a full description of the world leave out how things feel?
+- 9. If science described everything in the world, would it have left out what pain feels like?
 - *Where they part:* "Yes, with enough imagination" would get you there without having it, and still not put it in the description.
 
-**How can I know about what I haven't lived?**
+**How can I know what something is like if I haven't been through it myself?**
 
 - 7. Can you know what an experience is like without having had it?
-- 33. How can I judge an experience I haven't lived through?
+- 33. How can I tell how good or bad something would be to go through if I've never been through it?
 - *Where they part:* "Ask those who have" may be enough to choose by, and not enough to know what it's like.
 
-**When I first feel something, do I get something that no description had?**
+**When I feel something for the first time, do I get anything that no description could have given me?**
 
-- 8. What do I gain when I have an experience for the first time?
-- 9. Does a full description of the world leave out how things feel?
+- 8. When I first see red, what do I gain: a new fact, a new ability, or only the experience?
+- 9. If science described everything in the world, would it have left out what pain feels like?
 - *Where they part:* "Only a knack" means that no fact was left out, though the description still didn't give me what I gained.
 
 **What am I missing about an experience until I've lived through it?**
 
-- 8. What do I gain when I have an experience for the first time?
-- 33. How can I judge an experience I haven't lived through?
+- 8. When I first see red, what do I gain: a new fact, a new ability, or only the experience?
+- 33. How can I tell how good or bad something would be to go through if I've never been through it?
 - *Where they part:* "The feel of it, and nothing else can give you that" says what I gain by having it. It doesn't tell me how to judge before I have it. *(I had missed this one.)*
 
-**Once everything that can be said from the outside has been said, does that take in the feelings too?**
+**If you described everything about a person that others can see or measure, would you have described their feelings too?**
 
-- 9. Does a full description of the world leave out how things feel?
-- 10. If all the physical facts are fixed, does that fix how things feel too?
+- 9. If science described everything in the world, would it have left out what pain feels like?
+- 10. If two people's bodies and brains were exactly the same, would they have to feel the same things?
 - *Where they part:* "They're settled by the facts, but not spelled out in them" lets the facts settle everything and the description still leave something out.
 
-**Is a feeling something more than everything else there is to tell about someone?**
+**If you knew everything about someone's body and what they do, would you still have to be told what they feel?**
 
-- 9. Does a full description of the world leave out how things feel?
-- 11. Could someone's feelings be missing while everything else about them stayed the same?
+- 9. If science described everything in the world, would it have left out what pain feels like?
+- 11. Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all?
 - *Where they part:* "It always comes with the rest, but no words can hold it" means that the feeling couldn't be missing. The description would still leave it out. *(I had missed this one.)*
 
-**When you've told everything a feeling does, have you told everything about it?**
+**If you knew what causes a feeling and everything it makes people do, would you know all about that feeling?**
 
-- 9. Does a full description of the world leave out how things feel?
-- 14. Is a feeling nothing more than what it does to us?
+- 9. If science described everything in the world, would it have left out what pain feels like?
+- 14. Is a feeling nothing more than the changes it makes to how we act and think?
 - *Where they part:* "A feeling is just what it does, but words can't give you the feel" says what a feeling is. The description still leaves something out. *(I had missed this one.)*
 
-**Could a complete list of facts leave out something that only I can find out about myself?**
+**Could someone know every fact in the world and still not know something that I know about myself, such as how my pain feels?**
 
-- 9. Does a full description of the world leave out how things feel?
-- 24. Is there more to being me than all the facts about me?
+- 9. If science described everything in the world, would it have left out what pain feels like?
+- 24. If I read a complete list of facts about everyone, would I still have to find out which one is me?
 - *Where they part:* "Yes, how it feels" fills the gap about feelings. Add every feeling to the list and it still doesn't say which of these people is me.
 
-**If the physical facts are all in place, does the feeling have to be there?**
+**If two people had exactly the same body and brain, down to the last atom, would they have to feel the same?**
 
-- 10. If all the physical facts are fixed, does that fix how things feel too?
-- 11. Could someone's feelings be missing while everything else about them stayed the same?
+- 10. If two people's bodies and brains were exactly the same, would they have to feel the same things?
+- 11. Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all?
 - *Where they part:* "There has to be some feeling, but not this one" rules out the missing feeling, and still leaves the facts not settling which.
 
-**Is there anything other than the feeling itself that guarantees that it's there?**
+**Is there anything a body could have or do that would mean it must be feeling something?**
 
-- 10. If all the physical facts are fixed, does that fix how things feel too?
-- 12. If something does everything that pain does, is that enough for it to hurt?
+- 10. If two people's bodies and brains were exactly the same, would they have to feel the same things?
+- 12. If something in a creature has the same causes and effects as pain, must the creature be hurting?
 - *Where they part:* "Only the right stuff doing it" lets the physical facts settle it while the doing alone doesn't.
 
 **Is a feeling something more than what goes on in the body?**
 
-- 10. If all the physical facts are fixed, does that fix how things feel too?
-- 14. Is a feeling nothing more than what it does to us?
+- 10. If two people's bodies and brains were exactly the same, would they have to feel the same things?
+- 14. Is a feeling nothing more than the changes it makes to how we act and think?
 - *Where they part:* "What the body is made of matters" lets the physical facts settle how things feel. It means that a feeling isn't just what it does. *(I had missed this one.)*
 
-**Could everything that usually goes with a feeling go on without the feeling?**
+**Could someone have all the usual signs and effects of pain but not be in pain?**
 
-- 11. Could someone's feelings be missing while everything else about them stayed the same?
-- 12. If something does everything that pain does, is that enough for it to hurt?
+- 11. Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all?
+- 12. If something in a creature has the same causes and effects as pain, must the creature be hurting?
 - *Where they part:* "A stand-in could, an exact copy couldn't" lets something do all that a pain does without hurting, and still rules out an exact copy that feels nothing.
 
-**Could our feelings disappear and leave everything else as it was?**
+**Could everyone stop feeling anything at all, and still go on talking and acting exactly as before?**
 
-- 11. Could someone's feelings be missing while everything else about them stayed the same?
-- 13. If our feelings were taken away, would anything happen differently?
+- 11. Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all?
+- 13. If we stopped feeling anything but our brains went on working just as before, would we act any differently?
 - *Where they part:* "They're one and the same" rules out the missing feeling. Then there's also nothing that could be taken away to see what changes.
 
-**Is a feeling something extra, besides everything else that goes on in us?**
+**Is a feeling something extra, or just part of what goes on in the body?**
 
-- 11. Could someone's feelings be missing while everything else about them stayed the same?
-- 14. Is a feeling nothing more than what it does to us?
+- 11. Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all?
+- 14. Is a feeling nothing more than the changes it makes to how we act and think?
 - *Where they part:* "The feeling is the living brain itself" means that it can't be missing when the brain is there. It doesn't make the feeling the same as what it does. *(I had missed this one.)*
 
-**Could everything I say and do go on without anyone here being conscious?**
+**Could I say and do everything I do without being conscious?**
 
-- 11. Could someone's feelings be missing while everything else about them stayed the same?
-- 21. Could it be me who isn't conscious, without my knowing it?
+- 11. Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all?
+- 21. Could I not be conscious, and not know it?
 - *Where they part:* "No, because here I am" shows that I'm not such a one. It doesn't show that there couldn't be one.
 
-**Does the hurting do anything that couldn't be done without it?**
+**Pain makes us pull away and take care. Could our bodies do all that without the pain hurting?**
 
-- 12. If something does everything that pain does, is that enough for it to hurt?
-- 13. If our feelings were taken away, would anything happen differently?
+- 12. If something in a creature has the same causes and effects as pain, must the creature be hurting?
+- 13. If we stopped feeling anything but our brains went on working just as before, would we act any differently?
 - *Where they part:* "In me it does the work, but something else could do it" means I'd be different without it, and something else might do it all and not hurt.
 
-**Is there more to a feeling than the job it does?**
+**Is there more to fear than what sets it off and what it makes us do?**
 
-- 12. If something does everything that pain does, is that enough for it to hurt?
-- 14. Is a feeling nothing more than what it does to us?
+- 12. If something in a creature has the same causes and effects as pain, must the creature be hurting?
+- 14. Is a feeling nothing more than the changes it makes to how we act and think?
 - *Where they part:* "The job always brings the feeling, as fire brings heat" makes the doing enough, and still leaves them two things.
 
-**Does what a feeling does make it the feeling it is?**
+**Is fear fear because of what it makes us do, or because of how it feels?**
 
-- 12. If something does everything that pain does, is that enough for it to hurt?
-- 15. What makes a feeling in your body the same feeling as one in mine?
+- 12. If something in a creature has the same causes and effects as pain, must the creature be hurting?
+- 15. What has to be true for you and me to be having the same kind of feeling?
 - *Where they part:* "Same job, same feeling" says when two feelings match. It doesn't show that the job alone brings any feeling with it.
 
-**What must something be like to count as a pain?**
+**What does a feeling have to be like for us to call it pain?**
 
-- 12. If something does everything that pain does, is that enough for it to hurt?
-- 16. What could you take away from a pain and still have a pain?
+- 12. If something in a creature has the same causes and effects as pain, must the creature be hurting?
+- 16. What could a pain lose and still be a pain? Could it stop being unpleasant, for example?
 - *Where they part:* "It has to hurt" says what can't be taken away. It leaves open whether all the rest could ever go on without it.
 
 **Is a feeling something more than what it makes us do?**
 
-- 13. If our feelings were taken away, would anything happen differently?
-- 14. Is a feeling nothing more than what it does to us?
+- 13. If we stopped feeling anything but our brains went on working just as before, would we act any differently?
+- 14. Is a feeling nothing more than the changes it makes to how we act and think?
 - *Where they part:* "No, they're one thing" lets the feeling do plenty, and leaves nothing to take away.
 
-**Is there anything to a feeling besides what it does?**
+**Is there more to fear than what sets it off and what it makes us do?**
 
-- 14. Is a feeling nothing more than what it does to us?
-- 15. What makes a feeling in your body the same feeling as one in mine?
+- 14. Is a feeling nothing more than the changes it makes to how we act and think?
+- 15. What has to be true for you and me to be having the same kind of feeling?
 - *Where they part:* "No, but what does it matters too" could be why my ache isn't an octopus's, though each is only something a body does.
 
-**Is a pain anything more than what it does to us?**
+**Is a pain anything more than the changes it makes to how we act and think?**
 
-- 14. Is a feeling nothing more than what it does to us?
-- 16. What could you take away from a pain and still have a pain?
+- 14. Is a feeling nothing more than the changes it makes to how we act and think?
+- 16. What could a pain lose and still be a pain? Could it stop being unpleasant, for example?
 - *Where they part:* "They're one thing" explains why the parts come together. It can't explain people who say it hurts and doesn't bother them.
 
-**What makes a feeling that feeling, say a pain and not an itch?**
+**What makes one feeling a pain and another an itch?**
 
-- 15. What makes a feeling in your body the same feeling as one in mine?
-- 16. What could you take away from a pain and still have a pain?
+- 15. What has to be true for you and me to be having the same kind of feeling?
+- 16. What could a pain lose and still be a pain? Could it stop being unpleasant, for example?
 - *Where they part:* "How it feels" tells me what I couldn't lose from my own pain. It doesn't help me say whether yours is the same.
 
-**When someone is in pain but doesn't mind it, what has gone missing?**
+**Some people say they feel pain but it doesn't bother them. What does ordinary pain have that theirs doesn't?**
 
-- 16. What could you take away from a pain and still have a pain?
+- 16. What could a pain lose and still be a pain? Could it stop being unpleasant, for example?
 - 41. Is pain bad because it hurts, or because we mind it?
 - *Where they part:* "The badness goes when the minding goes" says what makes pain bad. It doesn't say whether what's left is still a pain. *(I had missed this one.)*
 
-**Can my view of my own feelings be off?**
+**Can I be wrong about my own feelings?**
 
-- 17. How wrong can I be about my own experience?
+- 17. How wrong can I be about what I'm seeing and feeling right now?
 - 18. When I look at my own feelings, do I see them as they are?
 - *Where they part:* "Yes, looking changes them" explains how I miss what was there before. I could still be right about what's there now.
 
-**Can there be things in my experience that I haven't noticed?**
+**Can I be seeing or feeling something right now without noticing it?**
 
-- 17. How wrong can I be about my own experience?
+- 17. How wrong can I be about what I'm seeing and feeling right now?
 - 19. Can I feel something without noticing it?
 - *Where they part:* "Yes, like the hum I only notice when it stops" shows that I can miss a feeling, and not that I can take one for another.
 
-**Could I be wrong about what I feel, and who could tell me so?**
+**Can I be wrong about what I feel, and if so, could anyone else know better?**
 
-- 17. How wrong can I be about my own experience?
+- 17. How wrong can I be about what I'm seeing and feeling right now?
 - 20. Who has the last word on what I feel?
 - *Where they part:* "Yes, sometimes" admits that I can be wrong. It doesn't give anyone else the last word.
 
-**How wrong can I be about what I feel, and about whether I feel at all?**
+**Can I be wrong about what I'm feeling? Can I even be wrong that I'm feeling anything?**
 
-- 17. How wrong can I be about my own experience?
-- 21. Could it be me who isn't conscious, without my knowing it?
+- 17. How wrong can I be about what I'm seeing and feeling right now?
+- 21. Could I not be conscious, and not know it?
 - *Where they part:* "About which feeling, yes" still leaves it certain that there's something.
 
 **Can a feeling be any different from how it seems to me?**
 
-- 17. How wrong can I be about my own experience?
-- 30. Can something that is all about how it seems to someone, like pain or red, be there with nobody it seems that way to?
+- 17. How wrong can I be about what I'm seeing and feeling right now?
+- 30. Can there be pain that nobody feels, or a look of red that nobody sees?
 - *Where they part:* "I can take an itch for a pain" shows that I can be wrong. But it still seemed some way to me, so it doesn't show that a feeling can go on when it seems so to nobody. *(I had missed this one.)*
 
 **When I notice a feeling, was it already there, or does the noticing make it?**
@@ -551,10 +551,10 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 - 20. Who has the last word on what I feel?
 - *Where they part:* "I see them badly, but nobody else sees them at all" leaves me the last word. It also admits that I don't see them as they are. *(I had missed this one.)*
 
-**Can I trust what I find when I look at my own feelings?**
+**When I try to work out what I'm feeling, can I trust the answer I come up with?**
 
 - 18. When I look at my own feelings, do I see them as they are?
-- 21. Could it be me who isn't conscious, without my knowing it?
+- 21. Could I not be conscious, and not know it?
 - *Where they part:* "Even seeming to feel is feeling" shows that I feel something. It doesn't show that I see the feeling as it is. *(I had missed this one.)*
 
 **If I honestly say that I feel nothing, can there still be a feeling there?**
@@ -563,153 +563,153 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 - 20. Who has the last word on what I feel?
 - *Where they part:* "Yes, an ache can go on while I'm busy" shows that a feeling can go unnoticed. It doesn't say who is right when I do pay attention and others still say I've got it wrong. *(I had missed this one.)*
 
-**Can there be a feeling that nobody is having, or a colour that nobody is seeing?**
+**Can there be a feeling that nobody notices, or a colour that nobody sees?**
 
 - 19. Can I feel something without noticing it?
-- 30. Can something that is all about how it seems to someone, like pain or red, be there with nobody it seems that way to?
+- 30. Can there be pain that nobody feels, or a look of red that nobody sees?
 - *Where they part:* "Yes, they have it and aren't attending" works for a feeling. It's no help with red once everyone has left.
 
-**Is there someone who has the feelings, or are there only the feelings?**
+**When I feel something, am I something apart from the feeling, or is there just the feeling?**
 
 - 22. Does every feeling have to belong to someone?
-- 23. A stone has features and I have experiences. Is there also an owner, besides what is owned?
+- 23. Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
 - *Where they part:* "There are only the things, and no owner" is easy to say about a stone and its features. A pain with nobody in pain is hard to call a pain.
 
-**Can a feeling be there without anyone feeling it?**
+**Could there be a feeling that wasn't anyone's?**
 
 - 22. Does every feeling have to belong to someone?
-- 30. Can something that is all about how it seems to someone, like pain or red, be there with nobody it seems that way to?
+- 30. Can there be pain that nobody feels, or a look of red that nobody sees?
 - *Where they part:* "Yes, as what it would look like to someone" keeps the tomato red. There's no such thing as an ache waiting in an empty room.
 
-**Besides everything I have and go through, is there also a me that it all belongs to?**
+**I have a body, thoughts and feelings. Am I something apart from all of them?**
 
-- 23. A stone has features and I have experiences. Is there also an owner, besides what is owned?
-- 24. Is there more to being me than all the facts about me?
+- 23. Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
+- 24. If I read a complete list of facts about everyone, would I still have to find out which one is me?
 - *Where they part:* "Yes, a bare something that has it all" gives an owner. A bare something is the same in everyone, so it can't say which one is me.
 
-**Is there more to a thing than all its features put together?**
+**If you take away a thing's colour, shape, weight and every other feature, is there anything left?**
 
-- 23. A stone has features and I have experiences. Is there also an owner, besides what is owned?
-- 25. Can two things have all the same features and still be two things?
+- 23. Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
+- 25. Could there be two things with no difference between them at all?
 - *Where they part:* "They're in different places" is enough to make two alike things two, with no owner behind the features.
 
-**Is there more to a thing than everything it has?**
+**If you take away a thing's colour, shape, weight and every other feature, is there anything left?**
 
-- 23. A stone has features and I have experiences. Is there also an owner, besides what is owned?
-- 26. Is there more to a thing than everything that makes it up?
+- 23. Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
+- 26. Is a table anything more than everything it's made of?
 - *Where they part:* "Yes, the way its parts hang together" makes it more than its parts. But that's one more thing it has, and not the one that has it.
 
-**Besides one experience after another, is there also someone having them?**
+**Am I someone who has my experiences, or am I just the run of experiences itself?**
 
-- 23. A stone has features and I have experiences. Is there also an owner, besides what is owned?
-- 27. What makes someone the same person over time?
+- 23. Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
+- 27. I've changed a lot since I was five. What makes that child and me one and the same person?
 - *Where they part:* "No, only experiences tied together" says that nobody stands behind them. It doesn't say what ties yesterday's to today's and makes them one person's. *(I had missed this one.)*
 
-**Are my experiences held together by someone who has them, or only by ties between them?**
+**What makes all my experiences mine: that one person has them all, or just the way they link up with each other, through memory for example?**
 
-- 23. A stone has features and I have experiences. Is there also an owner, besides what is owned?
-- 28. What makes something one mind and not several?
+- 23. Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
+- 28. How do you tell whether you are dealing with one mind or several?
 - *Where they part:* "Only by ties" says that nobody stands behind them. It doesn't say which ties make one mind here and not two. *(I had missed this one.)*
 
-**If you've listed all of a thing's features, have you said which thing it is?**
+**If two things could match in every way, would a full description tell you which one it was about?**
 
-- 24. Is there more to being me than all the facts about me?
-- 25. Can two things have all the same features and still be two things?
+- 24. If I read a complete list of facts about everyone, would I still have to find out which one is me?
+- 25. Could there be two things with no difference between them at all?
 - *Where they part:* "Where it is" tells two alike balls apart. Knowing where two copies of me are standing doesn't tell me which one I am.
 
-**When you've listed everything that goes into something, is anything left over?**
+**If you list all the parts of a thing and how they fit together, have you left anything out?**
 
-- 24. Is there more to being me than all the facts about me?
-- 26. Is there more to a thing than everything that makes it up?
+- 24. If I read a complete list of facts about everyone, would I still have to find out which one is me?
+- 26. Is a table anything more than everything it's made of?
 - *Where they part:* "No, a thing is its parts put together the right way" does for a table. A perfect copy of me has the same parts put together the same way, and it doesn't say why that isn't me. *(I had missed this one.)*
 
-**What makes a certain person me?**
+**Of all the people in the world, one is me. What makes that one me?**
 
-- 24. Is there more to being me than all the facts about me?
-- 27. What makes someone the same person over time?
+- 24. If I read a complete list of facts about everyone, would I still have to find out which one is me?
+- 27. I've changed a lot since I was five. What makes that child and me one and the same person?
 - *Where they part:* "They carry on from who I was" says who is the same person over time. It doesn't say why one of those people is me.
 
-**Is there more to a thing than everything that goes into it?**
+**Is a thing, such as a clock, anything more than what goes into it?**
 
-- 25. Can two things have all the same features and still be two things?
-- 26. Is there more to a thing than everything that makes it up?
+- 25. Could there be two things with no difference between them at all?
+- 26. Is a table anything more than everything it's made of?
 - *Where they part:* "Yes, how it's put together" makes a thing more than its parts. Two things put together alike are still two.
 
-**If two things are exactly alike, what makes this one this one and not the other?**
+**If two things are exactly alike, what makes them two different things?**
 
-- 25. Can two things have all the same features and still be two things?
-- 27. What makes someone the same person over time?
+- 25. Could there be two things with no difference between them at all?
+- 27. I've changed a lot since I was five. What makes that child and me one and the same person?
 - *Where they part:* "Its own past" tells me from a copy made yesterday. It can't tell apart two things that are alike in their pasts too.
 
-**Is a thing its parts, or something the parts carry?**
+**Is a ship just its parts, or a pattern that the parts keep up?**
 
-- 26. Is there more to a thing than everything that makes it up?
-- 27. What makes someone the same person over time?
-- *Where they part:* "What they carry" makes a thing more than its parts. Two could carry it on at once, and they can't both be the same one.
+- 26. Is a table anything more than everything it's made of?
+- 27. I've changed a lot since I was five. What makes that child and me one and the same person?
+- *Where they part:* "A pattern" makes a ship more than its planks. But two ships could keep up the same pattern at once, and they can't both be the same ship.
 
-**Is there more to a group than its members?**
+**Is a group a thing in its own right, or just the people in it?**
 
-- 26. Is there more to a thing than everything that makes it up?
-- 29. Can a group be a someone in its own right, besides its members?
+- 26. Is a table anything more than everything it's made of?
+- 29. Can a group be somebody in its own right, as well as its members?
 - *Where they part:* "Yes, the way it's organised" makes a group more than a crowd. It doesn't show that the group itself is somebody.
 
-**What makes many parts, or many moments, add up to one person?**
+**What makes all the parts of my body, and all the days of my life, belong to one person?**
 
-- 27. What makes someone the same person over time?
-- 28. What makes something one mind and not several?
+- 27. I've changed a lot since I was five. What makes that child and me one and the same person?
+- 28. How do you tell whether you are dealing with one mind or several?
 - *Where they part:* "Remembering" ties my days together. Two halves of a brain can share all their memories and still be two.
 
-**What makes many parts add up to one person?**
+**What makes many cells and many thoughts belong to one person, and not to a crowd?**
 
-- 28. What makes something one mind and not several?
-- 29. Can a group be a someone in its own right, besides its members?
+- 28. How do you tell whether you are dealing with one mind or several?
+- 29. Can a group be somebody in its own right, as well as its members?
 - *Where they part:* "They share everything as it happens" could make two halves of a brain one. By that test no group would ever be one.
 
-**What is left of things when nobody is there to experience them?**
+**If nobody could see, hear or feel, what would objects still be like?**
 
-- 30. Can something that is all about how it seems to someone, like pain or red, be there with nobody it seems that way to?
-- 31. What are things like when nobody is experiencing them?
+- 30. Can there be pain that nobody feels, or a look of red that nobody sees?
+- 31. When nobody sees, hears or touches a thing, is it still there, and is it still the way it looked?
 - *Where they part:* "The shapes stay and the colours go" says what's there. It doesn't say whether something that is all seeming could ever stay.
 
-**Can I know anything about what nobody is experiencing?**
+**Can I know what the world is like where nobody is seeing or feeling it?**
 
-- 31. What are things like when nobody is experiencing them?
-- 32. How can I know about anything beyond my own experience?
+- 31. When nobody sees, hears or touches a thing, is it still there, and is it still the way it looked?
+- 32. All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it?
 - *Where they part:* "Something must be there to explain what I experience" gets me to a world beyond, and says little about what it's like.
 
-**Can a reason or a thought hold itself up, with nothing else behind it?**
+**Can a belief give its own reason, or a thought be about itself?**
 
-- 35. Can a thought be about itself, or a noticing notice itself?
-- 37. When every reason needs another, or every claim can be doubted, is there a place where that has to stop?
+- 35. Can a thought be about itself? Can I notice that I'm noticing, in one and the same act?
+- 37. If I keep asking "why?" about anything I believe, must I reach a point where there is no further reason?
 - *Where they part:* "Yes, some things are plain in themselves" may stop the asking for reasons. It doesn't show how a thought could be about itself.
 
-**Can anything be bad for me that I never feel?**
+**Can something be bad for me if it never changes how my life feels?**
 
-- 38. Is how things feel the only thing that can make them good or bad for someone?
-- 39. Can something be bad for someone who never feels it, or isn't there any more?
+- 38. Can something be good or bad for you apart from how it makes you feel?
+- 39. Can something be bad for someone who never knows about it, or who has died?
 - *Where they part:* "Yes, it goes against what I want" covers a betrayal I never hear of. Once I'm gone there's nobody left who wants anything.
 
-**Can something be good or bad only if it's good or bad for someone?**
+**For something to be good or bad, does it have to be good or bad for someone?**
 
-- 38. Is how things feel the only thing that can make them good or bad for someone?
+- 38. Can something be good or bad for you apart from how it makes you feel?
 - 40. Can something matter if there is nobody it matters to?
 - *Where they part:* "It takes someone who cares, not someone who feels it" allows harm that is never felt. It still means that nothing matters unless it matters to somebody.
 
-**What is it about how things feel that can make them bad?**
+**What is it about the way pain feels that makes it bad?**
 
-- 38. Is how things feel the only thing that can make them good or bad for someone?
+- 38. Can something be good or bad for you apart from how it makes you feel?
 - 41. Is pain bad because it hurts, or because we mind it?
 - *Where they part:* "It's the minding" says what's bad about pain. But I can mind things I never feel, so it reaches further than feelings.
 
-**Is there more to good and bad than how something feels at the time?**
+**Can something be good or bad for reasons that have nothing to do with how it ever feels to anyone?**
 
-- 38. Is how things feel the only thing that can make them good or bad for someone?
+- 38. Can something be good or bad for you apart from how it makes you feel?
 - 42. Is there anything good about pain?
 - *Where they part:* "Yes, it warns us" makes pain good for something. If it only spares us worse feelings, feelings may still be all that counts.
 
-**Can something be bad if there is nobody there for it to be bad for?**
+**If no person or animal existed, could anything be bad?**
 
-- 39. Can something be bad for someone who never feels it, or isn't there any more?
+- 39. Can something be bad for someone who never knows about it, or who has died?
 - 40. Can something matter if there is nobody it matters to?
 - *Where they part:* "It's bad for the person they were" works for the dead. A world that never had anyone in it doesn't even have that.
 
@@ -721,63 +721,63 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 ## Only one judge accepted (29)
 
-- Does it feel like anything to be x? / If all the physical facts are fixed, does that fix how things feel too? → Once I know all about what x is made of and does, is it settled whether x feels?
-- Does it feel like anything to be x? / If something does everything that pain does, is that enough for it to hurt? → Is doing all the right things enough for x to feel?
-- Does it feel like anything to be x? / Could it be me who isn't conscious, without my knowing it? → If saying so proves nothing, what does show that there is an inside?
-- Does it feel like anything to be x? / Can a group be a someone in its own right, besides its members? → Is there anyone there for it to be like something?
-- What gives me the right to say that anyone but me is conscious? / Could someone's feelings be missing while everything else about them stayed the same? → Does anything I can see guarantee an inside?
-- What gives me the right to say that anyone but me is conscious? / If something does everything that pain does, is that enough for it to hurt? → When someone does everything a feeling person does, what more do I need before I can say they feel?
-- What gives me the right to say that anyone but me is conscious? / Could it be me who isn't conscious, without my knowing it? → How do I know there's an inside, when acting as if there were would look the same?
-- How much of what someone else feels can I find out from the outside? / How can I know about anything beyond my own experience? → How far past my own experience can I get?
-- Can one creature's feelings be compared with another's? / If our feelings differed and nothing ever showed it, would we still mean the same by our words for them? → If nobody can put two feelings side by side, is there anything in calling them the same?
-- What counts as evidence that something hurts? / Could someone's feelings be missing while everything else about them stayed the same? → Could everything that counts as a sign of hurting be there without the hurt?
-- What counts as evidence that something hurts? / If something does everything that pain does, is that enough for it to hurt? → If something does all that a hurting thing does, does that show that it hurts?
-- What counts as evidence that something hurts? / If our feelings were taken away, would anything happen differently? → Does hurting leave any mark that only hurting could leave?
-- What counts as evidence that something hurts? / Who has the last word on what I feel? → Whose word settles what is felt?
-- If our feelings differed and nothing ever showed it, would we still mean the same by our words for them? / Does a full description of the world leave out how things feel? → Do our words ever get hold of how things feel, or only of what shows?
-- If our feelings differed and nothing ever showed it, would we still mean the same by our words for them? / Could someone's feelings be missing while everything else about them stayed the same? → If how things feel could change or vanish with nothing else changing, would that make any difference?
-- If our feelings differed and nothing ever showed it, would we still mean the same by our words for them? / Is a feeling nothing more than what it does to us? → Is 'pain' the name of a feel, or of whatever does pain's work?
-- If our feelings differed and nothing ever showed it, would we still mean the same by our words for them? / What makes a thought or a program stand for one thing, if it isn't just that someone takes it that way? → What fixes that something means this and not that?
-- Can you know what an experience is like without having had it? / If all the physical facts are fixed, does that fix how things feel too? → If I knew every fact about the body, would I know how it feels without having felt it?
-- What do I gain when I have an experience for the first time? / If all the physical facts are fixed, does that fix how things feel too? → If I knew every fact about the body, would I still learn something by having the feeling?
-- Does a full description of the world leave out how things feel? / If something does everything that pain does, is that enough for it to hurt? → When you have told everything that a pain does, have you told that it hurts?
-- Does a full description of the world leave out how things feel? / If our feelings were taken away, would anything happen differently? → Is the story of what happens complete without the feelings in it?
-- If all the physical facts are fixed, does that fix how things feel too? / If our feelings were taken away, would anything happen differently? → With everything in the body fixed, is the feeling fixed too, or is it an extra that could come and go?
-- If our feelings were taken away, would anything happen differently? / Could it be me who isn't conscious, without my knowing it? → If there were nothing inside me, would anything be different, even what I say about myself?
-- What could you take away from a pain and still have a pain? / Can I feel something without noticing it? → What can a feeling lose, its being noticed for one, and still be that feeling?
-- When I look at my own feelings, do I see them as they are? / Can something that is all about how it seems to someone, like pain or red, be there with nobody it seems that way to? → Can a feeling be other than how it seems?
-- When I look at my own feelings, do I see them as they are? / Can a thought be about itself, or a noticing notice itself? → Can the one who looks also be what is looked at?
-- How can I know about anything beyond my own experience? / How can I judge an experience I haven't lived through? → How can what I've lived through guide me about what I haven't?
-- What makes a thought or a program stand for one thing, if it isn't just that someone takes it that way? / When every reason needs another, or every claim can be doubted, is there a place where that has to stop? → If each thing rests on another, what does the first one rest on?
+- Does x feel or experience anything at all? / If two people's bodies and brains were exactly the same, would they have to feel the same things? → Once I know all about what x is made of and does, is it settled whether x feels?
+- Does x feel or experience anything at all? / If something in a creature has the same causes and effects as pain, must the creature be hurting? → Is doing all the right things enough for x to feel?
+- Does x feel or experience anything at all? / Could I not be conscious, and not know it? → If saying so proves nothing, what does show that there is an inside?
+- Does x feel or experience anything at all? / Can a group be somebody in its own right, as well as its members? → Is there anyone there for it to be like something?
+- What good reason do I have to think that anyone but me is conscious? / Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all? → Does anything I can see guarantee an inside?
+- What good reason do I have to think that anyone but me is conscious? / If something in a creature has the same causes and effects as pain, must the creature be hurting? → When someone does everything a feeling person does, what more do I need before I can say they feel?
+- What good reason do I have to think that anyone but me is conscious? / Could I not be conscious, and not know it? → How do I know there's an inside, when acting as if there were would look the same?
+- How much can I find out about what someone else feels by watching, testing and asking them? / All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it? → How far past my own experience can I get?
+- Can one creature's feelings be compared with another's? / Suppose red looks to you the way green looks to me, and nobody could ever tell. Would we still mean the same thing by "red"? → If nobody can put two feelings side by side, is there anything in calling them the same?
+- What counts as evidence that a creature is in pain? / Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all? → Could everything that counts as a sign of hurting be there without the hurt?
+- What counts as evidence that a creature is in pain? / If something in a creature has the same causes and effects as pain, must the creature be hurting? → If something does all that a hurting thing does, does that show that it hurts?
+- What counts as evidence that a creature is in pain? / If we stopped feeling anything but our brains went on working just as before, would we act any differently? → Does hurting leave any mark that only hurting could leave?
+- What counts as evidence that a creature is in pain? / Who has the last word on what I feel? → Whose word settles what is felt?
+- Suppose red looks to you the way green looks to me, and nobody could ever tell. Would we still mean the same thing by "red"? / If science described everything in the world, would it have left out what pain feels like? → Do our words ever get hold of how things feel, or only of what shows?
+- Suppose red looks to you the way green looks to me, and nobody could ever tell. Would we still mean the same thing by "red"? / Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all? → If how things feel could change or vanish with nothing else changing, would that make any difference?
+- Suppose red looks to you the way green looks to me, and nobody could ever tell. Would we still mean the same thing by "red"? / Is a feeling nothing more than the changes it makes to how we act and think? → Is 'pain' the name of a feel, or of whatever does pain's work?
+- Suppose red looks to you the way green looks to me, and nobody could ever tell. Would we still mean the same thing by "red"? / What makes a thought or a line of computer code about one thing and not another, if it isn't just that someone reads it that way? → What fixes that something means this and not that?
+- Can you know what an experience is like without having had it? / If two people's bodies and brains were exactly the same, would they have to feel the same things? → If I knew every fact about the body, would I know how it feels without having felt it?
+- When I first see red, what do I gain: a new fact, a new ability, or only the experience? / If two people's bodies and brains were exactly the same, would they have to feel the same things? → If I knew every fact about the body, would I still learn something by having the feeling?
+- If science described everything in the world, would it have left out what pain feels like? / If something in a creature has the same causes and effects as pain, must the creature be hurting? → When you have told everything that a pain does, have you told that it hurts?
+- If science described everything in the world, would it have left out what pain feels like? / If we stopped feeling anything but our brains went on working just as before, would we act any differently? → Is the story of what happens complete without the feelings in it?
+- If two people's bodies and brains were exactly the same, would they have to feel the same things? / If we stopped feeling anything but our brains went on working just as before, would we act any differently? → With everything in the body fixed, is the feeling fixed too, or is it an extra that could come and go?
+- If we stopped feeling anything but our brains went on working just as before, would we act any differently? / Could I not be conscious, and not know it? → If there were nothing inside me, would anything be different, even what I say about myself?
+- What could a pain lose and still be a pain? Could it stop being unpleasant, for example? / Can I feel something without noticing it? → What can a feeling lose, its being noticed for one, and still be that feeling?
+- When I look at my own feelings, do I see them as they are? / Can there be pain that nobody feels, or a look of red that nobody sees? → Can a feeling be other than how it seems?
+- When I look at my own feelings, do I see them as they are? / Can a thought be about itself? Can I notice that I'm noticing, in one and the same act? → Can the one who looks also be what is looked at?
+- All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it? / How can I tell how good or bad something would be to go through if I've never been through it? → How can what I've lived through guide me about what I haven't?
+- What makes a thought or a line of computer code about one thing and not another, if it isn't just that someone reads it that way? / If I keep asking "why?" about anything I believe, must I reach a point where there is no further reason? → If each thing rests on another, what does the first one rest on?
 - Is pain bad because it hurts, or because we mind it? / Is there anything good about pain? → What exactly is bad about pain?
 
 ## I linked these, and neither judge did (20)
 
-- Can you know what an experience is like without having had it? / How can I know about anything beyond my own experience? → How can what I've experienced tell me about what I haven't?
-- Does a full description of the world leave out how things feel? / What are things like when nobody is experiencing them? → What is left of the world when every point of view is taken out?
-- If all the physical facts are fixed, does that fix how things feel too? / What makes a feeling in your body the same feeling as one in mine? → How alike do two bodies have to be to feel alike?
-- If all the physical facts are fixed, does that fix how things feel too? / Is there more to a thing than everything that makes it up? → Once the parts and how they're put together are fixed, is everything fixed?
-- If all the physical facts are fixed, does that fix how things feel too? / What makes a thought or a program stand for one thing, if it isn't just that someone takes it that way? → Do the physical facts settle everything about a thing?
-- Could someone's feelings be missing while everything else about them stayed the same? / Can two things have all the same features and still be two things? → Can there be a difference when every difference we could name is gone?
-- If something does everything that pain does, is that enough for it to hurt? / Can a group be a someone in its own right, besides its members? → If something does everything that a someone does, is there someone there?
-- If our feelings were taken away, would anything happen differently? / Is there anything good about pain? → What does the hurting add that a painless warning wouldn't?
-- How wrong can I be about my own experience? / When every reason needs another, or every claim can be doubted, is there a place where that has to stop? → Is there anything I can just see to be so, with nothing behind it?
-- When I look at my own feelings, do I see them as they are? / What are things like when nobody is experiencing them? → Can I find out what something is like when I'm not looking?
+- Can you know what an experience is like without having had it? / All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it? → How can what I've experienced tell me about what I haven't?
+- If science described everything in the world, would it have left out what pain feels like? / When nobody sees, hears or touches a thing, is it still there, and is it still the way it looked? → What is left of the world when every point of view is taken out?
+- If two people's bodies and brains were exactly the same, would they have to feel the same things? / What has to be true for you and me to be having the same kind of feeling? → How alike do two bodies have to be to feel alike?
+- If two people's bodies and brains were exactly the same, would they have to feel the same things? / Is a table anything more than everything it's made of? → Once the parts and how they're put together are fixed, is everything fixed?
+- If two people's bodies and brains were exactly the same, would they have to feel the same things? / What makes a thought or a line of computer code about one thing and not another, if it isn't just that someone reads it that way? → Do the physical facts settle everything about a thing?
+- Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all? / Could there be two things with no difference between them at all? → Can there be a difference when every difference we could name is gone?
+- If something in a creature has the same causes and effects as pain, must the creature be hurting? / Can a group be somebody in its own right, as well as its members? → If something does everything that a someone does, is there someone there?
+- If we stopped feeling anything but our brains went on working just as before, would we act any differently? / Is there anything good about pain? → What does the hurting add that a painless warning wouldn't?
+- How wrong can I be about what I'm seeing and feeling right now? / If I keep asking "why?" about anything I believe, must I reach a point where there is no further reason? → Is there anything I can just see to be so, with nothing behind it?
+- When I look at my own feelings, do I see them as they are? / When nobody sees, hears or touches a thing, is it still there, and is it still the way it looked? → Can I find out what something is like when I'm not looking?
 - Can I feel something without noticing it? / Does every feeling have to belong to someone? → Can a feeling be there with nobody there for it?
-- Can I feel something without noticing it? / Can a thought be about itself, or a noticing notice itself? → Does a feeling need something else to notice it?
-- Who has the last word on what I feel? / Could it be me who isn't conscious, without my knowing it? → Is my own word enough for what goes on inside me?
+- Can I feel something without noticing it? / Can a thought be about itself? Can I notice that I'm noticing, in one and the same act? → Does a feeling need something else to notice it?
+- Who has the last word on what I feel? / Could I not be conscious, and not know it? → Is my own word enough for what goes on inside me?
 - Does every feeling have to belong to someone? / Can something matter if there is nobody it matters to? → Does a someone come built in?
-- Is there more to a thing than everything that makes it up? / What makes something one mind and not several? → What turns many into one?
-- Can something that is all about how it seems to someone, like pain or red, be there with nobody it seems that way to? / Can something matter if there is nobody it matters to? → Is it there anyway, or only for someone?
-- What are things like when nobody is experiencing them? / Can something matter if there is nobody it matters to? → What would be left if there were nobody?
-- How can I know about anything beyond my own experience? / When every reason needs another, or every claim can be doubted, is there a place where that has to stop? → What can I lean on, if everything I lean on needs holding up?
-- How can I judge an experience I haven't lived through? / Can what one creature feels count for more than what another feels? → How can lives be weighed by someone who has lived only one of them?
-- Can something matter if there is nobody it matters to? / Can what one creature feels count for more than what another feels? → Is there any side from which everyone's good and bad can be seen together?
+- Is a table anything more than everything it's made of? / How do you tell whether you are dealing with one mind or several? → What turns many into one?
+- Can there be pain that nobody feels, or a look of red that nobody sees? / Can something matter if there is nobody it matters to? → Is it there anyway, or only for someone?
+- When nobody sees, hears or touches a thing, is it still there, and is it still the way it looked? / Can something matter if there is nobody it matters to? → What would be left if there were nobody?
+- All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it? / If I keep asking "why?" about anything I believe, must I reach a point where there is no further reason? → What can I lean on, if everything I lean on needs holding up?
+- How can I tell how good or bad something would be to go through if I've never been through it? / Can one creature's pain matter more than another's? → How can lives be weighed by someone who has lived only one of them?
+- Can something matter if there is nobody it matters to? / Can one creature's pain matter more than another's? → Is there any side from which everyone's good and bad can be seen together?
 
 ## Why some obvious collapses fail
 
-- What makes a feeling in your body the same feeling as one in mine? / What makes someone the same person over time? "What makes this the same as that?" fits both by accident of the word. One is about two feelings of one kind, the other about one person at two times.
-- Can one creature's feelings be compared with another's? / How can I know about anything beyond my own experience? Both are shut in with one's own experience, but a comparison would still be missing if I could get out.
-- Is a feeling nothing more than what it does to us? / Can two things have all the same features and still be two things? "Are these two or one?" fits both, and an answer about feelings says nothing about two alike balls.
-- What makes something one mind and not several? / Does consciousness begin all at once or bit by bit? "How many?" and "since when?" share only that we'd like a sharp answer.
-- Can a group be a someone in its own right, besides its members? / Can something be bad for someone who never feels it, or isn't there any more? A group and the dead both lack anyone feeling it now, but only the dead ever did.
+- What has to be true for you and me to be having the same kind of feeling? / I've changed a lot since I was five. What makes that child and me one and the same person? "What makes this the same as that?" fits both by accident of the word. One is about two feelings of one kind, the other about one person at two times.
+- Can one creature's feelings be compared with another's? / All I ever have to go on is what I see, hear and feel. How can that tell me what there is beyond it? Both are shut in with one's own experience, but a comparison would still be missing if I could get out.
+- Is a feeling nothing more than the changes it makes to how we act and think? / Could there be two things with no difference between them at all? "Are these two or one?" fits both, and an answer about feelings says nothing about two alike balls.
+- How do you tell whether you are dealing with one mind or several? / Does consciousness begin all at once or bit by bit, in a growing baby or in the history of life? "How many?" and "since when?" share only that we'd like a sharp answer.
+- Can a group be somebody in its own right, as well as its members? / Can something be bad for someone who never knows about it, or who has died? A group and the dead both lack anyone feeling it now, but only the dead ever did.

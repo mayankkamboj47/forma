@@ -14,7 +14,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Damage, flinching and complaint can each happen without hurting, and hurting without them.
 - **Starting question**
 
-## 3. Is x aware that it is in pain?
+## 3. When x is in pain, does x know that it is?
 
 - **Assumes:** There is an x in there to do the noticing.
 - **Why it's hard:** We can't say whether the noticing is added to the pain or is part of it.
@@ -26,7 +26,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Facts can be told to anyone, but this seems available only from inside.
 - **Starting question**
 
-## 5. Does being conscious come in degrees?
+## 5. Can one kind of creature be more conscious than another, or is it all or nothing?
 
 - **Assumes:** The question is about the world, not about where we choose to use the word.
 - **Why it's hard:** It's hard to picture being only a little bit conscious, yet everything that consciousness depends on changes gradually.
@@ -56,7 +56,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Each side can redescribe the other's best example: the pain stopped, or it went unnoticed.
 - **Found from 2** by *under*: It assumes pain has to be felt.
 
-## 10. When you and I are both in pain, do we feel the same thing?
+## 10. If you and I had exactly the same injury, would it feel the same to you as it does to me?
 
 - **Assumes:** Two people's feelings can be compared.
 - **Why it's hard:** Every comparison goes through words and behaviour, which would match either way.
@@ -74,7 +74,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Saying how it feels doesn't yet say why that is a reason to stop it.
 - **Found from 2** by *stake*: A yes is supposed to be a reason to act.
 
-## 13. Is there a me who has my experiences, or are there only the experiences?
+## 13. Am I someone who has my experiences, or am I just the experiences themselves?
 
 - **Assumes:** Having a feature is different from being the thing that has it.
 - **Why it's hard:** Looking inside turns up experiences and never their owner, yet the looking seems to need one.
@@ -86,13 +86,13 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** If they are separate they can come apart; if they aren't, it's unclear what the judgement adds.
 - **Found from 3** by *nudge*: Change 'aware' to 'right'.
 
-## 15. If a feeling is conscious because I notice it, what makes the noticing conscious?
+## 15. If I only really feel something when I notice it, do I also have to notice the noticing, and so on for ever?
 
 - **Assumes:** Whatever makes something conscious must be conscious itself.
 - **Why it's hard:** Every answer either repeats the question or stops somewhere that looks arbitrary.
 - **Found from 3** by *turn*: Suppose awareness is what makes it felt.
 
-## 16. If I knew every physical fact about colour, would I learn anything by seeing red?
+## 16. Suppose I had never seen colour but knew all the science about it. Would I learn anything new when I first saw something red?
 
 - **Assumes:** Learning is picking up a new fact.
 - **Why it's hard:** Something plainly changes on first seeing it, but the list of facts was meant to be complete.
@@ -110,13 +110,13 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Every check I could run is more experience.
 - **Found from 4** by *turn*: Run it backwards, from inside to outside.
 
-## 19. Could a description from nobody's point of view take in everything that is real?
+## 19. If you described the world without saying how it looks or feels to anyone, could you still cover everything that is real?
 
 - **Assumes:** Reality is something one description could cover.
 - **Why it's hard:** Leaving out the point of view is what makes it objective, and may also be what it's missing.
 - **Found from 4** by *stake*: If it can't be told, no telling is complete.
 
-## 20. When something is a borderline case, like a man who is almost bald, is the world unclear or only our word for it?
+## 20. Some men are neither clearly bald nor clearly not. Is it only the word "bald" that is loose, or is there really no fact about it?
 
 - **Assumes:** Words and world can be told apart at the edges.
 - **Why it's hard:** Any sharp line looks invented, and without one small steps lead to absurdity.
@@ -128,7 +128,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Counting bodies, streams of experience and reports can give different numbers.
 - **Found from 5** by *nudge*: Change 'how much' to 'how many'.
 
-## 22. How could the first experience ever come from things that don't experience anything?
+## 22. Once, nothing in the world could feel anything. How could feeling ever have started?
 
 - **Assumes:** There was a time without experience.
 - **Why it's hard:** Rearranging the parts only seems to explain more arrangement.
@@ -152,7 +152,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Both mistakes are costly, and there are no agreed odds.
 - **Found from 6** by *stake*: I have to act before I know.
 
-## 26. Does being able to imagine something show that it is possible?
+## 26. If I can imagine something without contradicting myself, does that show that it could be real?
 
 - **Assumes:** What is possible doesn't depend on us.
 - **Why it's hard:** We find out what is possible mostly by imagining, so there is little to check imagining against.
@@ -164,7 +164,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** The copy has everything I could point to as mine, yet there are two of us.
 - **Found from 7** by *nudge*: Change 'nothing inside' to 'not me'.
 
-## 28. When I pull my hand from a flame, does the pain do anything, or does my body do it all?
+## 28. When I'm in pain and act on it, is it the hurting that makes me act, or only what goes on in my nerves?
 
 - **Assumes:** The feeling and the body are two things.
 - **Why it's hard:** The physical story seems to have no gaps, but it's absurd that pain plays no part in the scream.
@@ -176,19 +176,19 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Imagine a world with nobody in it, and we are still the ones judging it.
 - **Found from 8** by *under*: It assumes some things matter.
 
-## 30. Can something be bad for me if I never feel it or find out about it?
+## 30. Can something be bad for me if I never hear of it and it never changes how my life feels?
 
 - **Assumes:** There is a me for it to be bad for.
 - **Why it's hard:** Secret betrayal and death look like harms, yet there is no moment at which they hurt.
 - **Found from 8** by *nudge*: Change 'has no inside' to 'has one, but never finds out'.
 
-## 31. Can one creature's suffering be weighed against another's?
+## 31. Is there any way to tell whether one creature is suffering more than another?
 
 - **Assumes:** Sufferings have amounts on one scale.
 - **Why it's hard:** We weigh them all the time, but nobody stands in both places to read the scale.
 - **Found from 8** by *turn*: Suppose yes: then insides have to be weighed.
 
-## 32. What makes something a pain: how it feels, or what it does to us?
+## 32. What makes a feeling count as pain: how it feels, or what causes it and what it makes us do?
 
 - **Assumes:** One of these is the essential part.
 - **Why it's hard:** Ordinarily the two come together, so only strange cases could separate them.
@@ -212,7 +212,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** No single swap seems to matter, but all of them together seem to.
 - **Found from 11** by *nudge*: Change 'another creature' to 'me, after the stuff is swapped'.
 
-## 36. What makes it true that a brain or a machine is running one program and not another?
+## 36. What decides which program a computer is running: the machine itself, or how we choose to describe it?
 
 - **Assumes:** The pattern is in the process, not in our reading of it.
 - **Why it's hard:** With a loose enough reading, almost any process fits almost any pattern.
@@ -224,7 +224,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** An ought never turns up in the conclusion unless one was slipped into the premises.
 - **Found from 12** by *under*: It assumes badness is a kind of fact.
 
-## 38. Does it matter whose pain it is?
+## 38. If two pains are equally bad, does it matter whose they are?
 
 - **Assumes:** Pains come with owners.
 - **Why it's hard:** Mine has an obvious pull on me, but nothing in the pain itself mentions me.
@@ -236,19 +236,19 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** If they don't mind it we doubt that it's pain, yet some people report exactly that.
 - **Found from 12** by *turn*: Suppose the feeling is what's bad: then nobody could shrug it off.
 
-## 40. Is there more to a thing than all its features put together?
+## 40. If you take away a thing's colour, shape, weight and every other feature, is there anything left?
 
 - **Assumes:** Features can be listed apart from the thing.
 - **Why it's hard:** Strip the features away and nothing is left to be the thing, but a heap of features doesn't seem to be one thing.
 - **Found from 13** by *under*: It assumes an owner differs from what is owned.
 
-## 41. Are my choices up to me?
+## 41. Do I choose freely, or is what I do already settled by what came before?
 
 - **Assumes:** There is a me for them to be up to.
 - **Why it's hard:** Trace a choice back and it comes from things I didn't choose; cut the trail and it looks like chance.
 - **Found from 13** by *turn*: Suppose there is nobody: then who decides?
 
-## 42. When I think of Paris, what makes my thought about Paris and not about something else?
+## 42. I'm thinking of Paris. What makes this thought about that city and not another place?
 
 - **Assumes:** Thoughts point at things.
 - **Why it's hard:** Causes and resemblances link a thought to many things, and nothing in them picks out one.
@@ -278,13 +278,13 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** It has to exist already to be pointed at, but the pointing is all it consists in.
 - **Found from 15** by *turn*: Suppose the noticing notices itself.
 
-## 47. When I know how something feels, do I know a fact, or have I gained an ability?
+## 47. When I find out what pain feels like, do I learn a fact, or do I only become able to recognise and imagine pain?
 
 - **Assumes:** Knowing sorts neatly into facts and abilities.
 - **Why it's hard:** It seems true or false like a fact, but can't be passed on by telling.
 - **Found from 16** by *under*: It assumes that learning means getting a fact.
 
-## 48. Why expect the future to be like the past?
+## 48. The sun has always risen. What good reason does that give me to think it will rise tomorrow?
 
 - **Assumes:** The past is a sample of something larger.
 - **Why it's hard:** The best evidence that this works is that it has worked.
@@ -314,7 +314,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Each pain looks like something to remove, but much of what we value seems to need the chance of being hurt.
 - **Found by other walks:** A, B, C
 
-## 53. When is a whole something more than all its parts together?
+## 53. When do parts, put together, make something more than just those parts?
 
 - **Assumes:** A whole and its parts can be told apart.
 - **Why it's hard:** Everything the whole does seems to be done by the parts, yet none of them does it.
@@ -326,7 +326,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Being awake, feeling, noticing and thinking usually come together, so we rarely see whether they must.
 - **Found by other walks:** A, B
 
-## 55. Can a group of people have one mind, besides the minds of its members?
+## 55. Can a group of people have a mind of its own, as well as each member's mind?
 
 - **Assumes:** What makes a mind isn't tied to one body.
 - **Why it's hard:** Groups remember, decide and act, but it's hard to find anyone there apart from the members.
@@ -344,7 +344,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** Breaking a promise to the dead seems wrong, but there is nobody left for it to happen to.
 - **Found by other walks:** A, B
 
-## 58. Is it wrong to kill someone painlessly?
+## 58. Is it wrong to kill someone who feels nothing and never knows it?
 
 - **Assumes:** The wrong of killing could be something other than the hurt.
 - **Why it's hard:** It seems among the worst things we can do, yet there's no moment at which it's bad for them.
@@ -356,7 +356,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** I can only compare it with how it was unnoticed by noticing it.
 - **Found by other walks:** A, B
 
-## 60. If one creature can feel more than another, does that creature matter more?
+## 60. If one creature can feel pain and pleasure more strongly than another, does that creature matter more?
 
 - **Assumes:** Feeling comes in amounts, and so does mattering.
 - **Why it's hard:** Feeling seems to be why anyone matters, but ranking lives by it looks monstrous.
@@ -374,7 +374,7 @@ The first 49 are in the order the first walk found them. The rest were found by 
 - **Why it's hard:** If I were wrong, there would still seem to be something it's like to be wrong.
 - **Found by other walks:** A, B
 
-## 63. Is pain always bad for whoever feels it?
+## 63. Is being in pain always bad in itself, even when it does you good later?
 
 - **Assumes:** Bad for someone can differ from unpleasant to them.
 - **Why it's hard:** People choose pain and are glad of it, yet the pain itself doesn't seem to be what they are glad of.

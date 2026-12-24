@@ -10,7 +10,7 @@ No topics were chosen. The walk started from four questions:
 
 1. Is x conscious?
 2. Does x feel pain?
-3. Is x aware that it is in pain?
+3. When x is in pain, does x know that it is?
 4. What is it like to be a bat?
 
 Every problem was then opened in the order it was found, with the same four moves:

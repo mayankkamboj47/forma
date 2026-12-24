@@ -7,38 +7,38 @@ Computed from the links in `pairs.txt`, with no topic labels. These are the grou
 - 8. Does something have to be conscious for it to matter how we treat it?
 - 12. What makes pain bad?
 - 29. Can something matter even if it doesn't matter to anyone?
-- 30. Can something be bad for me if I never feel it or find out about it?
-- 38. Does it matter whose pain it is?
+- 30. Can something be bad for me if I never hear of it and it never changes how my life feels?
+- 38. If two pains are equally bad, does it matter whose they are?
 - 39. Could someone feel pain and not mind it?
 - 52. Would a world without pain be better?
 - 57. Can you wrong someone who is dead?
-- 58. Is it wrong to kill someone painlessly?
-- 63. Is pain always bad for whoever feels it?
+- 58. Is it wrong to kill someone who feels nothing and never knows it?
+- 63. Is being in pain always bad in itself, even when it does you good later?
 
 ## Cluster 2
 
 - 4. What is it like to be a bat?
-- 16. If I knew every physical fact about colour, would I learn anything by seeing red?
+- 16. Suppose I had never seen colour but knew all the science about it. Would I learn anything new when I first saw something red?
 - 17. Can I know what an experience will be like before I have it?
-- 19. Could a description from nobody's point of view take in everything that is real?
-- 47. When I know how something feels, do I know a fact, or have I gained an ability?
+- 19. If you described the world without saying how it looks or feels to anyone, could you still cover everything that is real?
+- 47. When I find out what pain feels like, do I learn a fact, or do I only become able to recognise and imagine pain?
 - 49. How can I choose something, like having a child, when I can't know what it's worth until I've chosen it?
 
 ## Cluster 3
 
 - 7. Could there be an exact physical copy of me that isn't conscious at all?
 - 11. Can creatures made of completely different stuff have the same feeling?
-- 28. When I pull my hand from a flame, does the pain do anything, or does my body do it all?
-- 32. What makes something a pain: how it feels, or what it does to us?
+- 28. When I'm in pain and act on it, is it the hurting that makes me act, or only what goes on in my nerves?
+- 32. What makes a feeling count as pain: how it feels, or what causes it and what it makes us do?
 - 50. Could something act exactly as if it had feelings, and feel nothing?
 
 ## Cluster 4
 
-- 13. Is there a me who has my experiences, or are there only the experiences?
+- 13. Am I someone who has my experiences, or am I just the experiences themselves?
 - 27. Would a perfect copy of me be me?
 - 35. If my parts were replaced one by one, when would I stop being me?
-- 40. Is there more to a thing than all its features put together?
-- 53. When is a whole something more than all its parts together?
+- 40. If you take away a thing's colour, shape, weight and every other feature, is there anything left?
+- 53. When do parts, put together, make something more than just those parts?
 
 ## Cluster 5
 
@@ -52,42 +52,42 @@ Computed from the links in `pairs.txt`, with no topic labels. These are the grou
 
 - 2. Does x feel pain?
 - 6. How do I know that anyone but me is conscious?
-- 10. When you and I are both in pain, do we feel the same thing?
+- 10. If you and I had exactly the same injury, would it feel the same to you as it does to me?
 - 24. How can the word "pain" mean the same for you and me if neither of us can feel the other's?
 
 ## Cluster 7
 
-- 3. Is x aware that it is in pain?
+- 3. When x is in pain, does x know that it is?
 - 9. Can there be a pain that nobody feels?
-- 15. If a feeling is conscious because I notice it, what makes the noticing conscious?
+- 15. If I only really feel something when I notice it, do I also have to notice the noticing, and so on for ever?
 - 33. Is a tomato still red when nobody is looking?
 
 ## Cluster 8
 
 - 18. How do I know there is a world outside my own experience?
 - 23. How do I know my memories are of things that happened?
-- 48. Why expect the future to be like the past?
+- 48. The sun has always risen. What good reason does that give me to think it will rise tomorrow?
 
 ## Cluster 9
 
 - 21. How many minds can one brain hold?
-- 55. Can a group of people have one mind, besides the minds of its members?
+- 55. Can a group of people have a mind of its own, as well as each member's mind?
 - 56. Can a group be to blame when none of its members is?
 
 ## Cluster 10
 
-- 5. Does being conscious come in degrees?
-- 22. How could the first experience ever come from things that don't experience anything?
+- 5. Can one kind of creature be more conscious than another, or is it all or nothing?
+- 22. Once, nothing in the world could feel anything. How could feeling ever have started?
 
 ## Cluster 11
 
-- 31. Can one creature's suffering be weighed against another's?
-- 60. If one creature can feel more than another, does that creature matter more?
+- 31. Is there any way to tell whether one creature is suffering more than another?
+- 60. If one creature can feel pain and pleasure more strongly than another, does that creature matter more?
 
 ## Cluster 12
 
-- 36. What makes it true that a brain or a machine is running one program and not another?
-- 42. When I think of Paris, what makes my thought about Paris and not about something else?
+- 36. What decides which program a computer is running: the machine itself, or how we choose to describe it?
+- 42. I'm thinking of Paris. What makes this thought about that city and not another place?
 
 ## Cluster 13
 
@@ -97,12 +97,12 @@ Computed from the links in `pairs.txt`, with no topic labels. These are the grou
 ## In no stable cluster
 
 - 1. Is x conscious?
-- 20. When something is a borderline case, like a man who is almost bald, is the world unclear or only our word for it?
+- 20. Some men are neither clearly bald nor clearly not. Is it only the word "bald" that is loose, or is there really no fact about it?
 - 25. How should I treat something when I can't tell whether it feels anything?
-- 26. Does being able to imagine something show that it is possible?
+- 26. If I can imagine something without contradicting myself, does that show that it could be real?
 - 34. If a difference could never show in any way, is it really a difference?
 - 37. How can facts about how things are tell us how they should be?
-- 41. Are my choices up to me?
+- 41. Do I choose freely, or is what I do already settled by what came before?
 - 46. Can a thought be about itself?
 - 51. Is suffering worse for someone who knows they are suffering?
 - 54. Is consciousness one thing, or several different things with the same name?
@@ -110,16 +110,16 @@ Computed from the links in `pairs.txt`, with no topic labels. These are the grou
 
 # Collapses that came up more than once
 
-**How can I check something I rely on, when every check already relies on it?** (3 pairs)
+**How can I check that something can be trusted, such as my memory, when every check already trusts it?** (3 pairs)
 
 - 18. How do I know there is a world outside my own experience?
 - 23. How do I know my memories are of things that happened?
-- 48. Why expect the future to be like the past?
+- 48. The sun has always risen. What good reason does that give me to think it will rise tomorrow?
 
-**What could you take away from a pain and still have a pain?** (2 pairs)
+**What could a pain lose and still be a pain? Could it stop being unpleasant, for example?** (2 pairs)
 
 - 9. Can there be a pain that nobody feels?
-- 32. What makes something a pain: how it feels, or what it does to us?
+- 32. What makes a feeling count as pain: how it feels, or what causes it and what it makes us do?
 - 39. Could someone feel pain and not mind it?
 
 **What supports the belief that all my other support rests on?** (2 pairs)
