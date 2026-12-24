@@ -15,3 +15,17 @@ What would break it: an agreed crossing into the main group that has nothing to 
 **The sides.** The two outsiders agree with each other on 161 of 162 questions, and with me on all but one: "How can I choose something when I can't know its worth until I've chosen it?" (49). I had put it with minds, and both say that it's about what matters. So there was one more agreed crossing than I counted, 17–49, and it has nothing to do with pain. It leads to 49 and no further, so the claim about the *main* group still stands.
 
 **Does climbing blur things?** Two guessers get a merged problem and 25 candidates, and have to pick the two it was made from. If level 3 merges are vaguer than level 1 merges, they'll be harder to trace back.
+
+## Result: can a merged problem be traced back?
+
+Two guessers, 26 merged problems from each level, 25 candidates each time. Getting both right by luck happens once in 300.
+
+| | Both right | Guesser was sure |
+|---|---|---|
+| Level 1 | 46 of 52 | 41 |
+| Level 2 | 40 of 52 | 36 |
+| Level 3 | 43 of 52 | 28 |
+
+In every one of the 156 guesses at least one of the two was right. So the merged problems at level 3 are **not** empty, and I was too quick to say that they were getting vague. What does fall is how sure the guessers are.
+
+This test has a soft spot. A merged problem can be easy to trace because it quietly names both halves ("a hurt or a harm that is nobody's"). That makes it traceable without making it one problem.
