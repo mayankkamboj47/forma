@@ -12,6 +12,8 @@ Round 0 is the 98 that two walkers marked when going back over the first 49 prob
 
 ## Round 1
 
-Two walkers roamed the whole core separately and made 111 leaps (`L1a.jsonl`) and 83 (`L1b.jsonl`). The user asked me to finish this run and then stop, so this is the last round for now, whatever it brings.
+Two walkers roamed the whole core separately and made 108 leaps (`L1a.jsonl`) and 83 (`L1b.jsonl`). The user asked me to finish this run and then stop, so this is the last round for now, whatever it brings.
 
 Written before the judges start: if either judge calls more than 2 of my 12 dull leaps interesting, that judge's bar is too low to mean anything. I expect them to find more of round 1 interesting than of round 0, because those walkers were free to go anywhere and were asked for spots that show something.
+
+How I'll decide, also written before the judges report (`score.py`): a leap stays if both judges find it interesting. If one of them says that another leap shows the same thing better, and that other one stays, this one goes.
