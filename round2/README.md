@@ -22,3 +22,18 @@ The first walk stopped in the middle of problem 17, with 32 problems found and n
 - Two outsiders sorted all 154 questions and agreed on every one: 49 about what matters, 105 about how things are. Their instructions put "worth believing" under what matters, which the earlier ones didn't, so questions about what to believe moved over (44 and 48 among the old ones), and 31 moved the other way.
 - Test 1 will be read with these sides. I'll also read it without the questions about what to believe: 44, 48, 88, 112, 140, 142, 144 and 151. If the two readings disagree, the claim depends on where that line is drawn and I'll say so.
 - The 25 old pairs that neither first judge accepted are ones I had linked, so they are near misses and not random pairs.
+
+## The random list: what the two judges said
+
+| | Crossings linked | Same side linked | Ratio |
+|---|---|---|---|
+| Judge J | 7 of 250 | 21 of 250 | 3.0 |
+| Judge K | 3 of 250 | 14 of 250 | 4.7 |
+| J, without what to believe | 4 of 210 | 19 of 232 | 4.3 |
+| K, without what to believe | 2 of 210 | 12 of 232 | 5.4 |
+
+**Test 1 held.** All four are over the 2 I had set. The counts are small, so the true ratio could be anywhere from about 1.5 up to 10 or more, and "about five times" was neater than the evidence.
+
+**Test 3 failed, by one pair.** Of 25 old links that both first judges accepted, J kept 21 and K kept 19, and I had said that fewer than 20 would mean trouble. Of 25 that one judge had accepted they kept 18 and 11, and of 25 near misses 1 and 0.
+
+But the test was badly made. I never asked how many a new judge would lose with the *old* wording. So before going on I'm running that: the same 575 pairs in the same order, with the old problems as the first judges read them, and two more judges. **Written before they start:** if they keep 23 or more of the 25 on average, the rewording is what lost the others, and the old verdicts have to be judged again. If they keep 21 or fewer, new judges lose that many anyway. In between, I can't tell.
