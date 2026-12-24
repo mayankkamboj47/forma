@@ -52,7 +52,9 @@ How pain comes in after that isn't settled. One of those two walks reaches it as
 
 **Pain sits where the two sides meet.** The most widely shared question about harm is "Can something be bad for me if I never find out?" Both judges link it to "What makes pain bad?", and that to "Could someone feel pain and not mind it?". From the side of 2 comes badness that may not hurt. From the side of consciousness comes hurting that may not be bad. In pain the two look like one thing.
 
-**Minding pain is the surest way from minds to what matters, but not the only one.** I had said it was the only way to the main group of questions about what matters, the one around "What makes pain bad?". Then I tried to break that, and it broke. ([hinge](hinge/README.md)) Four judges have now read every pair with one question on each side. If all four have to agree, five links cross, and only the ones through "Could someone feel pain and not mind it?" reach the main group. If three out of four is enough, there are two more ways in:
+**Minds and what matters barely touch.** Pairs of questions on the same side are linked about five times as often as pairs with one on each side. Two judges found that separately, on one shuffled list. ([hinge](hinge/README.md))
+
+**Minding pain is the surest way across, but not the only one.** I had said it was the only way to the main group of questions about what matters, the one around "What makes pain bad?". Then I tried to break that, and it broke. Of six judges, all six accept five links that cross, and only the ones through "Could someone feel pain and not mind it?" reach the main group. Five of the six accept two more ways in:
 
 - **Whose is it?** A perfect copy of me, and whether it matters whose pain it is: does being mine add anything when all else is the same? They part because "the one tied to this body over time is me" says who I am, and doesn't say why my pain should count for more than yours.
 - **Is it there without anyone?** A tomato with nobody looking, and mattering with nobody to matter to: is it there by itself, or only through someone? They part because "it would look red if we looked" keeps the tomato red. That we *would* care doesn't show that it matters now.
@@ -85,7 +87,7 @@ The collapses that both judges accept are problems too. So they were sorted into
 - *Consciousness has no clear edge.* Induction, free will and where reasons stop were the first reader's detours. They belong nearer to 2.
 - *From 2 you reach the one who does harm, from consciousness the one it happens to.* True of one walk, false of the next.
 - *Pain comes in as the reason anyone matters.* One walk of the two that could show it.
-- *Minding pain is the only way from minds to what matters.* True only when four judges out of four have to agree. With three out of four there are two other ways.
+- *Minding pain is the only way from minds to what matters.* True only if all six judges have to agree. Five of the six accept two other ways.
 - *From consciousness, felt harm outnumbers unfelt.* It failed in one of the two walks that tested it. Much of the pain in the first four walks came from having pain among the starting questions.
 
 ## Files
@@ -102,7 +104,7 @@ The collapses that both judges accept are problems too. So they were sorted into
 | [clusters.md](clusters.md) | groups computed from the links, and collapses that keep coming back |
 | `problems.jsonl`, `added.jsonl`, `walk.jsonl`, `pairs.txt`, `breaks.txt`, `failures.txt`, `blank_sample.txt`, `ladder.txt`, `ladder_again.txt` | the data; edit these |
 | [level2/](level2/README.md), [level3/](level3/README.md), [level4/](level4/README.md) | the collapses linked and judged again, level by level (`levels.py`, `sorting.py`) |
-| [hinge/](hinge/README.md) | tests meant to break the claim about minding pain |
+| [hinge/](hinge/README.md) | tests meant to break the claims about how minds and what matters connect |
 | [judges/](judges/README.md) | what the judges accepted, pair by pair |
 | `build.py`, `ladder.py`, `walks/compare.py` | check the data and write the pages (`pip install networkx`) |
 
@@ -110,5 +112,5 @@ The collapses that both judges accept are problems too. So they were sorted into
 
 - **The walkers weren't blind.** They could see some of the conversation this project came from, including the remark about 2 and pain. Several said so, and named steps where it may have pulled them towards pain or pushed them away.
 - **They are one kind of reader.** Every walker and judge is a version of Claude. What they all find may belong to the problems, or to what they have all read.
-- **How many ways across there are depends on how strict the judges are.** Five links cross if all four judges have to agree, 14 if three do, 38 if two do.
+- **How many links there are depends on the judge, and on the list the judge sees.** The same crossings did worse when ordinary pairs were mixed in. Comparisons inside one list are safer than counts.
 - **Much of the sorting is by one reader:** which problems count as the same at levels 2 and 3, and which harms count as felt.

@@ -60,3 +60,21 @@ The same warnings apply as before. The judges had looser patches, their passes c
 ## One more test: do the two sides really touch less?
 
 I also said that minds and what matters "barely touch", because 4 of 78 links cross. The new judges saw only crossings and a few controls, so their 38 can't be compared with anything. Two more judges now get 600 pairs in one shuffled list: the 50 crossings that either of the last two accepted, 150 of the other 718, and 400 pairs at random that stay on one side. The claim holds if pairs that stay on one side are linked at least twice as often as pairs that cross.
+
+**Result: it holds.** Pairs that stay on one side are linked about five times as often as pairs that cross.
+
+| | Stay on one side | Cross | How many times as often |
+|---|---|---|---|
+| Forwards judge | 17.0% | 3.5% | 4.8 (likely between 3.5 and 6.9) |
+| Backwards judge | 10.2% | 2.0% | 5.2 (likely between 3.2 and 9.6) |
+
+Neither accepted any of the 150 crossings that the last two judges had both refused. (`even.py`)
+
+**All six judges together** (the last two saw 200 of the 768 crossings, including every one that had a chance). At the top:
+
+- **Six of six:** the same five as before (10–31, 12–39, 17–49, 39–63, 55–56). Only the ones through 39 reach the main group.
+- **Five of six:** 13–38, 29–33, 37–48, 51–59 and 53–56. The first two lead into the main group, by *whose is it?* and *is it there without anyone?*
+
+So the two other ways in are nearly as well supported as the one through minding pain.
+
+**What a judge sees around a pair changes the verdict.** With mostly crossings in the list, two judges accepted 50 between them. With same-side pairs mixed in, two others kept 27 and 15 of those 50. Counts of links depend on the list as well as on the judge, so the comparison inside one list is the part to trust.
