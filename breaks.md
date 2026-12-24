@@ -8,75 +8,75 @@ Up to here it made no difference to anyone how we settled it.
 
 **1. Is x conscious?** / **2. Does x feel pain?**
 
-At a creature that sees colours and never hurts: the first answer is yes, the second is no, and it's unclear what we would owe it.
+Picture a creature that sees colours but never hurts. It is conscious, and it feels no pain. So "yes" to consciousness doesn't give you "yes" to pain.
 
 **2. Does x feel pain?** / **7. Could there be something physically just like me with nothing inside?**
 
-At the knife: I can leave the hollow twin as a puzzle. About this x I have to decide before I cut.
+I can leave the copy that feels nothing as a puzzle for another day. If x is an animal on the operating table, I have to decide before I cut.
 
 **2. Does x feel pain?** / **10. Is my pain the same feeling as yours?**
 
-At what to do: if x's pain is different from mine it still needs stopping. If there is none, it doesn't.
+If x feels a different pain from mine, x still needs help. If x feels no pain at all, it doesn't.
 
 **5. Does being conscious come in degrees?** / **20. When a case is borderline, is the vagueness in the world or in our words?**
 
-At the borderline case itself: it's nothing to a heap whether it counts as one.
+It makes no difference to a pile of sand whether we call it a heap. If a creature is on the edge of being conscious, it may make a difference to the creature.
 
 **6. How do I know anyone but me has an inside?** / **10. Is my pain the same feeling as yours?**
 
-At what to do: if your pain is different from mine I still owe you help. If it's missing, I don't.
+If your pain feels different from mine, I should still help you. If you feel nothing at all, there's nobody to help.
 
 **6. How do I know anyone but me has an inside?** / **18. How do I know there is anything outside my experience?**
 
-At being doubted: a table doesn't mind.
+If I wrongly doubt that the table is real, the table loses nothing. If I wrongly doubt that you feel, you can be hurt by it.
 
 **7. Could there be something physically just like me with nothing inside?** / **10. Is my pain the same feeling as yours?**
 
-At what is left: a swapped feeling can still hurt. A missing one can't.
+If your pain feels different from mine, it can still hurt you. If a copy of me has nothing inside, nothing hurts it.
 
 **10. Is my pain the same feeling as yours?** / **31. Can one creature's suffering be weighed against another's?**
 
-At the last dose: I can leave it open whether your pain is like mine, but not which of us gets the medicine.
+If two people are in pain and there's one dose of medicine, I have to decide who suffers more. I never have to decide whether their pains feel alike.
 
 **12. What makes pain bad?** / **37. How do we get from what is the case to what ought to be?**
 
-At the one who hurts: for them there seems to be no step at all between "this hurts" and "make it stop".
+If I'm the one in pain, "this hurts" already seems to be a reason to make it stop. With most other facts, "it is so" doesn't yet say what anyone ought to do.
 
 **12. What makes pain bad?** / **38. Does it matter whose pain it is?**
 
-At yours: the same thing may make both pains bad, and only one of them gets me out of my chair.
+Your pain and mine may be bad for exactly the same reason, and still only mine makes me jump out of my chair.
 
 **13. Is there someone who has my experiences, or only the experiences?** / **38. Does it matter whose pain it is?**
 
-At nobody: with no owners the pains still hurt, and "whose" drops out as a reason to ignore them.
+Suppose there are no owners, only pains. The pains still hurt, and I can no longer ignore one by saying that it isn't mine.
 
 **20. When a case is borderline, is the vagueness in the world or in our words?** / **35. If my parts were replaced one by one, when would I stop being me?**
 
-At the one being replaced: nobody asks the heap how it feels about the last grain.
+Take a heap of sand away grain by grain and it makes no difference to the heap when we stop calling it one. If I'm the one being replaced part by part, it makes a difference to me when I stop being there.
 
 **25. How should I treat something that might have an inside?** / **49. How can I choose something when I can't know its worth until I've chosen it?**
 
-At who pays: one mistake falls on somebody else, the other on me.
+If I wrongly decide that a crab feels nothing, the crab pays for it. If I choose the wrong career, I do.
 
 **27. Would a perfect copy of me be me?** / **38. Does it matter whose pain it is?**
 
-At the bed: I could care about the copy just as much and still want to know which bed I'll wake up in.
+I could care about my copy exactly as much as about myself, and still want to know which of us will wake up in this bed.
 
 **28. Does the feeling do anything, or does the body do it all?** / **41. Are my choices up to me?**
 
-At blame: if feelings do nothing, nobody is let off. If decisions do nothing, everybody may be.
+If feelings do nothing, people can still be blamed for what they do. If choices do nothing, it's hard to blame anyone.
 
 **29. Does anything matter apart from mattering to someone?** / **33. Is a tomato still red when nobody is looking?**
 
-At disagreement: if you see another colour I shrug. If cruelty looks fine to you I don't.
+If a tomato looks brown to you and red to me, I can let it go. If cruelty looks fine to you, I can't.
 
 **34. If a difference could never show up anywhere, is it a difference?** / **40. Is a thing anything over and above its features?**
 
-At letting go: I can stop believing in the bare thing at no cost. If I stop believing in the hidden feeling, someone may pay.
+If I stop believing that a stone is anything besides its features, nobody loses. If I stop believing in feelings that don't show, someone may be hurting and I'll ignore it.
 
 **35. If my parts were replaced one by one, when would I stop being me?** / **40. Is a thing anything over and above its features?**
 
-At the ship: it's all one to a ship whether it's the same ship.
+A ship doesn't care whether it's still the same ship after its planks are replaced. I do care whether I'll still be me.
 
 ## It shows, but only to one (10)
 
@@ -84,43 +84,43 @@ What shows to nobody else shows to whoever has it.
 
 **6. How do I know anyone but me has an inside?** / **34. If a difference could never show up anywhere, is it a difference?**
 
-At you: the difference does show up, for you.
+Whether you have an inside might never show up for me, but it shows up for you. So it isn't a difference that shows up nowhere.
 
 **7. Could there be something physically just like me with nothing inside?** / **34. If a difference could never show up anywhere, is it a difference?**
 
-At the first person: this difference does show up, for me and only for me.
+Nobody else could tell me from a copy with nothing inside. But the difference shows up for me, because I'm the one who feels something.
 
 **10. Is my pain the same feeling as yours?** / **34. If a difference could never show up anywhere, is it a difference?**
 
-At each side: my feeling shows to me and yours to you. Only the comparison shows to nobody.
+I know how my pain feels, and you know how yours feels. The only thing that nobody can see is how the two compare.
 
 **12. What makes pain bad?** / **31. Can one creature's suffering be weighed against another's?**
 
-At two people: how strongly it hurts lets me rank my own pains. Nobody feels both mine and yours to rank them.
+I can tell which of my own two pains is worse, because I feel both. Nobody feels both my pain and yours, so nobody can rank them that way.
 
 **13. Is there someone who has my experiences, or only the experiences?** / **40. Is a thing anything over and above its features?**
 
-At the stone: it has no view on whether it is more than its features. I seem to have one.
+A stone doesn't care whether it's more than its features, and nor do we. I seem to be here having my experiences, so "there's nobody, only the experiences" is much harder to accept.
 
 **19. Can a description from no particular point of view include everything real?** / **33. Is a tomato still red when nobody is looking?**
 
-At the looking itself: red can be moved off the tomato and into whoever sees it. How it looks to them has nobody further to be moved into.
+We can say that the tomato isn't really red, and that red is only how it looks to us. We can't say the same about how it looks to us, because there's nobody further back for it to be a look to.
 
 **19. Can a description from no particular point of view include everything real?** / **40. Is a thing anything over and above its features?**
 
-At complaining: a stone isn't around to say that something was left out.
+If a description of a stone leaves something out, the stone can't object. If a description of the world leaves out how I feel, I can.
 
 **24. How can 'pain' mean the same for you and me if neither can check?** / **34. If a difference could never show up anywhere, is it a difference?**
 
-At falling silent: a difference may drop out of all we say and still be felt by one of us.
+If your pain felt different from mine, the word "pain" would work just as well, so the word can ignore the difference. You would still feel what you feel.
 
 **28. Does the feeling do anything, or does the body do it all?** / **34. If a difference could never show up anywhere, is it a difference?**
 
-At the one who feels: a pain that does nothing still shows, to its owner.
+A pain might cause nothing at all, not even a wince. It would still show up for the one who feels it.
 
 **32. Is a state a pain because of how it feels or because of what it does?** / **34. If a difference could never show up anywhere, is it a difference?**
 
-At the owner: a feeling that makes no difference outside makes all the difference to whoever has it.
+A feeling might make no difference that anyone else could ever find. It would still make all the difference to whoever has it.
 
 ## One gets its answer and the other never does (7)
 
@@ -128,31 +128,31 @@ Something can come along, or I can go and get it. For the other there is nothing
 
 **4. What is it like to be a bat?** / **16. If I knew every physical fact about colour, would I learn anything by seeing red?**
 
-At the cure: I can go and see red, but I can't go and be a bat.
+If I've never seen red, I can go and look at something red. I can't go and be a bat.
 
 **4. What is it like to be a bat?** / **17. Can I know what an experience will be like before I have it?**
 
-At waiting: my own next experience will come and tell me. The bat's never will.
+If I wonder what skydiving will be like, I can jump and find out. I can never find out that way about being a bat.
 
 **6. How do I know anyone but me has an inside?** / **48. Why expect the future to be like the past?**
 
-At tomorrow: it comes and checks my guess. Your inside never does.
+If I expect the sun to rise, tomorrow will show whether I was right. If I think that you feel pain, no day will come that shows me your pain.
 
 **18. How do I know there is anything outside my experience?** / **34. If a difference could never show up anywhere, is it a difference?**
 
-At being found out: a grand deception could end tomorrow. A difference that can't show can't.
+If I'm living in a dream, I could wake up tomorrow, so that difference might still show. A difference that can never show up anywhere won't.
 
 **18. How do I know there is anything outside my experience?** / **48. Why expect the future to be like the past?**
 
-At tomorrow: every day gives the one a fresh chance to fail. Nothing does that for the other.
+If I expect the sun to rise tomorrow, tomorrow will show whether I was right. No day will ever come that shows me the world from outside my own experience.
 
 **23. How do I know my memories are of things that happened?** / **48. Why expect the future to be like the past?**
 
-At the check: tomorrow comes. Yesterday doesn't come back.
+A guess about tomorrow gets tested: wait a day and see. A memory of yesterday never does, because yesterday won't come back to be compared with it.
 
 **37. How do we get from what is the case to what ought to be?** / **48. Why expect the future to be like the past?**
 
-At tomorrow: it shows whether my prediction was right. Nothing arrives to show that my ought was.
+If I predict rain, tomorrow shows whether I was right. If I say that you ought to keep your promise, nothing ever happens that shows it.
 
 ## One stops where the other starts (7)
 
@@ -160,31 +160,31 @@ What settles the first is only the beginning of the second.
 
 **1. Is x conscious?** / **4. What is it like to be a bat?**
 
-At "yes": that ends the first question and only opens the second.
+Once we know that a bat is conscious, the question whether it is conscious is finished. What it's like to be one is still completely open.
 
 **1. Is x conscious?** / **5. Does being conscious come in degrees?**
 
-At the faintest flicker: enough to settle the first, while the second asks how faint.
+The faintest flicker of feeling is enough to make x conscious. It isn't enough to tell us whether there can be more or less of it.
 
 **1. Is x conscious?** / **21. How many conscious subjects can one brain hold?**
 
-At one: the first question stops there and the second has just started counting.
+If there's at least one conscious someone in this brain, the brain is conscious and that question is finished. How many there are is still open.
 
 **4. What is it like to be a bat?** / **6. How do I know anyone but me has an inside?**
 
-At the inside: the first grants from the start what the second hopes to reach.
+Asking what it's like to be a bat already takes for granted that the bat has an inside. Asking how I know that others have insides doesn't.
 
 **6. How do I know anyone but me has an inside?** / **44. When my report and the instruments disagree about my feeling, which wins?**
 
-At the patient: arguing over what they feel already grants that they feel.
+When the patient and the scanner disagree about what the patient feels, both sides already accept that the patient feels something. Doubting other minds doesn't accept even that.
 
 **13. Is there someone who has my experiences, or only the experiences?** / **21. How many conscious subjects can one brain hold?**
 
-At none: the second takes for granted that there is something to count.
+Perhaps there is nobody who has my experiences. Then asking how many somebodies are in this brain has nothing to count.
 
 **31. Can one creature's suffering be weighed against another's?** / **38. Does it matter whose pain it is?**
 
-At two equal pains: the first question is finished and the second is just starting.
+Suppose we knew that two people were in exactly the same amount of pain. The weighing would be done. Whether I may still put my own child first would be open.
 
 ## One can be mistaken and the other can't (5)
 
@@ -192,23 +192,23 @@ A thought can miss. A feeling is just there.
 
 **3. Is x aware that it is in pain?** / **14. Can I be wrong about what I am feeling right now?**
 
-At the kind of failure: missing a pain leaves me silent, mistaking one leaves me sure.
+If I'm in pain and don't notice, I say nothing about it. If I take one feeling for another, I say the wrong thing and am sure of it.
 
 **9. Can there be a pain that nobody feels?** / **14. Can I be wrong about what I am feeling right now?**
 
-At what I never judge: I could be right about every pain I consider and still have others.
+I could be right about every feeling I stop to think about, and still have pains I never notice.
 
 **15. If noticing makes a state conscious, what makes the noticing conscious?** / **46. Can a thought be about itself?**
 
-At contradiction: a thought about itself can say that it is false. A noticing can't.
+A thought about itself can lead to a contradiction, as in "this very thought is false". A feeling that notices itself doesn't.
 
 **36. What makes a physical process count as running one pattern and not another?** / **42. What makes a thought about one thing and not another?**
 
-At mistakes: a thought can be false. A process can't run the wrong pattern unless somebody wanted another.
+My thought that it's raining can be wrong all by itself. A machine is only running the wrong program if someone wanted a different one.
 
 **43. Is there anything I can't be wrong about?** / **45. If every reason needs a reason, where does justification stop?**
 
-At the stopping place: reasons might end at something I could still be wrong about.
+My reasons might come to an end at "I can see it", and I could still be wrong about what I see. So a place to stop doesn't have to be something I can't be wrong about.
 
 ## Two at once (3)
 
@@ -216,15 +216,15 @@ One allows a second just like the first. The other doesn't.
 
 **7. Could there be something physically just like me with nothing inside?** / **27. Would a perfect copy of me be me?**
 
-At the second body: the copy stands over there for everyone to see. What the hollow twin lacks shows to nobody.
+Everyone can see that my copy is a second body standing over there. If a copy had nothing inside, nobody could see that.
 
 **13. Is there someone who has my experiences, or only the experiences?** / **27. Would a perfect copy of me be me?**
 
-At the second one: the copy brings a rival. The first question comes up even when I'm alone.
+With a perfect copy there are two of us, and we can ask which one is me. Whether anyone has my experiences at all can be asked when I'm alone.
 
 **27. Would a perfect copy of me be me?** / **35. If my parts were replaced one by one, when would I stop being me?**
 
-At the rival: replaced bit by bit, I never have to face one.
+With a perfect copy, two people can both claim to be me. If my parts are replaced one by one, there's only ever one of me, so nobody else is making that claim.
 
 ## One is up to us and the other isn't (1)
 
@@ -232,7 +232,7 @@ We can decide how to count, read or name it. The other is what it is before we d
 
 **24. How can 'pain' mean the same for you and me if neither can check?** / **32. Is a state a pain because of how it feels or because of what it does?**
 
-At a creature with no words: pain can be what it is before anyone has a word for it.
+A baby can be in pain before it has any word for it. So what pain is doesn't have to wait for what the word means.
 
 ## No break found (1)
 
@@ -240,4 +240,4 @@ These may be one problem already.
 
 **3. Is x aware that it is in pain?** / **9. Can there be a pain that nobody feels?**
 
-No clear break. To split them you'd need a pain that is felt but not noticed, and whether there are any is the very thing in dispute.
+I couldn't find a clear place. To split them you'd need a pain that is felt but not noticed, and whether there are any is the very thing in dispute.

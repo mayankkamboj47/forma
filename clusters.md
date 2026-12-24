@@ -116,7 +116,7 @@ Computed from the links in `pairs.txt`, with no topic labels. These are the grou
 - 32. Is a state a pain because of how it feels or because of what it does?
 - 39. Could someone feel pain and not mind it?
 
-**How can I check a source when every check relies on it?** (3 pairs)
+**How can I check something I rely on, when every check already relies on it?** (3 pairs)
 
 - 18. How do I know there is anything outside my experience?
 - 23. How do I know my memories are of things that happened?

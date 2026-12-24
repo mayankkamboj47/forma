@@ -6,63 +6,63 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 
 **with 2. Does x feel pain?** (strong)
 
-- **One problem:** Is there any felt state of a given kind in x?
-- **They part:** At a creature that sees colours and never hurts: the first answer is yes, the second is no, and it's unclear what we would owe it.
-- **Price:** Grants that pain is always felt.
+- **One problem:** Does x feel anything, whether pain or something else?
+- **They part:** Picture a creature that sees colours but never hurts. It is conscious, and it feels no pain. So "yes" to consciousness doesn't give you "yes" to pain.
+- **Price:** It assumes that a pain is always felt. If there can be pains nobody feels, x could be in pain without being conscious.
 
 **with 4. What is it like to be a bat?** (strong)
 
 - **One problem:** What, if anything, is it like to be x?
-- **They part:** At "yes": that ends the first question and only opens the second.
-- **Price:** Grants that "nothing" is one of the possible answers about the bat.
+- **They part:** Once we know that a bat is conscious, the question whether it is conscious is finished. What it's like to be one is still completely open.
+- **Price:** It allows "nothing" as an answer about the bat. The bat question normally takes for granted that it's like something.
 
 **with 6. How do I know anyone but me has an inside?** (strong)
 
 - **One problem:** What entitles me to say that something other than me has an inside?
-- **They part:** At me: I'm one x whose case I don't have to infer.
-- **Price:** Drops what consciousness is and keeps only how we'd know.
+- **They part:** When x is me, I don't need any evidence that x is conscious. For everyone else I do.
+- **Price:** The merged question is only about how we could know. It no longer asks what being conscious is.
 
 **with 5. Does being conscious come in degrees?** (fair)
 
 - **One problem:** How much of an inside does x have, if any?
-- **They part:** At the faintest flicker: enough to settle the first, while the second asks how faint.
-- **Price:** If it really is yes or no, the only amounts are none and all.
+- **They part:** The faintest flicker of feeling is enough to make x conscious. It isn't enough to tell us whether there can be more or less of it.
+- **Price:** If consciousness turns out to be yes or no, "how much?" has only two answers: none and all.
 
 **with 7. Could there be something physically just like me with nothing inside?** (fair)
 
 - **One problem:** Do the outward facts about a thing settle whether it has an inside?
-- **They part:** At "could": every real x might be conscious and a hollow one still be possible.
-- **Price:** Treats what we can observe and what is physically there as the same.
+- **They part:** Every person I ever meet might be conscious, and it could still be possible for there to be a copy of me that isn't.
+- **Price:** It treats what we can observe about x and everything physical about x as the same.
 
 **with 11. Can the same feeling occur in creatures made of different stuff?** (fair)
 
 - **One problem:** What must a body have for there to be an inside?
-- **They part:** At someone in a coma: they are made of the right stuff, so the second question is silent and the first is urgent.
-- **Price:** Grants that whatever gives a particular feeling is what gives feeling at all.
+- **They part:** Someone in a coma is made of the same stuff as me. So asking about different stuff doesn't come up, and whether they're conscious is urgent.
+- **Price:** It assumes that whatever gives a creature one particular feeling is also what gives it any feeling at all.
 
 **with 15. If noticing makes a state conscious, what makes the noticing conscious?** (fair)
 
 - **One problem:** What makes anything conscious?
-- **They part:** At this x: knowing what does it still leaves finding out whether x has it.
-- **Price:** Drops which things are, until this is answered.
+- **They part:** Suppose we learned that noticing is what makes a state conscious. We'd still have to find out whether x does any noticing.
+- **Price:** It asks what makes things conscious, and drops which things are.
 
 **with 21. How many conscious subjects can one brain hold?** (fair)
 
 - **One problem:** How many insides are there here: none, one or several?
-- **They part:** At one: the first question stops there and the second has just started counting.
-- **Price:** Grants that insides can be counted.
+- **They part:** If there's at least one conscious someone in this brain, the brain is conscious and that question is finished. How many there are is still open.
+- **Price:** It assumes that insides can be counted.
 
 **with 22. How could the first experience arise from things that had none?** (fair)
 
 - **One problem:** Which arrangements of matter have an inside, and why those?
-- **They part:** At the finished creature: knowing how minds began needn't tell me whether this x has one.
-- **Price:** Treats what starts an inside and what keeps it there as the same.
+- **They part:** We could learn how experience first arose, long ago, and still not know whether the robot in front of me has any.
+- **Price:** It treats what first produced an inside and what keeps one going now as the same.
 
 **with 44. When my report and the instruments disagree about my feeling, which wins?** (fair)
 
 - **One problem:** What counts as evidence of a feeling?
-- **They part:** At something that can't report: there is no disagreement to settle, and the first question is still there.
-- **Price:** Drops the possibility that nothing does.
+- **They part:** A crab can't tell us anything, so its report can't disagree with the instruments. Whether it's conscious is still a question.
+- **Price:** It assumes that something does count as evidence.
 
 **with 50. Could something act just as if it felt, and feel nothing?** (fair)
 
@@ -83,45 +83,45 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 
 **with 6. How do I know anyone but me has an inside?** (strong)
 
-- **One problem:** How do I get from someone's outside to a feeling of theirs?
-- **They part:** At how much is doubted: one asks about this x, the other doubts everybody at once, and then no wince helps.
-- **Price:** Uses pain as a stand-in for every feeling.
+- **One problem:** How do I get from what I see of someone to what they feel?
+- **They part:** If I ask whether this dog is in pain, a yelp helps. If I doubt that anyone but me feels anything, a yelp is one more thing to doubt.
+- **Price:** It lets pain stand in for every feeling.
 
 **with 10. Is my pain the same feeling as yours?** (strong)
 
 - **One problem:** Which feeling, if any, goes with this behaviour in someone else?
-- **They part:** At what to do: if x's pain is different from mine it still needs stopping. If there is none, it doesn't.
-- **Price:** Treats "none" and "a different one" as answers of the same sort.
+- **They part:** If x feels a different pain from mine, x still needs help. If x feels no pain at all, it doesn't.
+- **Price:** It treats "x feels nothing" as just one more way for x's feeling to differ from mine.
 
 **with 44. When my report and the instruments disagree about my feeling, which wins?** (strong)
 
 - **One problem:** What counts as evidence that something hurts?
-- **They part:** At something that can't report: there is no disagreement to settle, and the first question is still there.
-- **Price:** Treats the sufferer's word as evidence like any other.
+- **They part:** A fish can't say how it feels, so its word can't clash with the instruments. Whether it feels pain is still a question.
+- **Price:** It treats what the sufferer says as evidence like any other, when some would say it settles the matter.
 
 **with 4. What is it like to be a bat?** (fair)
 
 - **One problem:** What do x's states feel like from inside, pain included?
-- **They part:** At sonar: I know pain from my own case, so "yes" tells me something. Nothing in my case helps with sonar.
-- **Price:** Grants that pain is one entry in a longer list.
+- **They part:** I know pain from my own case, so if x feels pain I have some idea what that means. Nothing I've ever felt tells me what it's like to find my way by echoes.
+- **Price:** It treats pain as one item on a longer list of feelings.
 
 **with 7. Could there be something physically just like me with nothing inside?** (fair)
 
 - **One problem:** Could x have all the signs of pain and none of the pain?
-- **They part:** At the knife: I can leave the hollow twin as a puzzle. About this x I have to decide before I cut.
-- **Price:** Treats this x as the thought experiment.
+- **They part:** I can leave the copy that feels nothing as a puzzle for another day. If x is an animal on the operating table, I have to decide before I cut.
+- **Price:** It treats a real x as if it were a made-up case.
 
 **with 11. Can the same feeling occur in creatures made of different stuff?** (fair)
 
 - **One problem:** What must a body be like in order to hurt?
-- **They part:** At a body like mine under anaesthetic: the stuff is right, and whether it hurts is still a question.
-- **Price:** Grants that one requirement covers every body.
+- **They part:** Under anaesthetic my body is made of exactly the same stuff, and it doesn't hurt. So being the right stuff doesn't tell us whether x hurts now.
+- **Price:** It assumes that the same thing makes every kind of body hurt.
 
 **with 32. Is a state a pain because of how it feels or because of what it does?** (fair)
 
 - **One problem:** What would have to be true of a state for it to be a pain?
-- **They part:** At the lobster: two people can agree on what pain is and still disagree about whether it has any.
-- **Price:** Turns a question about x into a question about pain.
+- **They part:** Two people can agree completely about what makes something a pain, and still disagree about whether a lobster has any.
+- **Price:** It turns a question about x into a question about pain.
 
 **with 50. Could something act just as if it felt, and feel nothing?** (fair)
 
@@ -133,20 +133,20 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 9. Can there be a pain that nobody feels?** (strong)
 
 - **One problem:** Is a pain ever there without being noticed?
-- **They part:** No clear break. To split them you'd need a pain that is felt but not noticed, and whether there are any is the very thing in dispute.
-- **Price:** Grants that feeling and noticing are the same thing.
+- **They part:** I couldn't find a clear place. To split them you'd need a pain that is felt but not noticed, and whether there are any is the very thing in dispute.
+- **Price:** It assumes that feeling a pain and noticing it are the same thing.
 
 **with 14. Can I be wrong about what I am feeling right now?** (fair)
 
 - **One problem:** How does having a feeling relate to knowing that I have it?
-- **They part:** At the kind of failure: missing a pain leaves me silent, mistaking one leaves me sure.
-- **Price:** Treats missing a feeling and mistaking it as the same kind of failure.
+- **They part:** If I'm in pain and don't notice, I say nothing about it. If I take one feeling for another, I say the wrong thing and am sure of it.
+- **Price:** It treats missing a feeling and mistaking one as the same failure.
 
 **with 15. If noticing makes a state conscious, what makes the noticing conscious?** (fair)
 
 - **One problem:** What does noticing add to what is noticed?
-- **They part:** At the second step: one question is asked once, the other is asked again of every answer.
-- **Price:** Grants that noticing is a further state.
+- **They part:** Whether x notices its pain can be answered yes or no, and that's that. If noticing is what makes a state conscious, we have to ask about the noticing too, and then about the noticing of that.
+- **Price:** It assumes that noticing a feeling is a further state, on top of the feeling.
 
 **with 61. Is x aware of itself?** (fair)
 
@@ -163,58 +163,58 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 6. How do I know anyone but me has an inside?** (strong)
 
 - **One problem:** What can I know of a point of view that isn't mine?
-- **They part:** At the inside: the first grants from the start what the second hopes to reach.
-- **Price:** Treats "is it there" and "what is it like" as more and less of one ignorance.
+- **They part:** Asking what it's like to be a bat already takes for granted that the bat has an inside. Asking how I know that others have insides doesn't.
+- **Price:** It treats "is there an inside?" and "what is it like in there?" as a bigger and a smaller case of the same ignorance.
 
 **with 10. Is my pain the same feeling as yours?** (strong)
 
 - **One problem:** Can anyone tell how another's experience compares with their own?
-- **They part:** At talking: you and I at least have words to compare, even if they mislead us.
-- **Price:** Treats the bat as an extreme case of you.
+- **They part:** You and I can at least compare our words for pain, even if they mislead us. A bat has no words to compare.
+- **Price:** It treats the bat as you, only further away.
 
 **with 16. If I knew every physical fact about colour, would I learn anything by seeing red?** (strong)
 
 - **One problem:** Is there something about experience that only having it can teach?
-- **They part:** At the cure: I can go and see red, but I can't go and be a bat.
-- **Price:** Grants that lacking bat sonar and lacking colour are the same sort of lack.
+- **They part:** If I've never seen red, I can go and look at something red. I can't go and be a bat.
+- **Price:** It assumes that never having seen red and never having been a bat are the same sort of lack.
 
 **with 17. Can I know what an experience will be like before I have it?** (strong)
 
 - **One problem:** How far beyond my own experience can imagination reach?
-- **They part:** At waiting: my own next experience will come and tell me. The bat's never will.
-- **Price:** Drops the claim that a fact is being missed.
+- **They part:** If I wonder what skydiving will be like, I can jump and find out. I can never find out that way about being a bat.
+- **Price:** The merged question is only about imagining. It drops the thought that there's a fact about the bat which we're missing.
 
 **with 19. Can a description from no particular point of view include everything real?** (strong)
 
 - **One problem:** What does a description lose by leaving out who is describing?
-- **They part:** At why it's missing: the bat's view is missing because I can't have it, all the others because I left them out on purpose.
-- **Price:** Grants that "nothing" is a possible answer.
+- **They part:** The bat's view is missing from my description because I can't have it. My own view is missing only when I leave it out on purpose.
+- **Price:** It allows the answer "it loses nothing", which the bat question seems to rule out.
 
 **with 7. Could there be something physically just like me with nothing inside?** (fair)
 
 - **One problem:** Do the facts about a body settle what is going on inside it?
-- **They part:** At what my ignorance shows: the bat needs only a gap in what I can grasp, the hollow twin needs a gap in the world.
-- **Price:** Turns "we can't see how they would" into "maybe they don't".
+- **They part:** If I can't imagine being a bat, that may only show a limit in me. A copy of me with nothing inside could exist only if the physical facts themselves leave the feeling unsettled.
+- **Price:** It slides from "we can't see how the facts settle it" to "maybe they don't".
 
 **with 47. Is knowing how something feels knowing a fact, or having an ability?** (fair)
 
 - **One problem:** What is missing when I know all about an experience but haven't had it?
-- **They part:** At learning to click and listen for walls: that gives me an ability and still leaves the bat's case where it was.
-- **Price:** Drops the bat; any experience will do.
+- **They part:** Some people learn to find walls by clicking and listening. That gives them an ability, and they still don't know what it's like to be a bat.
+- **Price:** It drops the bat. Any experience I haven't had would do.
 
 ## 5. Does being conscious come in degrees?
 
 **with 22. How could the first experience arise from things that had none?** (strong)
 
 - **One problem:** Does an inside arrive all at once or bit by bit?
-- **They part:** At now: degrees can be looked for in creatures alive today. The first time is gone.
-- **Price:** Treats a scale between creatures and a history as the same line.
+- **They part:** Whether consciousness comes in degrees can be studied in animals alive today. The first experience ever is long past, and nobody can go back to look.
+- **Price:** It treats a scale from simpler to more complex creatures as if it were the order in which things happened.
 
 **with 20. When a case is borderline, is the vagueness in the world or in our words?** (fair)
 
 - **One problem:** Is there a fact at the blurry edge of a word?
-- **They part:** At the borderline case itself: it's nothing to a heap whether it counts as one.
-- **Price:** Grants that consciousness is blurry in the way heaps are.
+- **They part:** It makes no difference to a pile of sand whether we call it a heap. If a creature is on the edge of being conscious, it may make a difference to the creature.
+- **Price:** It assumes that consciousness has blurry edges in the way that heaps do.
 
 **with 54. Is consciousness one thing, or several under one name?** (fair)
 
@@ -226,20 +226,20 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 7. Could there be something physically just like me with nothing inside?** (strong)
 
 - **One problem:** Could everything I see of others be there with no inside?
-- **They part:** At ordinary life: I can be sure you aren't hollow and still grant that a hollow twin is possible.
-- **Price:** Blurs "for all I know" with "possible at all".
+- **They part:** I can be sure that you have an inside, and still think that a copy of you without one is possible. So being sure about you doesn't settle what is possible.
+- **Price:** It blurs two meanings of "could": what might be true for all I know, and what is possible at all.
 
 **with 10. Is my pain the same feeling as yours?** (strong)
 
 - **One problem:** How much of another's inside can I get from outside?
-- **They part:** At what to do: if your pain is different from mine I still owe you help. If it's missing, I don't.
-- **Price:** Treats whether it's there and which one it is as the same reach.
+- **They part:** If your pain feels different from mine, I should still help you. If you feel nothing at all, there's nobody to help.
+- **Price:** It treats finding out whether you feel and finding out how it feels as one task, only longer or shorter.
 
 **with 18. How do I know there is anything outside my experience?** (strong)
 
 - **One problem:** How do I get from my own experience to anything beyond it?
-- **They part:** At being doubted: a table doesn't mind.
-- **Price:** Treats other minds as just more outside world.
+- **They part:** If I wrongly doubt that the table is real, the table loses nothing. If I wrongly doubt that you feel, you can be hurt by it.
+- **Price:** It treats other people as just more of the outside world.
 
 **with 50. Could something act just as if it felt, and feel nothing?** (strong)
 
@@ -249,70 +249,70 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 11. Can the same feeling occur in creatures made of different stuff?** (fair)
 
 - **One problem:** Which bodies may I count as like mine?
-- **They part:** At my own kind: the first doubts even my twin. The second begins only when the stuff changes.
-- **Price:** Grants that being like mine is the evidence.
+- **They part:** Doubting that anyone else has an inside means doubting even my own twin. Whether feelings need the same stuff only comes up with bodies that are made differently.
+- **Price:** It assumes that being like me is what counts as evidence.
 
 **with 24. How can 'pain' mean the same for you and me if neither can check?** (fair)
 
 - **One problem:** What links my case to yours?
-- **They part:** At getting along: we can use the word perfectly well together while I still wonder whether you feel anything.
-- **Price:** Blurs knowing about you with meaning something about you.
+- **They part:** We can use the word "pain" together without any trouble, and I can still wonder whether you feel anything at all.
+- **Price:** It blurs knowing something about you with meaning something about you.
 
 **with 28. Does the feeling do anything, or does the body do it all?** (fair)
 
 - **One problem:** Does an inside leave traces?
-- **They part:** At one wince: feelings could cause every wince there is, and I could still doubt this one.
-- **Price:** Grants that without traces there is nothing to go by.
+- **They part:** Feelings might cause every wince there has ever been. I could still doubt whether a feeling caused this wince of yours.
+- **Price:** It assumes that if feelings left no traces I'd have nothing to go by.
 
 **with 34. If a difference could never show up anywhere, is it a difference?** (fair)
 
 - **One problem:** Is there a difference if I could never find out?
-- **They part:** At you: the difference does show up, for you.
-- **Price:** Shrinks "anywhere" to "anywhere I could look".
+- **They part:** Whether you have an inside might never show up for me, but it shows up for you. So it isn't a difference that shows up nowhere.
+- **Price:** It shrinks "it could never show up anywhere" to "it could never show up for me".
 
 **with 44. When my report and the instruments disagree about my feeling, which wins?** (fair)
 
 - **One problem:** What could confirm a feeling, besides the one who has it?
-- **They part:** At the patient: arguing over what they feel already grants that they feel.
-- **Price:** Drops the worry that nobody else has any.
+- **They part:** When the patient and the scanner disagree about what the patient feels, both sides already accept that the patient feels something. Doubting other minds doesn't accept even that.
+- **Price:** It drops the worry that nobody but me feels anything.
 
 **with 48. Why expect the future to be like the past?** (fair)
 
 - **One problem:** What lets the cases I have met speak for the cases I haven't?
-- **They part:** At tomorrow: it comes and checks my guess. Your inside never does.
-- **Price:** Loses that tomorrow arrives to check me and your inside never does.
+- **They part:** If I expect the sun to rise, tomorrow will show whether I was right. If I think that you feel pain, no day will come that shows me your pain.
+- **Price:** It drops that a guess about tomorrow gets tested, and a guess about your inside never does.
 
 ## 7. Could there be something physically just like me with nothing inside?
 
 **with 11. Can the same feeling occur in creatures made of different stuff?** (strong)
 
 - **One problem:** How tightly are bodies and insides tied together?
-- **They part:** At evidence: a talking machine could bear on the second. Nothing that happens could bear on a twin that is only possible.
-- **Price:** Loses direction: same body with a different inside, or the reverse.
+- **They part:** If a robot turned out to feel pain, we'd know that the same feeling can occur in different stuff. It would tell us nothing about whether an exact copy of me could feel nothing.
+- **Price:** It drops which way round we're asking: same body with a different inside, or same feeling in a different body.
 
 **with 16. If I knew every physical fact about colour, would I learn anything by seeing red?** (strong)
 
 - **One problem:** Do the physical facts leave anything out?
-- **They part:** At being fixed: what can't be learned from the facts may still be settled by them.
-- **Price:** Treats what can't be learned from them and what isn't fixed by them as one gap.
+- **They part:** Perhaps seeing red teaches me something I couldn't have worked out from the physical facts. Those facts could still be what makes red look the way it does, so that a copy of me would have to see it too.
+- **Price:** It treats what we can't work out from the facts and what the facts don't settle as the same gap.
 
 **with 22. How could the first experience arise from things that had none?** (strong)
 
 - **One problem:** Does arranging matter in some way ever guarantee an inside?
-- **They part:** At "it just does": that could be why feeling began, and a hollow twin would still be possible.
-- **Price:** Treats what makes an inside arrive and what makes it have to be there as one.
+- **They part:** Suppose feeling just does appear when matter is arranged in a certain way. That would explain how the first experience came about. It wouldn't show that a copy of me without feelings is impossible.
+- **Price:** It treats what makes feeling appear and what makes it unavoidable as the same thing.
 
 **with 28. Does the feeling do anything, or does the body do it all?** (strong)
 
 - **One problem:** If the body stayed just as it is, would the feeling make any difference?
-- **They part:** At the scream: if feelings do real work, the hollow twin needs something else to do it. That counts against the twin without ruling it out.
-- **Price:** Grants that they could be pulled apart at least in thought.
+- **They part:** Suppose pain really is what makes me scream. Then feelings do something. A copy of me that screams with nothing inside would need some other cause for its scream, which makes it unlikely but not impossible.
+- **Price:** It assumes that we can at least imagine the body going on without the feeling.
 
 **with 32. Is a state a pain because of how it feels or because of what it does?** (strong)
 
 - **One problem:** Could something do all that pain does and not hurt?
-- **They part:** At how much: I could allow one state that does pain's work without hurting, and never allow a whole person like that.
-- **Price:** Narrows the whole twin to one state.
+- **They part:** I might accept that one state could do everything pain does without hurting. That doesn't commit me to a whole person who does everything I do and feels nothing.
+- **Price:** It shrinks a whole copy of me down to a single state.
 
 **with 50. Could something act just as if it felt, and feel nothing?** (strong)
 
@@ -327,32 +327,32 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 10. Is my pain the same feeling as yours?** (fair)
 
 - **One problem:** Could the inside vary while everything outside stays fixed?
-- **They part:** At what is left: a swapped feeling can still hurt. A missing one can't.
-- **Price:** Treats a missing inside and a swapped one as the same variation.
+- **They part:** If your pain feels different from mine, it can still hurt you. If a copy of me has nothing inside, nothing hurts it.
+- **Price:** It treats a missing feeling as one more way for feelings to differ.
 
 **with 19. Can a description from no particular point of view include everything real?** (fair)
 
 - **One problem:** Is a complete physical description complete?
-- **They part:** At "I": even if feelings were entirely physical, a view from nowhere would still leave out which one is mine.
-- **Price:** Treats "physical" and "from no point of view" as the same.
+- **They part:** Suppose feelings are completely physical, so that no copy of me could lack them. A description from no point of view would still not say which of the people in it is me.
+- **Price:** It treats "physical" and "from no point of view" as the same.
 
 **with 26. Does being able to imagine something show that it is possible?** (fair)
 
 - **One problem:** Does a story with no visible contradiction describe a way things could be?
-- **They part:** At fool's gold: I can think I'm imagining gold and only be imagining something that looks like it. What seems like pain is pain, so that excuse is gone.
-- **Price:** Drops everything special to minds.
+- **They part:** I can think I'm imagining gold when I'm only imagining something that looks like it. I can't make that mistake about pain, because what feels like pain is pain. So a copy without feelings is harder to explain away than other things we only seem to imagine.
+- **Price:** It drops everything that is special about minds.
 
 **with 27. Would a perfect copy of me be me?** (fair)
 
 - **One problem:** What can differ between two things that are exactly alike?
-- **They part:** At the second body: the copy stands over there for everyone to see. What the hollow twin lacks shows to nobody.
-- **Price:** Treats having an inside and being me as extras of the same sort.
+- **They part:** Everyone can see that my copy is a second body standing over there. If a copy had nothing inside, nobody could see that.
+- **Price:** It treats having an inside and being me as the same sort of extra.
 
 **with 34. If a difference could never show up anywhere, is it a difference?** (fair)
 
 - **One problem:** Can two things differ when nothing could show it?
-- **They part:** At the first person: this difference does show up, for me and only for me.
-- **Price:** Ignores that the one inside might be able to tell.
+- **They part:** Nobody else could tell me from a copy with nothing inside. But the difference shows up for me, because I'm the one who feels something.
+- **Price:** It ignores that the one who has the inside might be able to tell.
 
 **with 53. When is a whole more than its parts?** (fair)
 
@@ -364,20 +364,20 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 12. What makes pain bad?** (strong)
 
 - **One problem:** What is it about feeling that makes it count?
-- **They part:** At a promise to the dead: the first is exactly about that, and the second has nothing to say.
-- **Price:** Drops whether anything else counts too.
+- **They part:** Take a promise to someone who has died. Whether something with no inside can matter is exactly the question there. What makes pain bad has nothing to say about it, because nothing hurts.
+- **Price:** The merged question is only about feelings. It drops whether anything else can matter too.
 
 **with 29. Does anything matter apart from mattering to someone?** (strong)
 
 - **One problem:** Does mattering need someone there?
-- **They part:** At a painting: it has no inside and still matters to those who have one.
-- **Price:** Treats being wronged and mattering as the same.
+- **They part:** A painting has no inside, and it still matters to the people who love it. So it doesn't need an inside to matter, though it may need someone it matters to.
+- **Price:** It treats being the one who is wronged and being something that matters as the same.
 
 **with 30. Can something be bad for me if I never experience it?** (strong)
 
 - **One problem:** Can there be harm with nobody feeling it?
-- **They part:** At finding out: the betrayed could and don't. A stone couldn't.
-- **Price:** Blurs a thing that can't feel with one who never finds out.
+- **They part:** Someone betrayed behind their back never finds out, but they could have. A stone couldn't find out anything. So harm that isn't felt may be possible for a person and still not for a stone.
+- **Price:** It blurs something that can't feel at all with someone who doesn't happen to know.
 
 **with 57. Can you wrong someone who is dead?** (fair)
 
@@ -399,44 +399,44 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 13. Is there someone who has my experiences, or only the experiences?** (strong)
 
 - **One problem:** Does a feeling have to be somebody's?
-- **They part:** At forgetting: a pain I don't feel could still be mine, like a debt I've forgotten.
-- **Price:** Treats being felt and being owned as the same.
+- **They part:** A debt I've forgotten is still my debt. If pains are like that, there could be a pain of mine that I don't feel, so nobody feels it and it still belongs to someone.
+- **Price:** It treats feeling a pain and being the one who has it as the same.
 
 **with 14. Can I be wrong about what I am feeling right now?** (strong)
 
 - **One problem:** Can a feeling and my sense of it come apart?
-- **They part:** At what I never judge: I could be right about every pain I consider and still have others.
-- **Price:** Treats missing a feeling and mistaking it as the same.
+- **They part:** I could be right about every feeling I stop to think about, and still have pains I never notice.
+- **Price:** It treats missing a feeling and mistaking one feeling for another as the same mistake.
 
 **with 15. If noticing makes a state conscious, what makes the noticing conscious?** (strong)
 
 - **One problem:** Is an unnoticed state ever a conscious one?
-- **They part:** At the second step: only one of them goes on to ask about the noticing.
-- **Price:** Grants that to feel something is to notice it.
+- **They part:** Suppose a pain has to be noticed to be felt. That answers whether there can be a pain nobody feels. It leaves the other question hanging: is the noticing itself felt, and who notices that?
+- **Price:** It assumes that to feel something is to notice it.
 
 **with 32. Is a state a pain because of how it feels or because of what it does?** (strong)
 
 - **One problem:** What can be taken away from a pain and leave a pain?
-- **They part:** At the other pieces: take away the damage instead of the feeling and only the second question moves.
-- **Price:** Grants that pain has separable parts.
+- **They part:** We can also ask what's left when the damage or the flinching is taken away. That bears on what makes something a pain, and not on whether a pain could go unfelt.
+- **Price:** It assumes that a pain is made of parts that can be taken away one at a time.
 
 **with 33. Is a tomato still red when nobody is looking?** (strong)
 
 - **One problem:** Can something that is all about how it seems go on when it seems so to nobody?
-- **They part:** At what is left: the tomato is still there to be red. With the feeling gone, nothing is left to be the pain.
-- **Price:** Grants that colours are like feelings in this respect.
+- **They part:** When everyone leaves the room the tomato is still there, so there's something left to call red. When nobody feels the pain, nothing is left to call a pain.
+- **Price:** It assumes that colours are like feelings in being all about how they seem.
 
 **with 39. Could someone feel pain and not mind it?** (fair)
 
 - **One problem:** What can be taken away from a pain and leave a pain?
-- **They part:** At saying it: people do say "it hurts and I don't mind". Nobody says "it hurts and I don't feel it".
-- **Price:** Grants that pain has separable parts.
+- **They part:** People do say "it hurts, and I don't mind". Nobody says "it hurts, and I don't feel it".
+- **Price:** It assumes that a pain is made of parts that can be taken away one at a time.
 
 **with 44. When my report and the instruments disagree about my feeling, which wins?** (fair)
 
 - **One problem:** If the body says pain and the person says not, is there a pain?
-- **They part:** At silence: the patient may feel it and be unable to say so.
-- **Price:** Grants that the body can say it.
+- **They part:** A patient who can't speak may feel the pain and be unable to report it. So a missing report doesn't mean that the pain isn't felt.
+- **Price:** It assumes that a scan of the body can show pain in the first place.
 
 **with 59. Does noticing a feeling change it?** (fair)
 
@@ -458,32 +458,32 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 11. Can the same feeling occur in creatures made of different stuff?** (strong)
 
 - **One problem:** What makes a feeling in one body the same as a feeling in another?
-- **They part:** At our bodies: yours being like mine is some reason to expect the same feeling. Across different stuff that reason goes.
-- **Price:** Drops the difference between can't tell and isn't so.
+- **They part:** Your body is built like mine, and that's some reason to think that your pain is like mine. With a creature made of something else, that reason is gone.
+- **Price:** It drops the difference between "we can't tell if they're the same" and "they aren't the same".
 
 **with 24. How can 'pain' mean the same for you and me if neither can check?** (strong)
 
 - **One problem:** If our feelings differed and nothing showed it, would that change what we say to each other?
-- **They part:** At the word: our feelings could differ and the word go on working perfectly.
-- **Price:** Grants that they could differ that way.
+- **They part:** Your pain and mine could feel different while we both go on using the word "pain" perfectly well. So the word can have the same meaning even if the feelings don't match.
+- **Price:** It assumes that our feelings could differ with nothing to show it.
 
 **with 31. Can one creature's suffering be weighed against another's?** (strong)
 
 - **One problem:** Can feelings in two lives be put side by side?
-- **They part:** At the last dose: I can leave it open whether your pain is like mine, but not which of us gets the medicine.
-- **Price:** Treats which feeling and how much of it as the same comparison.
+- **They part:** If two people are in pain and there's one dose of medicine, I have to decide who suffers more. I never have to decide whether their pains feel alike.
+- **Price:** It treats "which feeling is it?" and "how much of it?" as the same comparison.
 
 **with 32. Is a state a pain because of how it feels or because of what it does?** (strong)
 
 - **One problem:** Could two states do the same work and feel different?
-- **They part:** At "could": one asks whether we do differ, the other only whether something could.
-- **Price:** Grants that the work could be exactly the same.
+- **They part:** Even if two states could do the same work and feel different, your pain and mine may in fact feel exactly the same.
+- **Price:** It assumes that your pain and mine do exactly the same work.
 
 **with 34. If a difference could never show up anywhere, is it a difference?** (fair)
 
 - **One problem:** Is a difference that can't show a real one?
-- **They part:** At each side: my feeling shows to me and yours to you. Only the comparison shows to nobody.
-- **Price:** Ignores that each of us can tell our own side.
+- **They part:** I know how my pain feels, and you know how yours feels. The only thing that nobody can see is how the two compare.
+- **Price:** It ignores that each of us can tell our own side of it.
 
 **with 50. Could something act just as if it felt, and feel nothing?** (fair)
 
@@ -495,14 +495,14 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 32. Is a state a pain because of how it feels or because of what it does?** (strong)
 
 - **One problem:** Is a feeling tied to what the body does, to what it is made of, or to neither?
-- **They part:** At doing the same job: that would settle that the other creature is in pain, and leave open whether its pain feels like ours.
-- **Price:** Makes pain the example for every feeling.
+- **They part:** Suppose anything that does pain's job is a pain. Then an octopus is in pain when something in it does that job. Whether its pain feels like mine is still open.
+- **Price:** It uses pain as the example for every feeling.
 
 **with 22. How could the first experience arise from things that had none?** (fair)
 
 - **One problem:** Which features of a body bring a feeling with them?
-- **They part:** At a world where everything feels: the second question vanishes and the first is untouched.
-- **Price:** Drops when and why it began.
+- **They part:** Suppose that everything has always felt something, even stones. Then there was never a first experience to explain. We could still ask whether a stone's feeling could be the same as mine.
+- **Price:** It drops when and why feeling began.
 
 **with 50. Could something act just as if it felt, and feel nothing?** (fair)
 
@@ -519,14 +519,14 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 30. Can something be bad for me if I never experience it?** (strong)
 
 - **One problem:** Is what's bad for someone always a matter of how things feel to them?
-- **They part:** At death: nothing hurts, so if it is bad, its badness comes from somewhere else.
-- **Price:** Grants that bad and bad-for-someone are the same.
+- **They part:** Pain is bad because of how it feels. Being dead doesn't feel like anything, so if it's bad for me, it has to be bad for some other reason.
+- **Price:** It treats "bad" and "bad for someone" as the same.
 
 **with 39. Could someone feel pain and not mind it?** (strong)
 
 - **One problem:** Is what's bad about pain the feeling or the minding?
-- **They part:** At what gets settled first: before asking whether an unminded pain is bad, we have to agree that it's pain.
-- **Price:** Grants that those are two things.
+- **They part:** Suppose the minding is what's bad about pain. That says why pain is bad. It doesn't show that anyone can actually feel pain and not mind it.
+- **Price:** It assumes that feeling a pain and minding it are two separate things.
 
 **with 63. Is pain always bad for whoever feels it?** (strong)
 
@@ -536,26 +536,26 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 29. Does anything matter apart from mattering to someone?** (fair)
 
 - **One problem:** Does mattering come from the thing, or from the one it matters to?
-- **They part:** At the empty world: pain always brings its someone along, so it can't test whether mattering needs one.
-- **Price:** Grants that pain's badness is a case of mattering.
+- **They part:** A pain always has someone who feels it. So looking at pain can't tell us whether something could matter in a world with nobody in it.
+- **Price:** It assumes that pain being bad is one case of things mattering.
 
 **with 31. Can one creature's suffering be weighed against another's?** (fair)
 
 - **One problem:** What about a pain makes it count, and for how much?
-- **They part:** At two people: how strongly it hurts lets me rank my own pains. Nobody feels both mine and yours to rank them.
-- **Price:** Grants that whatever makes a pain bad comes in amounts.
+- **They part:** I can tell which of my own two pains is worse, because I feel both. Nobody feels both my pain and yours, so nobody can rank them that way.
+- **Price:** It assumes that whatever makes a pain bad comes in amounts.
 
 **with 37. How do we get from what is the case to what ought to be?** (fair)
 
 - **One problem:** How can a fact about how things are give a reason to change them?
-- **They part:** At the one who hurts: for them there seems to be no step at all between "this hurts" and "make it stop".
-- **Price:** Drops that pain seems the one case where the reason comes free.
+- **They part:** If I'm the one in pain, "this hurts" already seems to be a reason to make it stop. With most other facts, "it is so" doesn't yet say what anyone ought to do.
+- **Price:** It drops what's special about pain, which may be the one fact that is already a reason.
 
 **with 38. Does it matter whose pain it is?** (fair)
 
 - **One problem:** What in a pain gives anyone a reason?
-- **They part:** At yours: the same thing may make both pains bad, and only one of them gets me out of my chair.
-- **Price:** Grants that my reason and yours come from the same place.
+- **They part:** Your pain and mine may be bad for exactly the same reason, and still only mine makes me jump out of my chair.
+- **Price:** It assumes that my reason to stop my pain and your reason to stop it come from the same place.
 
 **with 51. Is suffering worse for someone who knows they are suffering?** (fair)
 
@@ -567,44 +567,44 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 27. Would a perfect copy of me be me?** (strong)
 
 - **One problem:** Is there more to being me than everything true of me?
-- **They part:** At the second one: the copy brings a rival. The first question comes up even when I'm alone.
-- **Price:** Drops the difference between now and later.
+- **They part:** With a perfect copy there are two of us, and we can ask which one is me. Whether anyone has my experiences at all can be asked when I'm alone.
+- **Price:** It drops the difference between being someone now and being the same someone later.
 
 **with 40. Is a thing anything over and above its features?** (strong)
 
 - **One problem:** Is there an owner over and above what is owned?
-- **They part:** At the stone: it has no view on whether it is more than its features. I seem to have one.
-- **Price:** Treats having an experience like having a colour.
+- **They part:** A stone doesn't care whether it's more than its features, and nor do we. I seem to be here having my experiences, so "there's nobody, only the experiences" is much harder to accept.
+- **Price:** It treats having an experience as if it were like having a colour.
 
 **with 15. If noticing makes a state conscious, what makes the noticing conscious?** (fair)
 
 - **One problem:** Does an experience need an observer, and does that observer need another?
-- **They part:** At the owner: owning an experience needn't be noticing it, so an owner needn't start the chain.
-- **Price:** Grants that noticing and owning are the same job.
+- **They part:** If having an experience means noticing it, then something has to notice the noticer, and so on. If I can simply have it, without noticing, that chain never starts.
+- **Price:** It treats noticing an experience and being the one who has it as the same job.
 
 **with 21. How many conscious subjects can one brain hold?** (fair)
 
 - **One problem:** What makes experiences belong together as one someone's?
-- **They part:** At none: the second takes for granted that there is something to count.
-- **Price:** Grants that belonging together is all there is to being someone.
+- **They part:** Perhaps there is nobody who has my experiences. Then asking how many somebodies are in this brain has nothing to count.
+- **Price:** It assumes that being someone is nothing more than experiences belonging together.
 
 **with 30. Can something be bad for me if I never experience it?** (fair)
 
 - **One problem:** Is there someone for things to go badly for?
-- **They part:** At the dead: things may be bad for someone who is no longer there to be found.
-- **Price:** Grants that harm needs a lasting someone.
+- **They part:** Once I'm dead there's nobody having experiences. Something might still be bad for me, the one who used to be there.
+- **Price:** It assumes that being harmed takes someone who lasts.
 
 **with 35. If my parts were replaced one by one, when would I stop being me?** (fair)
 
 - **One problem:** Is there a me beyond the parts and the experiences?
-- **They part:** At a life one instant long: someone has it, and nothing had to last.
-- **Price:** Treats lasting and being there at all as one question.
+- **They part:** Imagine a someone who exists for a single moment. They have an experience, and the question whether they stay the same over time never comes up.
+- **Price:** It treats being someone and staying the same someone as one question.
 
 **with 38. Does it matter whose pain it is?** (fair)
 
 - **One problem:** What makes a pain mine, and does that count for anything?
-- **They part:** At nobody: with no owners the pains still hurt, and "whose" drops out as a reason to ignore them.
-- **Price:** Leaves it open that ownership is real and still doesn't count.
+- **They part:** Suppose there are no owners, only pains. The pains still hurt, and I can no longer ignore one by saying that it isn't mine.
+- **Price:** It leaves room for the answer that pains do belong to people and it still doesn't count for anything.
 
 **with 53. When is a whole more than its parts?** (fair)
 
@@ -626,8 +626,8 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 44. When my report and the instruments disagree about my feeling, which wins?** (strong)
 
 - **One problem:** Who has the last word on what I feel?
-- **They part:** At the judge: I could be wrong with nobody better placed to say so.
-- **Price:** Grants that somebody does.
+- **They part:** I could be wrong about what I'm feeling even if nobody and nothing else could do better. So "I can be wrong" doesn't mean that the instruments win.
+- **Price:** It assumes that somebody has to have the last word.
 
 **with 59. Does noticing a feeling change it?** (strong)
 
@@ -647,46 +647,46 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 18. How do I know there is anything outside my experience?** (fair)
 
 - **One problem:** Can my experience mislead me, about itself or about the world?
-- **They part:** At the gap: light and eyes come between me and a tree. It's hard to say what comes between me and an ache.
-- **Price:** Treats the two mistakes as the same kind.
+- **They part:** I can be wrong about a tree because light and my eyes come between me and it. It's hard to say what comes between me and my own ache.
+- **Price:** It treats being wrong about the world and being wrong about my feelings as the same kind of mistake.
 
 **with 23. How do I know my memories are of things that happened?** (fair)
 
 - **One problem:** How well do I know my own experience once it's over?
-- **They part:** At the minute that has passed: things get lost in a minute.
-- **Price:** Treats a moment ago as the edge of now.
+- **They part:** What I feel right now is right here. What I felt a minute ago I can already have forgotten or changed.
+- **Price:** It treats right now and a moment ago as nearly the same.
 
 **with 24. How can 'pain' mean the same for you and me if neither can check?** (fair)
 
 - **One problem:** Could I be using the word for my own feeling wrongly?
-- **They part:** At being corrected: you can put my word right. You can't put my ache right.
-- **Price:** Treats misnaming and misjudging as the same.
+- **They part:** If I call an itch a pain, you can teach me the right word. If I misjudge the feeling itself, nobody can teach me out of it.
+- **Price:** It treats using the wrong word and misjudging the feeling as the same mistake.
 
 **with 43. Is there anything I can't be wrong about?** (fair)
 
 - **One problem:** Is there anywhere that seeming and being can't come apart?
-- **They part:** At arithmetic: "2 + 2 = 4" may be as safe as any feeling, and it isn't one.
-- **Price:** Makes feelings the test case for certainty in general.
+- **They part:** I may be as unable to be wrong about 2 + 2 = 4 as about my own pain, and 2 + 2 = 4 isn't a feeling. So even if I can be wrong about feelings, there may be something I can't be wrong about.
+- **Price:** It makes feelings the test case for being certain of anything.
 
 ## 15. If noticing makes a state conscious, what makes the noticing conscious?
 
 **with 46. Can a thought be about itself?** (strong)
 
 - **One problem:** Can something do for itself what it does for others?
-- **They part:** At contradiction: a thought about itself can say that it is false. A noticing can't.
-- **Price:** Grants that noticing is a way of being about something.
+- **They part:** A thought about itself can lead to a contradiction, as in "this very thought is false". A feeling that notices itself doesn't.
+- **Price:** It assumes that noticing something is a way of thinking about it.
 
 **with 22. How could the first experience arise from things that had none?** (fair)
 
 - **One problem:** How does something come to have what nothing before it had?
-- **They part:** At when: one chain is running now, the other started once.
-- **Price:** Treats before in time and before in explanation as the same.
+- **They part:** If each noticing needs another to make it conscious, the whole chain has to be there right now. The first experience only had to happen once, a long time ago.
+- **Price:** It treats "came earlier" and "explains it" as the same sort of "before".
 
 **with 45. If every reason needs a reason, where does justification stop?** (fair)
 
 - **One problem:** Where does a chain stop when each link gets its standing from the one before?
-- **They part:** At the circle: beliefs might hold each other up. Two states each making the other conscious sounds like a trick.
-- **Price:** Treats being conscious and being justified as standings that get passed along.
+- **They part:** Two beliefs might support each other, the way two cards lean together. Two states that each make the other conscious sounds like a trick.
+- **Price:** It treats being conscious and being justified as things that get passed along a chain.
 
 **with 59. Does noticing a feeling change it?** (fair)
 
@@ -703,84 +703,84 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 17. Can I know what an experience will be like before I have it?** (strong)
 
 - **One problem:** Can any amount of information stand in for having had the experience?
-- **They part:** At what is missing: with a guess it may be facts. With every fact in hand it can't be.
-- **Price:** Treats all the facts and my best guess as more and less of the same.
+- **They part:** Before trying a new food I may simply be short of facts. Someone who already has every fact about colour and still learns something from seeing red wasn't short of facts.
+- **Price:** It treats my best guess and knowing every fact as less and more of the same thing.
 
 **with 19. Can a description from no particular point of view include everything real?** (strong)
 
 - **One problem:** Is anything true that can't be put in a description anyone could use?
-- **They part:** At being mentioned: red could be in the complete description and still not be learnable from it.
-- **Price:** Grants that what is learned on seeing red is a truth.
+- **They part:** A complete description of the world could say that people see red and that it looks some way to them. Reading that still wouldn't show me how it looks.
+- **Price:** It assumes that what I learn from seeing red is a fact, and not a skill.
 
 **with 47. Is knowing how something feels knowing a fact, or having an ability?** (strong)
 
 - **One problem:** What do I gain when I first have an experience?
-- **They part:** At the moment of seeing: I know how red looks right then, even if I'm left with no lasting knack.
-- **Price:** Nothing much; these two are nearly one problem already.
+- **They part:** While I'm looking at red I know how it looks, even if I can't call it back a minute later. So I'd have learned something without gaining a lasting ability.
+- **Price:** Almost nothing. These two are nearly one problem already.
 
 **with 22. How could the first experience arise from things that had none?** (fair)
 
 - **One problem:** Does knowing all about the arrangement tell me about the feeling?
-- **They part:** At working it out: feeling might follow from the arrangement though nobody could ever work it out.
-- **Price:** Treats what I can work out and what can come about as the same.
+- **They part:** Feeling might really come from the way matter is arranged, even if nobody could ever work out how red looks from knowing the arrangement.
+- **Price:** It treats what I can work out and what can come about as the same.
 
 **with 33. Is a tomato still red when nobody is looking?** (fair)
 
 - **One problem:** Does seeing red teach me about the tomato or about me?
-- **They part:** At a knock on the head: I could see red with no tomato there, and learn the one thing without the other.
-- **Price:** Grants that it teaches something.
+- **They part:** After a knock on the head I might see red with no tomato there. I'd learn how red looks, and nothing about tomatoes.
+- **Price:** It assumes that seeing red teaches me something.
 
 ## 17. Can I know what an experience will be like before I have it?
 
 **with 47. Is knowing how something feels knowing a fact, or having an ability?** (strong)
 
 - **One problem:** Is there any way to know how something feels except by feeling it?
-- **They part:** At a shade between two I know: I might have it in advance, whichever kind of knowing it is.
-- **Price:** Drops whether the knowing is of a fact.
+- **They part:** I can picture a shade halfway between two blues that I've seen, without ever having seen it. So some experiences can be known in advance, and we can still ask whether that's knowing a fact or being able to picture something.
+- **Price:** It drops whether what I know is a fact or an ability.
 
 **with 49. How can I choose something when I can't know its worth until I've chosen it?** (strong)
 
-- **One problem:** How can I judge what I haven't lived?
-- **They part:** At the taster: I might foresee the taste exactly and not foresee who will be tasting.
-- **Price:** Drops that the choice will change the judge.
+- **One problem:** How can I judge what I haven't lived through?
+- **They part:** I might know exactly how being a parent will feel, and still not know how much I'll care about it once it has changed me.
+- **Price:** It drops the most awkward part of the choice, which is that choosing will change the one who judges it.
 
 ## 18. How do I know there is anything outside my experience?
 
 **with 23. How do I know my memories are of things that happened?** (strong)
 
-- **One problem:** How can I check a source when every check relies on it?
-- **They part:** At a second opinion: the world can help me check a memory. Nothing stands beside the world to check it.
-- **Price:** Grants that experience is a source, as memory is.
+- **One problem:** How can I check something I rely on, when every check already relies on it?
+- **They part:** A photo or a friend can help me check a memory. Nothing like that can help me check my experience as a whole, because I'd have to experience the photo and the friend too.
+- **Price:** It treats my experience of the world as one more source of information, the way memory is.
 
 **with 33. Is a tomato still red when nobody is looking?** (strong)
 
 - **One problem:** What is there when nobody is experiencing it?
-- **They part:** At the tomato: I can be sure it is there and not sure that it is red.
-- **Price:** Blurs whether it exists with what it's like.
+- **They part:** I can be sure that the tomato is still there when nobody is looking, and not be sure that it's still red.
+- **Price:** It blurs whether something is there with what it's like.
 
 **with 48. Why expect the future to be like the past?** (strong)
 
-- **One problem:** How can I check a source when every check relies on it?
-- **They part:** At tomorrow: every day gives the one a fresh chance to fail. Nothing does that for the other.
-- **Price:** Grants that expecting is a source, as sight is.
+- **One problem:** How can I check something I rely on, when every check already relies on it?
+- **They part:** If I expect the sun to rise tomorrow, tomorrow will show whether I was right. No day will ever come that shows me the world from outside my own experience.
+- **Price:** It treats expecting things as a source of information, the way seeing is.
 
 **with 34. If a difference could never show up anywhere, is it a difference?** (fair)
 
 - **One problem:** Could the world be different in a way that would make no difference to me?
-- **They part:** At being found out: a grand deception could end tomorrow. A difference that can't show can't.
-- **Price:** Shrinks "anywhere" to "anywhere I could look".
+- **They part:** If I'm living in a dream, I could wake up tomorrow, so that difference might still show. A difference that can never show up anywhere won't.
+- **Price:** It shrinks "it could never show up anywhere" to "it could never show up for me".
 
 **with 43. Is there anything I can't be wrong about?** (fair)
 
 - **One problem:** What is left if I give up everything that could be mistaken?
-- **They part:** At arithmetic: it's safe from error and tells me nothing about what is outside.
-- **Price:** Grants that I should start from what is left.
+- **They part:** I can't be wrong that 2 + 2 = 4, and that tells me nothing about whether there is a world outside me.
+- **Price:** It assumes that whatever I can't be wrong about is the place to start from.
 
 **with 45. If every reason needs a reason, where does justification stop?** (fair)
 
 - **One problem:** What supports the belief that all my other support rests on?
-- **They part:** At a good stopping place: I could find where reasons end and still find it was all on my side.
-- **Price:** Grants that beliefs about the world are inferred.
+- **They part:** I might find a good place for my reasons to stop, such as "this is how things look to me". I'd still be stuck with how things look, and no closer to the world outside.
+- **Price:** It assumes that I reach beliefs about the world by reasoning, when I may just see that there's a tree.
 
 **with 62. Could I be wrong that I'm conscious at all?** (fair)
 
@@ -792,40 +792,40 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 33. Is a tomato still red when nobody is looking?** (strong)
 
 - **One problem:** Which features of the world are there from no point of view?
-- **They part:** At the looking itself: red can be moved off the tomato and into whoever sees it. How it looks to them has nobody further to be moved into.
-- **Price:** Drops what a description is for.
+- **They part:** We can say that the tomato isn't really red, and that red is only how it looks to us. We can't say the same about how it looks to us, because there's nobody further back for it to be a look to.
+- **Price:** It drops the worry about what a description can hold, and asks only what is there.
 
 **with 47. Is knowing how something feels knowing a fact, or having an ability?** (strong)
 
 - **One problem:** Can everything that is known be written down?
-- **They part:** At riding a bicycle: known, not written down, and nothing real has been left out.
-- **Price:** Drops reality and keeps only what we know of it.
+- **They part:** I know how to ride a bicycle and can't write it down, but nothing real is missing from the world's description because of that. If knowing how red looks is like that, the description may be complete.
+- **Price:** The merged question is only about what we know. It drops what there is.
 
 **with 22. How could the first experience arise from things that had none?** (fair)
 
 - **One problem:** Can an account from no point of view explain how there came to be points of view?
-- **They part:** At telling the story: it could say how feeling began and still not say how anything feels.
-- **Price:** Treats including them and explaining them as the same.
+- **They part:** A description could tell the whole story of how feeling began, and still not tell me how anything feels.
+- **Price:** It treats explaining where feelings came from and saying what they're like as the same job.
 
 **with 29. Does anything matter apart from mattering to someone?** (fair)
 
 - **One problem:** What is left when everyone's point of view is taken away?
-- **They part:** At the empty world: describing it is easy. Saying whether it matters is the hard part.
-- **Price:** Treats describing and valuing as the same sort of view.
+- **They part:** I can easily describe a world with nobody in it: rocks, seas, stars. The hard part is whether anything in it would matter.
+- **Price:** It treats describing a world and saying what it's worth as the same sort of thing.
 
 **with 40. Is a thing anything over and above its features?** (fair)
 
 - **One problem:** Is a thing used up by what can be said about it?
-- **They part:** At complaining: a stone isn't around to say that something was left out.
-- **Price:** Treats one thing and the whole world alike.
+- **They part:** If a description of a stone leaves something out, the stone can't object. If a description of the world leaves out how I feel, I can.
+- **Price:** It treats one thing and the whole world alike.
 
 ## 20. When a case is borderline, is the vagueness in the world or in our words?
 
 **with 35. If my parts were replaced one by one, when would I stop being me?** (fair)
 
 - **One problem:** When no small step matters, how can many of them matter?
-- **They part:** At the one being replaced: nobody asks the heap how it feels about the last grain.
-- **Price:** Grants that being me is blurry in the way heaps are.
+- **They part:** Take a heap of sand away grain by grain and it makes no difference to the heap when we stop calling it one. If I'm the one being replaced part by part, it makes a difference to me when I stop being there.
+- **Price:** It assumes that being me has blurry edges in the way that a heap does.
 
 ## 21. How many conscious subjects can one brain hold?
 
@@ -837,8 +837,8 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 35. If my parts were replaced one by one, when would I stop being me?** (fair)
 
 - **One problem:** What does it take to be one someone, at a time or over time?
-- **They part:** At time: I may be one all at once and still not be one with who I was.
-- **Price:** Grants that both kinds of oneness have the same source.
+- **They part:** All my experiences may belong to a single someone right now. That doesn't show that this someone is the same one who was here last year.
+- **Price:** It assumes that being one now and being the same one later come from the same source.
 
 ## 22. How could the first experience arise from things that had none?
 
@@ -861,69 +861,69 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 
 **with 48. Why expect the future to be like the past?** (strong)
 
-- **One problem:** How can I check a source when every check relies on it?
-- **They part:** At the check: tomorrow comes. Yesterday doesn't come back.
-- **Price:** Loses that one looks back and the other forward.
+- **One problem:** How can I check something I rely on, when every check already relies on it?
+- **They part:** A guess about tomorrow gets tested: wait a day and see. A memory of yesterday never does, because yesterday won't come back to be compared with it.
+- **Price:** It no longer says that memory is about the past and expectation about the future. That is the very thing that makes one testable and the other not.
 
 **with 45. If every reason needs a reason, where does justification stop?** (fair)
 
 - **One problem:** What supports the belief that all my other support rests on?
-- **They part:** At the argument itself: I need memory to follow any reasoning at all, so stopping there isn't arbitrary.
-- **Price:** Grants that memory gives reasons, not just beliefs.
+- **They part:** I need memory to follow any argument at all, even this one. So trusting memory may be a good place to stop, and not just the place where I got tired of asking.
+- **Price:** It assumes that a memory gives me a reason to believe something, and doesn't just leave me believing it.
 
 ## 24. How can 'pain' mean the same for you and me if neither can check?
 
 **with 32. Is a state a pain because of how it feels or because of what it does?** (fair)
 
 - **One problem:** Is pain the part only I have, or the part everyone can see?
-- **They part:** At a creature with no words: pain can be what it is before anyone has a word for it.
-- **Price:** Treats what the word means and what the thing is as one.
+- **They part:** A baby can be in pain before it has any word for it. So what pain is doesn't have to wait for what the word means.
+- **Price:** It treats what the word "pain" means and what pain is as one question.
 
 **with 34. If a difference could never show up anywhere, is it a difference?** (fair)
 
 - **One problem:** Does something count if it can never show in what anyone does?
-- **They part:** At falling silent: a difference may drop out of all we say and still be felt by one of us.
-- **Price:** Treats having no use and not being real as the same.
+- **They part:** If your pain felt different from mine, the word "pain" would work just as well, so the word can ignore the difference. You would still feel what you feel.
+- **Price:** It treats "makes no difference to how we talk" and "isn't real" as the same.
 
 **with 42. What makes a thought about one thing and not another?** (fair)
 
 - **One problem:** What fixes what is meant?
-- **They part:** At you: a thought has to reach its object. A word has to reach you as well.
-- **Price:** Treats words and thoughts as pointing in the same way.
+- **They part:** My thought about rain only has to be about rain. My word "rain" also has to get you to think about rain.
+- **Price:** It assumes that words and thoughts come to be about things in the same way.
 
 ## 25. How should I treat something that might have an inside?
 
 **with 49. How can I choose something when I can't know its worth until I've chosen it?** (fair)
 
 - **One problem:** How should I act when what I need to know can't be known in time?
-- **They part:** At who pays: one mistake falls on somebody else, the other on me.
-- **Price:** Drops that one is about another's inside and one about mine.
+- **They part:** If I wrongly decide that a crab feels nothing, the crab pays for it. If I choose the wrong career, I do.
+- **Price:** It drops whose inside is in question: somebody else's now, or my own later.
 
 ## 27. Would a perfect copy of me be me?
 
 **with 35. If my parts were replaced one by one, when would I stop being me?** (strong)
 
 - **One problem:** What makes someone the same one?
-- **They part:** At the rival: replaced bit by bit, I never have to face one.
-- **Price:** Treats having two at once and changing bit by bit as one difficulty.
+- **They part:** With a perfect copy, two people can both claim to be me. If my parts are replaced one by one, there's only ever one of me, so nobody else is making that claim.
+- **Price:** It treats being copied and changing slowly as one difficulty.
 
 **with 40. Is a thing anything over and above its features?** (strong)
 
 - **One problem:** Can two things share every feature and still be two?
-- **They part:** At the place: the copy stands somewhere else, so it doesn't share every feature after all.
-- **Price:** Treats me as one more thing.
+- **They part:** My copy is standing somewhere else, so it doesn't share all my features. That's enough to make us two, and it doesn't say whether a thing is anything besides its features.
+- **Price:** It treats me as one more thing among things.
 
 **with 34. If a difference could never show up anywhere, is it a difference?** (fair)
 
 - **One problem:** Is there a fact about which one is me, if nothing could show it?
-- **They part:** At what shows: the two bodies do. Which of them is me doesn't.
-- **Price:** Ignores that the copy and I might each feel sure.
+- **They part:** Anyone can see that there are two bodies. What nothing can show is which of the two is me.
+- **Price:** It ignores that the copy and I might each feel sure of being me.
 
 **with 38. Does it matter whose pain it is?** (fair)
 
 - **One problem:** Should I care more about me than about someone just like me?
-- **They part:** At the bed: I could care about the copy just as much and still want to know which bed I'll wake up in.
-- **Price:** Drops whether the copy is me and asks what hangs on it.
+- **They part:** I could care about my copy exactly as much as about myself, and still want to know which of us will wake up in this bed.
+- **Price:** It drops whether the copy is me, and asks only how much that should matter.
 
 **with 53. When is a whole more than its parts?** (fair)
 
@@ -935,8 +935,8 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 32. Is a state a pain because of how it feels or because of what it does?** (strong)
 
 - **One problem:** Is a feeling the same as what it does?
-- **They part:** At idle feelings: if the feeling does nothing, pain can still be how it feels.
-- **Price:** Grants that if it does nothing it can't be what it does.
+- **They part:** Suppose feelings do nothing and the body does it all. Then what makes something a pain can't be what it does, but it can still be how it feels.
+- **Price:** It assumes that a feeling which does nothing couldn't be the same thing as what the body does.
 
 **with 50. Could something act just as if it felt, and feel nothing?** (strong)
 
@@ -946,14 +946,14 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 34. If a difference could never show up anywhere, is it a difference?** (fair)
 
 - **One problem:** What is a difference that makes no difference?
-- **They part:** At the one who feels: a pain that does nothing still shows, to its owner.
-- **Price:** Treats causing nothing and showing nothing as the same.
+- **They part:** A pain might cause nothing at all, not even a wince. It would still show up for the one who feels it.
+- **Price:** It treats causing nothing and showing up nowhere as the same.
 
 **with 41. Are my choices up to me?** (fair)
 
 - **One problem:** Does what goes on in here make anything happen?
-- **They part:** At blame: if feelings do nothing, nobody is let off. If decisions do nothing, everybody may be.
-- **Price:** Treats feelings and decisions alike.
+- **They part:** If feelings do nothing, people can still be blamed for what they do. If choices do nothing, it's hard to blame anyone.
+- **Price:** It treats feelings and choices alike.
 
 **with 52. Would a world without pain be better?** (fair)
 
@@ -965,26 +965,26 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 38. Does it matter whose pain it is?** (strong)
 
 - **One problem:** Does mattering come with a someone built in?
-- **They part:** At which one: mattering may need someone and not care who.
-- **Price:** Treats needing someone and needing a particular one as the same.
+- **They part:** A pain may matter only because someone feels it, and it may still make no difference who that someone is.
+- **Price:** It treats needing somebody and needing a particular somebody as the same.
 
 **with 30. Can something be bad for me if I never experience it?** (fair)
 
 - **One problem:** Is there harm or worth that nobody registers?
-- **They part:** At the missing person: the empty world has nobody in it. The deceived one is very much there.
-- **Price:** Blurs nobody at all with somebody who doesn't know.
+- **They part:** In an empty world there is nobody for anything to be bad for. Someone who is deceived and never finds out is still there.
+- **Price:** It blurs a world with nobody in it and a person who doesn't know.
 
 **with 33. Is a tomato still red when nobody is looking?** (fair)
 
 - **One problem:** Is it in the thing, or in our response to the thing?
-- **They part:** At disagreement: if you see another colour I shrug. If cruelty looks fine to you I don't.
-- **Price:** Grants that value is like colour in this respect.
+- **They part:** If a tomato looks brown to you and red to me, I can let it go. If cruelty looks fine to you, I can't.
+- **Price:** It assumes that mattering is like colour in this respect.
 
 **with 37. How do we get from what is the case to what ought to be?** (fair)
 
 - **One problem:** Where in the world are the oughts?
-- **They part:** At the stars: something could matter with nothing for anybody to do about it.
-- **Price:** Grants that if something matters there is something to be done.
+- **They part:** A distant star might matter, with nothing that anyone could or should do about it. So something can matter without there being anything we ought to do.
+- **Price:** It assumes that if something matters, there is something to be done about it.
 
 **with 57. Can you wrong someone who is dead?** (fair)
 
@@ -1023,8 +1023,8 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 38. Does it matter whose pain it is?** (fair)
 
 - **One problem:** How do pains in different lives count against each other?
-- **They part:** At two equal pains: the first question is finished and the second is just starting.
-- **Price:** Drops whether the amounts could ever be known.
+- **They part:** Suppose we knew that two people were in exactly the same amount of pain. The weighing would be done. Whether I may still put my own child first would be open.
+- **Price:** It drops whether we could ever know how much each of them suffers.
 
 **with 51. Is suffering worse for someone who knows they are suffering?** (fair)
 
@@ -1036,8 +1036,8 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 39. Could someone feel pain and not mind it?** (strong)
 
 - **One problem:** What can be taken away from a pain and leave a pain?
-- **They part:** At how much goes: losing the minding takes away part of what pain does, not all of it.
-- **Price:** Grants that pain has separable parts.
+- **They part:** Some people say that they feel pain and don't mind it. They've lost part of what pain usually does to us, but they may still pull their hand away. So this doesn't tell us whether something that did none of pain's work would be a pain.
+- **Price:** It assumes that a pain is made of parts that can be taken away one at a time.
 
 **with 50. Could something act just as if it felt, and feel nothing?** (strong)
 
@@ -1047,14 +1047,14 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 33. Is a tomato still red when nobody is looking?** (fair)
 
 - **One problem:** Is it what it does to us, or what it is like?
-- **They part:** At what stands behind it: there is a tomato to cause the look. Nothing like that stands behind the hurt.
-- **Price:** Treats a pain and a colour as the same sort of thing.
+- **They part:** Behind the look of red there's a tomato that causes it. Behind the hurt of a pain there's nothing further that the hurt is the look of.
+- **Price:** It treats a pain and a colour as the same sort of thing.
 
 **with 34. If a difference could never show up anywhere, is it a difference?** (fair)
 
 - **One problem:** Is there more to a feeling than the difference it makes?
-- **They part:** At the owner: a feeling that makes no difference outside makes all the difference to whoever has it.
-- **Price:** Treats what it does and what could show it as the same.
+- **They part:** A feeling might make no difference that anyone else could ever find. It would still make all the difference to whoever has it.
+- **Price:** It treats what a feeling does and what could show that it's there as the same.
 
 **with 64. Can there be things in my mind that I don't know about?** (fair)
 
@@ -1078,8 +1078,8 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 40. Is a thing anything over and above its features?** (fair)
 
 - **One problem:** Is there something there that no feature shows?
-- **They part:** At letting go: I can stop believing in the bare thing at no cost. If I stop believing in the hidden feeling, someone may pay.
-- **Price:** Grants that only features can show.
+- **They part:** If I stop believing that a stone is anything besides its features, nobody loses. If I stop believing in feelings that don't show, someone may be hurting and I'll ignore it.
+- **Price:** It assumes that only a feature can show that something is there.
 
 **with 50. Could something act just as if it felt, and feel nothing?** (fair)
 
@@ -1091,8 +1091,8 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 40. Is a thing anything over and above its features?** (fair)
 
 - **One problem:** What is a thing besides its parts and features?
-- **They part:** At the ship: it's all one to a ship whether it's the same ship.
-- **Price:** Treats me as one more thing.
+- **They part:** A ship doesn't care whether it's still the same ship after its planks are replaced. I do care whether I'll still be me.
+- **Price:** It treats me as one more thing among things.
 
 **with 53. When is a whole more than its parts?** (fair)
 
@@ -1104,16 +1104,16 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 42. What makes a thought about one thing and not another?** (strong)
 
 - **One problem:** What makes one thing stand for another, apart from someone taking it to?
-- **They part:** At mistakes: a thought can be false. A process can't run the wrong pattern unless somebody wanted another.
-- **Price:** Treats a pattern as something a process is about.
+- **They part:** My thought that it's raining can be wrong all by itself. A machine is only running the wrong program if someone wanted a different one.
+- **Price:** It treats the pattern a machine runs as something that the machine is about.
 
 ## 37. How do we get from what is the case to what ought to be?
 
 **with 48. Why expect the future to be like the past?** (fair)
 
 - **One problem:** What takes me from what I have to a conclusion that goes beyond it?
-- **They part:** At tomorrow: it shows whether my prediction was right. Nothing arrives to show that my ought was.
-- **Price:** Loses that one gap is in time and the other is in kind.
+- **They part:** If I predict rain, tomorrow shows whether I was right. If I say that you ought to keep your promise, nothing ever happens that shows it.
+- **Price:** It drops that a prediction reaches into the future, while an ought reaches for a different kind of claim altogether.
 
 ## 38. Does it matter whose pain it is?
 
@@ -1163,16 +1163,16 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 46. Can a thought be about itself?** (fair)
 
 - **One problem:** What does a thought need in order to reach its object, even when that is itself?
-- **They part:** At the target: the mountain is there whether or not I think of it. The thought about itself is there only once it's thought.
-- **Price:** Treats aiming at itself as an ordinary case of aiming.
+- **They part:** The mountain was there before I thought about it. A thought about itself isn't there until I think it, so there's nothing for it to reach beforehand.
+- **Price:** It treats a thought about itself as an ordinary thought about something.
 
 ## 43. Is there anything I can't be wrong about?
 
 **with 45. If every reason needs a reason, where does justification stop?** (strong)
 
 - **One problem:** Is there a place where the demand for more has to stop?
-- **They part:** At the stopping place: reasons might end at something I could still be wrong about.
-- **Price:** Treats doubting and asking for reasons as one demand.
+- **They part:** My reasons might come to an end at "I can see it", and I could still be wrong about what I see. So a place to stop doesn't have to be something I can't be wrong about.
+- **Price:** It treats "could you be wrong?" and "what's your reason?" as the same demand.
 
 **with 62. Could I be wrong that I'm conscious at all?** (fair)
 
@@ -1196,8 +1196,8 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 48. Why expect the future to be like the past?** (fair)
 
 - **One problem:** What supports a way of supporting things?
-- **They part:** At other reasons: they might stop somewhere good while this one still goes round.
-- **Price:** Narrows all reasons to reasoning from cases.
+- **They part:** Some reasons may end in something plain, like "I can see it". The reason for trusting the past seems to be only that trusting it has worked in the past, which goes round in a circle.
+- **Price:** It narrows all reasons down to one kind, reasoning from what has happened so far.
 
 ## 46. Can a thought be about itself?
 
