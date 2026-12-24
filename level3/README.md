@@ -389,7 +389,7 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 - 16. Am I someone who has my experiences, or am I just the experiences themselves?
 - 17. Is a thing, such as a clock, anything more than what goes into it?
-- *Where they part:* "Yes, the way its parts are put together" can make a table more than its parts. That isn't somebody who has the table's features.
+- *Where they part:* "Yes, the way its parts are put together" can make a table more than its parts. It doesn't show that there's somebody who has my experiences.
 
 **When many people make a club, or many experiences make a life, is there also one thing apart from the many?**
 

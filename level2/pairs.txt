@@ -32,7 +32,7 @@
 10 36 | Do the physical facts settle everything about a thing? | "It depends how you take it" is a live answer about what something stands for. It can't be the answer about whether something hurts.
 11 12 | Could someone have all the usual signs and effects of pain but not be in pain? | "A stand-in could, an exact copy couldn't" lets something do all that a pain does without hurting, and still rules out an exact copy that feels nothing.
 11 13 | Could everyone stop feeling anything at all, and still go on talking and acting exactly as before? | "They're one and the same" rules out the missing feeling. Then there's also nothing that could be taken away to see what changes.
-11 21 | Could I say and do everything I do without being conscious? | "No, because here I am" shows that I'm not such a one. It doesn't show that there couldn't be one.
+11 21 | Could I say and do everything I do without being conscious? | "No, because here I am" shows that I'm conscious. It doesn't show that nothing could say and do all this without being conscious.
 11 25 | Can there be a difference when every difference we could name is gone? | "One is here and the other is there" keeps two alike things two. It gives a copy of me no reason to feel nothing.
 12 13 | Pain makes us pull away and take care. Could our bodies do all that without the pain hurting? | "In me it does the work, but something else could do it" means I'd be different without it, and something else might do it all and not hurt.
 12 14 | Is there more to fear than what sets it off and what it makes us do? | "The job always brings the feeling, as fire brings heat" makes the doing enough, and still leaves them two things.
@@ -41,7 +41,7 @@
 12 29 | If something does everything that a someone does, is there someone there? | "Doing it is all there is to it" goes down easily for a club. For pain it doesn't: it has to hurt somebody.
 13 14 | Is a feeling something more than what it makes us do? | "No, they're one thing" lets the feeling do plenty, and leaves nothing to take away.
 13 42 | What does the hurting add that a painless warning wouldn't? | "It makes us act" shows that the hurting changes something, and not that the change is worth the hurt.
-14 15 | Is there more to fear than what sets it off and what it makes us do? | "No, but what does it matters too" could be why my ache isn't an octopus's, though each is only something a body does.
+14 15 | Is there more to fear than what sets it off and what it makes us do? | "No, but it also matters which body it happens in" could be why my ache isn't the same as an octopus's, though each is only something a body does.
 14 16 | Is a pain anything more than the changes it makes to how we act and think? | "They're one thing" explains why the parts come together. It can't explain people who say it hurts and doesn't bother them.
 15 16 | What makes one feeling a pain and another an itch? | "How it feels" tells me what I couldn't lose from my own pain. It doesn't help me say whether yours is the same.
 17 18 | Can I be wrong about my own feelings? | "Yes, looking changes them" explains how I miss what was there before. I could still be right about what's there now.
@@ -57,18 +57,18 @@
 19 35 | Does a feeling need something else to notice it? | "It notices itself" would mean that nothing felt is unnoticed. It doesn't say how anything can be on both ends.
 20 21 | Is my own word enough for what goes on inside me? | "Yes, I'm the one who's there" may give me the last word on which feeling it is. The one with nothing inside would say it too.
 22 23 | When I feel something, am I something apart from the feeling, or is there just the feeling? | "There are only the things, and no owner" is easy to say about a stone and its features. A pain with nobody in pain is hard to call a pain.
-22 30 | Could there be a feeling that wasn't anyone's? | "Yes, as what it would look like to someone" keeps the tomato red. There's no such thing as an ache waiting in an empty room.
+22 30 | Could there be a feeling that wasn't anyone's? | A tomato can be red in an empty room, because it would look red to anyone who came in. No ache is waiting in an empty room for somebody to come in and feel it.
 22 40 | Does a someone come built in? | "Yes, a pain is always somebody's" means that every pain matters to someone. It doesn't show that nothing else matters.
 23 24 | I have a body, thoughts and feelings. Am I something apart from all of them? | "Yes, a bare something that has it all" gives an owner. A bare something is the same in everyone, so it can't say which one is me.
 23 25 | If you take away a thing's colour, shape, weight and every other feature, is there anything left? | "They're in different places" is enough to make two alike things two, with no owner behind the features.
-23 26 | If you take away a thing's colour, shape, weight and every other feature, is there anything left? | "Yes, the way its parts hang together" makes it more than its parts. But that's one more thing it has, and not the one that has it.
+23 26 | If you take away a thing's colour, shape, weight and every other feature, is there anything left? | "Yes, the way its parts hang together" makes it more than its parts. But that's one more feature, and not a thing that has the features.
 24 25 | If two things could match in every way, would a full description tell you which one it was about? | "Where it is" tells two alike balls apart. Knowing where two copies of me are standing doesn't tell me which one I am.
 24 27 | Of all the people in the world, one is me. What makes that one me? | "They carry on from who I was" says who is the same person over time. It doesn't say why one of those people is me.
 25 26 | Is a thing, such as a clock, anything more than what goes into it? | "Yes, how it's put together" makes a thing more than its parts. Two things put together alike are still two.
 25 27 | If two things are exactly alike, what makes them two different things? | "Its own past" tells me from a copy made yesterday. It can't tell apart two things that are alike in their pasts too.
 26 27 | Is a ship just its parts, or a pattern that the parts keep up? | "A pattern" makes a ship more than its planks. But two ships could keep up the same pattern at once, and they can't both be the same ship.
 26 28 | What turns many into one? | "Working together" makes one clock out of many wheels. Two people rowing together still have two minds.
-26 29 | Is a group a thing in its own right, or just the people in it? | "Yes, the way it's organised" makes a group more than a crowd. It doesn't show that the group itself is somebody.
+26 29 | Is a group a thing in its own right, or just the people in it? | "The way it's organised makes it a thing" tells a group from a crowd. It doesn't show that the group itself is somebody.
 27 28 | What makes all the parts of my body, and all the days of my life, belong to one person? | "Remembering" ties my days together. Two halves of a brain can share all their memories and still be two.
 28 29 | What makes many cells and many thoughts belong to one person, and not to a crowd? | "They share everything as it happens" could make two halves of a brain one. By that test no group would ever be one.
 30 31 | If nobody could see, hear or feel, what would objects still be like? | "The shapes stay and the colours go" says what's there. It doesn't say whether something that is all seeming could ever stay.

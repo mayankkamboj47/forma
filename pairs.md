@@ -1211,7 +1211,7 @@ Each pair, the one problem it collapses into, where the two stop being the same,
 **with 62. Could I be wrong that I'm conscious at all?** (strong)
 
 - **One problem:** Could it be that I only act as if I have feelings, and really feel nothing?
-- **They part:** "No, I can tell from the inside" settles my own case, but anything that only acted would say that too, so it does not show that there are none.
+- **They part:** "No, I can tell that I feel things" settles my own case. Anything that only acted would say that too, so it doesn't show that nobody is like that.
 
 **with 55. Can a group of people have a mind of its own, as well as each member's mind?** (fair)
 

@@ -453,7 +453,7 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 - 11. Could someone look, talk and act just as they do now, with a body that works just the same, but feel nothing at all?
 - 21. Could I not be conscious, and not know it?
-- *Where they part:* "No, because here I am" shows that I'm not such a one. It doesn't show that there couldn't be one.
+- *Where they part:* "No, because here I am" shows that I'm conscious. It doesn't show that nothing could say and do all this without being conscious.
 
 **Pain makes us pull away and take care. Could our bodies do all that without the pain hurting?**
 
@@ -489,7 +489,7 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 - 14. Is a feeling nothing more than the changes it makes to how we act and think?
 - 15. What has to be true for you and me to be having the same kind of feeling?
-- *Where they part:* "No, but what does it matters too" could be why my ache isn't an octopus's, though each is only something a body does.
+- *Where they part:* "No, but it also matters which body it happens in" could be why my ache isn't the same as an octopus's, though each is only something a body does.
 
 **Is a pain anything more than the changes it makes to how we act and think?**
 
@@ -579,7 +579,7 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 - 22. Does every feeling have to belong to someone?
 - 30. Can there be pain that nobody feels, or a look of red that nobody sees?
-- *Where they part:* "Yes, as what it would look like to someone" keeps the tomato red. There's no such thing as an ache waiting in an empty room.
+- *Where they part:* A tomato can be red in an empty room, because it would look red to anyone who came in. No ache is waiting in an empty room for somebody to come in and feel it.
 
 **I have a body, thoughts and feelings. Am I something apart from all of them?**
 
@@ -597,13 +597,13 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 - 23. Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
 - 26. Is a table anything more than everything it's made of?
-- *Where they part:* "Yes, the way its parts hang together" makes it more than its parts. But that's one more thing it has, and not the one that has it.
+- *Where they part:* "Yes, the way its parts hang together" makes it more than its parts. But that's one more feature, and not a thing that has the features.
 
 **Am I someone who has my experiences, or am I just the run of experiences itself?**
 
 - 23. Is a stone something apart from being hard and grey, and am I something apart from my thoughts and feelings?
 - 27. I've changed a lot since I was five. What makes that child and me one and the same person?
-- *Where they part:* "No, only experiences tied together" says that nobody stands behind them. It doesn't say what ties yesterday's to today's and makes them one person's. *(I had missed this one.)*
+- *Where they part:* "Just experiences, tied together" says that nobody stands behind them. It doesn't say what ties yesterday's to today's and makes them one person's. *(I had missed this one.)*
 
 **What makes all my experiences mine: that one person has them all, or just the way they link up with each other, through memory for example?**
 
@@ -651,7 +651,7 @@ What I expected, and how wrong I was: [predictions.md](predictions.md).
 
 - 26. Is a table anything more than everything it's made of?
 - 29. Can a group be somebody in its own right, as well as its members?
-- *Where they part:* "Yes, the way it's organised" makes a group more than a crowd. It doesn't show that the group itself is somebody.
+- *Where they part:* "The way it's organised makes it a thing" tells a group from a crowd. It doesn't show that the group itself is somebody.
 
 **What makes all the parts of my body, and all the days of my life, belong to one person?**
 
