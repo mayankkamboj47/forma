@@ -71,3 +71,14 @@ Two others sorted all 98 spots without knowing which question was ours:
 They gave the same answer for 89 of the 98. **My guess held:** more than half have ours still open. Each made up their own kinds of spot, and the biggest were the same: somebody looks or tries (23 and 24), something is taken away (13 and 20), and everything has been found out (11 and 10).
 
 **A dull explanation to rule out.** Perhaps whichever question you start from looks like the open one. So another walker now starts from the everyday look-alikes. Written before they start: if the question they start from stays open in more than half of the cases, my finding comes from the method and I take it back. If theirs is the settled one more often than the open one, it belongs to the problems.
+
+**It belongs to the problems.** Two new sorters read 49 leaps that started from our problems and 49 that started from the everyday look-alikes, in one shuffled list, without knowing where any of them started.
+
+| | Look-alike or leap settled, start open | Start settled, leap open | Both settled | Neither |
+|---|---|---|---|---|
+| From our problems, sorter T | 35 | 2 | 7 | 5 |
+| From our problems, sorter U | 29 | 2 | 11 | 7 |
+| From everyday questions, sorter T | 7 | 20 | 9 | 13 |
+| From everyday questions, sorter U | 5 | 16 | 10 | 18 |
+
+They gave the same answer for 85 of the 98. Started from the other end, the everyday question is the one that gets settled, two to three times as often as it stays open. So the finding doesn't come from the direction of the walk. What it doesn't show is *why*: people may only call something a philosophical problem because the ordinary ways of settling it have run out.
