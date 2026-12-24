@@ -17,7 +17,7 @@ header.band{padding-bottom:20px}
 .scroll{overflow-x:auto}
 #map{display:block;width:100%;min-width:680px;height:auto}
 #map text{font:600 14px "Schibsted Grotesk",system-ui,sans-serif;fill:var(--ink);text-anchor:middle;dominant-baseline:central;pointer-events:none}
-#map .side{font-weight:800;font-size:22px}
+#map text.side{font-weight:800;font-size:22px}
 #map rect.n{fill:var(--pill)}#map g.p{cursor:pointer}#map g.p:focus{outline:0}
 #map g.p:hover rect,#map g.p:focus-visible rect{stroke:var(--ink);stroke-width:2.5}
 #map g.b rect,#map g.on rect{fill:var(--ink)}#map g.b text,#map g.on text{fill:var(--bg)}
@@ -28,7 +28,7 @@ header.band{padding-bottom:20px}
 .pick2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:18px 0}
 label{font-weight:600;font-size:15px;display:block}
 select{display:block;width:100%;margin-top:5px;font:inherit;font-size:16px;min-height:48px;padding:8px 12px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink);text-overflow:ellipsis}
-button{font:600 16px/1.3 inherit;font-family:inherit;min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:8px;background:none;color:var(--ink);cursor:pointer}
+button{font:inherit;font-weight:600;font-size:16px;min-height:44px;padding:8px 16px;border:2px solid var(--ink);border-radius:8px;background:none;color:var(--ink);cursor:pointer}
 :focus-visible{outline:3px solid var(--care);outline-offset:2px}
 .row{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
 .row label{display:flex;gap:9px;align-items:center;min-height:44px;cursor:pointer}input[type=checkbox]{width:20px;height:20px;accent-color:var(--ink)}
@@ -75,7 +75,7 @@ button{font:600 16px/1.3 inherit;font-family:inherit;min-height:44px;padding:8px
 
 <section>
 <div class="band" style="padding-bottom:26px"><h2>They split at “what hangs on the answer?”</h2>
-<p>Nine readers each started from one side and kept asking the next question, without choosing a topic. This was the first point where the two sides went different ways, every time.</p></div>
+<p>Nine readers each started from one side and kept asking the next question, without choosing a topic. At this step the two sides went different ways every time.</p></div>
 <div class="fields">
 <div class="num"><h3>From 2, three of three ask about sums</h3><ul class="hang"><li>Would 2 and 2 still make 4 if nobody had ever counted?<span>two readers</span></li><li>Why do sums done on paper tell us what will happen to a bridge?<span>one reader</span></li></ul></div>
 <div class="con"><h3>From consciousness, six of six ask who matters</h3><ul class="hang"><li>Does something have to be conscious for it to matter how we treat it?<span>four readers, one of them in slightly different words</span></li><li>Do we owe something to a being just because it is conscious?<span>one reader</span></li><li>Which beings do we have to care about?<span>one reader</span></li></ul></div>
@@ -116,13 +116,14 @@ let A=12,B=39;
 const link=(a,b)=>L.find(l=>l[0]===Math.min(a,b)&&l[1]===Math.max(a,b)),of=n=>L.filter(l=>l[0]===n||l[1]===n).sort((x,y)=>y[5]-x[5]),other=(l,n)=>l[0]===n?l[1]:l[0];
 const grade=['Neither judge accepted this one','One judge of two accepted it','Both judges accepted it'];
 function draw(){
-  const t=mq.matches?1:0,W=t?720:1240,H=t?1120:700,cut=t?790:850,at=n=>P.get(n).pos[t],fair=$('fair').checked;
+  const t=mq.matches?1:0,W=t?720:1240,H=t?1240:780,cut=850,at=n=>P.get(n).pos[t],fair=$('fair').checked;
   map.setAttribute('viewBox',`0 0 ${W} ${H}`);
   const shown=L.filter(l=>l[5]===2||(fair&&l[5]===1)||(A&&(B?l[0]===Math.min(A,B)&&l[1]===Math.max(A,B):0)));
   const hot=l=>A&&(B?(l[0]===Math.min(A,B)&&l[1]===Math.max(A,B)):(l[0]===A||l[1]===A)),near=new Set();
   if(A&&!B)shown.filter(hot).forEach(l=>near.add(other(l,A)));
   map.setAttribute('class',A&&!B?'pick':'');
   map.innerHTML=(t?`<rect width="${W}" height="${cut}" fill="var(--mind)"/><rect y="${cut}" width="${W}" height="${H-cut}" fill="var(--care)"/>`:`<rect width="${cut}" height="${H}" fill="var(--mind)"/><rect x="${cut}" width="${W-cut}" height="${H}" fill="var(--care)"/>`)
+  +`<text class="side" style="text-anchor:start" x="20" y="34">About minds and things</text><text class="side" style="text-anchor:start" x="${t?20:cut+18}" y="${t?cut+34:34}">About what matters</text>`
   +shown.map(l=>{const a=at(l[0]),b=at(l[1]),x=l[5]===2&&P.get(l[0]).v!==P.get(l[1]).v;return`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" class="${l[5]===2?'':'f'}${x?' x':''}${hot(l)?' near':''}"/>`}).join('')
   +[...P].map(([n,p])=>{const[x,y,w]=at(n);return`<g class="p${n===39?' b':''}${n===A||n===B?' on':''}${near.has(n)?' near':''}" data-n="${n}" tabindex="0" role="button" aria-label="${esc(p.q)}"><title>${esc(p.q)}</title><rect class="n" x="${x-w/2}" y="${y-14}" width="${w}" height="28" rx="14"/><text x="${x}" y="${y}">${esc(p.s)}</text></g>`}).join('');
 }

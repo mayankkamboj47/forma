@@ -32,9 +32,9 @@ def layout(W, H, cut, tall):
     def clamp(n):
         x, y = pos[n]
         if tall:
-            x, y = min(max(x, w[n] / 2 + 10), W - w[n] / 2 - 10), min(max(y, lo(n) + h / 2), hi(n) - h / 2)
+            x, y = min(max(x, w[n] / 2 + 10), W - w[n] / 2 - 10), min(max(y, lo(n) + h / 2 + 50), hi(n) - h / 2)
         else:
-            x, y = min(max(x, lo(n) + w[n] / 2), hi(n) - w[n] / 2), min(max(y, h / 2 + 10), H - h / 2 - 10)
+            x, y = min(max(x, lo(n) + w[n] / 2), hi(n) - w[n] / 2), min(max(y, h / 2 + 60), H - h / 2 - 10)
         if n == BRIDGE:
             x, y = (W / 2, cut - 34) if tall else (cut - w[n] / 2 - 16, H / 2)
         pos[n] = [x, y]
@@ -47,18 +47,18 @@ def layout(W, H, cut, tall):
                 if a < b:
                     dx, dy = pos[a][0] - pos[b][0], pos[a][1] - pos[b][1]
                     d2 = dx * dx * 0.45 + dy * dy + 60
-                    f = 2600 / d2
+                    f = (3400 if a not in VALUE and b not in VALUE else 2600) / d2
                     for n, s in ((a, 1), (b, -1)):
                         move[n][0] += s * f * dx / math.sqrt(d2); move[n][1] += s * f * dy / math.sqrt(d2)
         for a, b, *_, g in links:
-            k = {2: 0.035, 1: 0.004, 0: 0}[g]
+            k = {2: 0.018, 1: 0.002, 0: 0}[g]
             dx, dy = pos[b][0] - pos[a][0], pos[b][1] - pos[a][1]
             for n, s in ((a, 1), (b, -1)):
                 move[n][0] += s * k * dx; move[n][1] += s * k * dy
         for n in P:
             pos[n][0] += max(-12, min(12, move[n][0])) * heat; pos[n][1] += max(-12, min(12, move[n][1])) * heat
             clamp(n)
-    for _ in range(3000):
+    for turn in range(6000):
         clash = False
         for a in P:
             for b in P:
@@ -66,9 +66,9 @@ def layout(W, H, cut, tall):
                     ox = (w[a] + w[b]) / 2 + 10 - abs(pos[a][0] - pos[b][0]); oy = h + 9 - abs(pos[a][1] - pos[b][1])
                     if ox > 0 and oy > 0:
                         clash = True
-                        i, o = (1, oy) if oy < ox * 0.8 else (0, ox)
+                        i, o = (1, oy) if (oy < ox * 0.8) != (rnd.random() < 0.15) else (0, ox)
                         s = 1 if pos[a][i] >= pos[b][i] else -1
-                        pos[a][i] += s * o * 0.3; pos[b][i] -= s * o * 0.3
+                        pos[a][i] += s * (o * 0.4 + 0.5); pos[b][i] -= s * (o * 0.4 + 0.5)
         for n in P:
             clamp(n)
         if not clash:
@@ -77,7 +77,7 @@ def layout(W, H, cut, tall):
     return {n: [round(x), round(y), round(w[n])] for n, (x, y) in pos.items()}
 
 
-wide, tall = layout(1240, 700, 850, False), layout(720, 1120, 790, True)
+wide, tall = layout(1240, 780, 850, False), layout(720, 1240, 850, True)
 data = {
     "p": [[n, P[n]["q"], SHORT[n], int(n in VALUE), P[n]["hard"], wide[n], tall[n]] for n in P],
     "l": [list(x) for x in links],

@@ -70,6 +70,7 @@ How pain comes in after that isn't settled. One of those two walks reaches it as
 
 | File | What it is |
 |---|---|
+| `map/index.html` | a clickable map: pick any two problems and see what they share and where they part. Built by `map/build.py` from `map/page.html` |
 | [problems.md](problems.md) | the 64 problems, what each assumes, why it's hard, how it was found |
 | [pairs.md](pairs.md) | every collapse with its grade, where the two part, its price, and some collapses that fail |
 | [breaks.md](breaks.md) | the kinds of break that kept coming back |
