@@ -9,3 +9,9 @@ Two things about it were decided by one person, me. These tests take both away. 
 3. **Is it only true of my problems?** The same for two walks that started from "What is consciousness?" alone (G and H). Neither of them contains the question about pain you don't mind. If the claim is right, those walks should have almost no agreed links from minds to what matters. If they have several, there are other ways across, and my map only made this one look special.
 
 What would break it: an agreed crossing into the main group that has nothing to do with hurting and minding.
+
+## Before the results
+
+**The sides.** The two outsiders agree with each other on 161 of 162 questions, and with me on all but one: "How can I choose something when I can't know its worth until I've chosen it?" (49). I had put it with minds, and both say that it's about what matters. So there was one more agreed crossing than I counted, 17–49, and it has nothing to do with pain. It leads to 49 and no further, so the claim about the *main* group still stands.
+
+**Does climbing blur things?** Two guessers get a merged problem and 25 candidates, and have to pick the two it was made from. If level 3 merges are vaguer than level 1 merges, they'll be harder to trace back.

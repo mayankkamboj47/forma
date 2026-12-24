@@ -20,7 +20,7 @@ for w in "JK":
         if kind == "new":
             got[w][a, b] = r
 both, one = got["J"].keys() & got["K"].keys(), got["J"].keys() ^ got["K"].keys()
-assert missed.keys() == both - mine.keys(), (missed.keys() ^ (both - mine.keys()))
+assert missed.keys() == both - mine.keys(), missed.keys() ^ (both - mine.keys())
 parents = {n: {tuple(x) for x in p["from"]} for n, p in P.items()}
 total = len(P) * (len(P) - 1) // 2
 
